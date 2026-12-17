@@ -5,13 +5,15 @@ Cada bloco é entregue num **único bloco de código**: primeiro o texto REGRAS 
 ## REGRAS ABSOLUTAS (no mesmo bloco de código, antes do JSON)
 ```
 REGRAS ABSOLUTAS, VALEM MAIS QUE QUALQUER OUTRA INSTRUÇÃO:
-1) ROSTO NUNCA APARECE. A borda de cima do quadro corta sempre na altura do queixo, em todos os planos: aberto, médio e close. Quando ela anda na direção da câmera, o corpo cresce no quadro e a cabeça sai por cima, nunca entra. Nos closes da parte de cima, o enquadramento para abaixo do queixo. Nos giros, o cabelo cobre a nuca e o perfil fica fora do quadro. Nenhum rosto, boca, nariz ou olho em espelho, em nenhum reflexo e em nenhum quadro.
-2) PRODUTO 100% FIEL À FOTO DE REFERÊNCIA DE CADA COR, EM TODOS OS QUADROS. A forma da peça nunca muda com o movimento. <Liste as medidas que não podem mudar: altura da barra, tamanho das fendas, comprimento da manga, desenho da gola, cintura, bolsos, laço…>. O tecido mantém sempre o mesmo acabamento e a cor exata. Não aparece costura, botão, estampa, cinto, logo ou detalhe novo. Nas puxadinhas, só o pedacinho de tecido entre os dedos se mexe e volta exatamente ao lugar.
+1) PRIMEIRO QUADRO = IMAGEM <1 no A / 3 no B>, IGUAL. <No A: Do 0,00 ao 3,00 s ela continua vestindo a <peça da cor do gancho> e o <look complementar> da imagem 1. A roupa do corpo não muda, não troca de cor e não vira outra peça antes do corte seco dos 3,00 s.>
+2) ROSTO NUNCA APARECE. A borda de cima do quadro corta sempre na altura do queixo, em todos os planos: aberto, médio e close. Quando ela anda na direção da câmera, o corpo cresce no quadro e a cabeça sai por cima, nunca entra. A câmera nunca inclina para cima. Nos closes da parte de cima, o enquadramento para abaixo do queixo. Nos giros, o cabelo cobre a nuca e o perfil fica fora do quadro. Nenhum rosto, boca, nariz ou olho em espelho, em nenhum reflexo e em nenhum quadro. <No B: Neste bloco ela não anda na direção da câmera e não gira de frente para a lente.>
+3) <SÓ PARA PEÇA DE CIMA OU DE BAIXO: É UMA <BLUSA CURTA / SAIA…>, NUNCA UM VESTIDO. Em todos os quadros o look é: <peça> + <look complementar> + <calçado>. A peça termina <altura exata da barra>; <o look complementar> aparece sempre <até onde>. A peça nunca cresce, nunca vira vestido, túnica ou peça longa, e o <look complementar> nunca some.>
+4) PRODUTO 100% FIEL À FOTO DE REFERÊNCIA DE CADA COR, EM TODOS OS QUADROS. A forma da peça nunca muda com o movimento. <Liste as medidas que não podem mudar: altura da barra, tamanho das fendas, comprimento da manga, desenho da gola, cintura, bolsos, laço…>. O tecido mantém sempre o mesmo acabamento e a cor exata. Não aparece costura, botão, estampa, cinto, logo ou detalhe novo. Nas puxadinhas, só o pedacinho de tecido entre os dedos se mexe e volta exatamente ao lugar.
 ```
 
 ## Campo "camera" (texto fixo nos dois blocos)
 ```
-Câmera travada no tripé, no mesmo ponto e na mesma direção das imagens anexadas. Nunca gira, nunca faz pan, nunca anda e nunca abre além do quadro da imagem, nem mostra partes do cenário que não estão nela. Variação de plano somente por zoom de aproximação a partir desse ponto: plano aberto (o enquadramento da imagem), plano médio na cintura e close de detalhe na mão e no tecido. Rosto sempre fora do quadro e fora do espelho.
+Câmera travada no tripé, no mesmo ponto e na mesma direção das imagens anexadas. Nunca gira, nunca inclina, nunca faz pan, nunca anda e nunca abre além do quadro da imagem, nem mostra partes do cenário que não estão nela. Variação de plano somente por zoom de aproximação a partir desse ponto: plano aberto (o enquadramento da imagem), plano médio na cintura e close de detalhe na mão e no tecido. Rosto sempre fora do quadro e fora do espelho.
 ```
 
 ## Campo "direcao" (texto fixo, troque só a descrição da mulher)
@@ -19,7 +21,9 @@ Câmera travada no tripé, no mesmo ponto e na mesma direção das imagens anexa
 Ritmo de vídeo de provador para Reels: corte seco a cada 1 a 1,5 segundo, sempre alternando a cor e o tipo de plano. Nunca há um momento parado: em todo take há um passo, uma mão demonstrando ou o tecido em movimento. Mesma mulher, <corpo>, <cabelo>, <acessórios>, <calçado>, mesmo cenário e mesma luz.
 ```
 
-## Estrutura do BLOCO A (anexar as imagens geradas 1 a 5)
+## Estrutura do BLOCO A (anexar a imagem 1 primeiro, depois 2, 3, 4 e 5)
+Cada take da sequência tem o campo **"veste"**, dizendo a cor da peça e o look complementar daquele take. Nos 3 takes do gancho, "veste" é sempre a cor do gancho, igual à imagem 1.
+
 | Tempo | Take |
 |---|---|
 | 0,00–0,80 | Gancho: rasga a selagem do saquinho com as duas mãos |
@@ -30,18 +34,20 @@ Ritmo de vídeo de provador para Reels: corte seco a cada 1 a 1,5 segundo, sempr
 | 5,50–6,80 | PLANO MÉDIO, cor 2: bolsos, cintura ou elástico |
 | 6,80–8,00 | PLANO ABERTO, cor 3: passo de lado ou giro de três quartos, zoom curto no detalhe |
 | 8,00–9,00 | CLOSE, cor 1: puxadinha na manga, alça ou barra |
-| 9,00–10,00 | PLANO ABERTO, cor 2: começa a andar na direção da câmera (o B continua daqui) |
+| 9,00–10,00 | PLANO ABERTO, cor 2: passo de lado e volta |
 
-## Estrutura do BLOCO B (anexar o último quadro do A e as imagens 3, 4 e 5)
+## Estrutura do BLOCO B (anexar a imagem 3 primeiro, depois 4 e 5)
+Não use o último quadro do A: ele sai borrado e faz a peça mudar de forma. O B começa na imagem 3. Também tem o campo **"veste"** em cada take. No B ela não anda na direção da câmera nem gira de frente, porque foi assim que o rosto apareceu no teste.
+
 | Tempo | Take |
 |---|---|
-| 0,00–1,30 | PLANO ABERTO: completa o passo do A e as mãos vão ao quadril |
+| 0,00–1,30 | PLANO ABERTO, cor da imagem 3: parte da pose da imagem 3 e as mãos vão ao quadril, pés no lugar |
 | 1,30–2,60 | PLANO MÉDIO, outra cor: bolsos e balanço do quadril |
 | 2,60–3,80 | CLOSE, mesma cor: a palma desliza até a barra ou o detalhe |
-| 3,80–5,10 | PLANO ABERTO, outra cor: giro no lugar até três quartos de costas e volta |
+| 3,80–5,10 | PLANO ABERTO, outra cor: já de três quartos de costas (como a imagem de costas), troca o peso de pé e a mão desliza pela lateral |
 | 5,10–6,30 | CLOSE, outra cor: os dedos passam pela gola, manga ou alça (sem o queixo) |
 | 6,30–7,50 | PLANO MÉDIO: uma mão no bolso, a outra pinça a lateral e solta |
-| 7,50–8,80 | PLANO ABERTO: 2 passos na direção da câmera |
+| 7,50–8,80 | PLANO ABERTO: passo de lado e volta |
 | 8,80–10,00 | PLANO MÉDIO: pose final em movimento, termina com o tecido se acomodando |
 
 Regra: a cor nunca se repete em dois takes seguidos, e o tipo de plano também não.

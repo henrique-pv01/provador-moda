@@ -103,12 +103,12 @@ No Flow: 🍌 Nano Banana · 9:16 · anexar sempre: 1 modelo, 2 cor A, 3 cor B, 
 ## IMAGEM 5: [cor] ([demonstração])
 [prompt]
 
-## BLOCO A (Grok). Anexar: imagens geradas 1, 2, 3, 4, 5
+## BLOCO A (Grok). Anexar nesta ordem: imagem 1 PRIMEIRO, depois 2, 3, 4, 5
 ```
 [REGRAS ABSOLUTAS + JSON no mesmo bloco de código]
 ```
 
-## BLOCO B (Grok). Anexar: último quadro do A + imagens 3, 4, 5
+## BLOCO B (Grok). Anexar nesta ordem: imagem 3 PRIMEIRO, depois 4 e 5 (não use o último quadro do A)
 ```
 [REGRAS ABSOLUTAS + JSON no mesmo bloco de código]
 ```
@@ -127,6 +127,9 @@ Para economizar crédito: nada de explicar as regras, nada de repetir o que já 
 - [ ] No vídeo, o gancho cabe em 3 s e os cortes são de 1 a 1,5 s, alternando cor e plano?
 - [ ] A câmera do vídeo está travada, só com zoom, e não há nenhum take parado?
 - [ ] As REGRAS ABSOLUTAS estão antes de cada JSON, **no mesmo bloco de código** que ele?
+- [ ] O A começa igual à imagem 1, com a roupa da cor do gancho até os 3 s, e todo take tem o campo "veste"?
+- [ ] O B começa na imagem 3 (nunca no último quadro do A) e não tem passo na direção da câmera nem giro de frente?
+- [ ] Se a peça é só de cima ou só de baixo, a regra 3 trava o comprimento e o look complementar (nunca vira vestido)?
 - [ ] As demonstrações usam os detalhes reais desta peça (veja a biblioteca em `referencias/blocos-grok.md`)?
 
 ## 7. Exemplo aprovado
