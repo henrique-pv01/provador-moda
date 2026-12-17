@@ -83,6 +83,21 @@ Preserve o corpo da foto 1 (curvilíneo ou plus size, quando for o caso). Nunca 
 - **Nenhum take parado.** Sempre tem um passo, uma mão ou um tecido em movimento.
 - Sem narração, música, texto ou preço.
 
+### 4.6 Peça sem erro: forma, cor e estampa travadas (vale para TODA peça)
+Erro real de teste: a regata era lisa e reta, e o Grok inventou uma costura na cintura e um babado (peplum) na barra, porque o texto dizia "leve evasê" e "barra balançando". A IA completa o que o texto sugere. Por isso:
+- **Descreva a forma pela geometria, nunca por palavras que lembrem outra peça.** Proibido usar evasê, rodado, godê, soltinho, *flare*, *flowy* ou "barra balançando", a não ser que a peça tenha de verdade esse corte. Escreva assim: "peça única, laterais retas da cava até a barra, alargando só o necessário para o quadril".
+- **Mapeie as costuras.** Diga quais existem e escreva "sem nenhuma costura horizontal" (ou "a única costura horizontal é …"). Diga também qual é o **único** franzido, a única prega e o único recorte.
+- **A lista do que NÃO tem é obrigatória e inclui as invenções típicas da IA para aquele tipo de peça:**
+  - **Blusa ou regata:** peplum, babado, costura na cintura, camadas, manga, bolso.
+  - **Vestido:** costura na cintura, cinto, babado, fenda a mais, saia rodada.
+  - **Calça ou short:** pregas, cinto, barra dobrada, bolso a mais, rasgos.
+  - **Saia:** camadas, babado, fenda a mais.
+  - **Conjunto:** trocar as partes, mudar o comprimento de uma delas.
+- **Estampa:** descreva o desenho, a escala, as cores da estampa e a cor de fundo. Escreva "a estampa não muda de desenho, de tamanho, de cor nem de posição, e não vira lisa".
+- **Cor:** diga o nome preciso e a imagem de referência ("vermelho vivo profundo, exatamente como na imagem 3"). Escreva "sem mudar o tom".
+- **No Grok:** a regra 1 das REGRAS ABSOLUTAS é sempre **FORMA TRAVADA**, e o JSON tem o campo `"forma_travada"`. Em cada take, o campo "veste" diz "igual à imagem X". Os movimentos não podem pedir que a peça abra, rode ou balance, a menos que ela seja assim na foto.
+- **Peça de cima ou de baixo:** entra a regra "MESMO TAMANHO DAS IMAGENS" com a altura exata da barra, e a peça nunca vira vestido nem túnica.
+
 ## 5. Formato da entrega (curto, sem explicação longa)
 
 ```
@@ -117,6 +132,9 @@ No Flow: 🍌 Nano Banana · 9:16 · anexar sempre: 1 modelo, 2 cor A, 3 cor B, 
 Para economizar crédito: nada de explicar as regras, nada de repetir o que já foi dito. Depois da entrega, só uma linha: "Gere a Imagem 1 primeiro e me avise se o enquadramento ficou bom."
 
 ## 6. Autochecagem
+
+- [ ] Nenhuma palavra de forma que a peça não tem (evasê, rodado, flare, "barra balançando")? Costuras mapeadas? A lista do que NÃO tem inclui as invenções típicas daquele tipo de peça (seção 4.6)?
+- [ ] A regra 1 do Grok é FORMA TRAVADA e o JSON tem `"forma_travada"`?
 
 - [ ] As fotos foram lidas na ordem: 1 modelo, 2 a 4 cores, 5 cenário?
 - [ ] O look complementar, o calçado e os acessórios são iguais nas 5 imagens?

@@ -33,7 +33,7 @@ The same woman from image 1: <tipo de corpo, ex.: curvy plus-size body with full
 
 ## PIECE (o bloco que garante a fidelidade)
 ```
-She wears the <COR> <piece> (<nome preciso da cor>, exactly as in image <n>). THE <PIECE> (copy exactly from the product images, same model in every color): <tecido e acabamento>; <gola ou decote>; <manga ou alça>; <silhueta, ex.: straight relaxed column silhouette that skims her body without clinging and without flaring>; <cintura>; <bolsos>; <fendas>; <comprimento exato da barra>. No <tudo o que a peça NÃO tem: print, belt, drawstring, buttons, zipper, extra seams…>.
+She wears the <COR> <piece> (<nome preciso da cor>, exactly as in image <n>). THE <PIECE> (copy exactly from the product images, same model in every color): <tecido e acabamento>; <gola ou decote>; <manga ou alça>; <silhueta pela geometria, ex.: one-piece body with no horizontal seam anywhere, sides running straight down from the armholes, widening only as much as the hips need>; <cintura>; <bolsos>; <fendas>; <comprimento exato da barra>. No <tudo o que a peça NÃO tem, incluindo as invenções típicas da IA para esse tipo de peça (SKILL.md, seção 4.6): peplum, ruffle, flounce, tiers, waist seam, belt, drawstring, buttons, zipper, print, extra seams…>. Nunca use flare, A-line, flowy ou swing se a peça não tiver esse corte.
 ```
 
 ## AÇÃO DAS MÃOS (uma função para cada mão)

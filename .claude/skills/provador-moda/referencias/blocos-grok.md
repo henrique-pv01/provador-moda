@@ -5,11 +5,15 @@ Cada bloco é entregue num **único bloco de código**: primeiro o texto REGRAS 
 ## REGRAS ABSOLUTAS (no mesmo bloco de código, antes do JSON)
 ```
 REGRAS ABSOLUTAS, VALEM MAIS QUE QUALQUER OUTRA INSTRUÇÃO:
+0) FORMA TRAVADA (sempre a primeira regra; na entrega ela vira a regra 1 e as outras são renumeradas): <A PEÇA É … DO … ATÉ …>. <Costuras: "Não existe nenhuma costura horizontal…" ou "A única costura … é …">. Não existe <invenções típicas desse tipo de peça: babado, peplum, saia, camada, pala, cinto, pregas…>. <Forma pela geometria: laterais, barra, comprimento>. <Estampa, se tiver: desenho, escala e cores que não mudam e não somem>. A forma é exatamente a das imagens de referência em todos os quadros e não muda com nenhum movimento.
 1) PRIMEIRO QUADRO = IMAGEM <1 no A / 3 no B>, IGUAL. <No A: Do 0,00 ao 3,00 s ela continua vestindo a <peça da cor do gancho> e o <look complementar> da imagem 1. A roupa do corpo não muda, não troca de cor e não vira outra peça antes do corte seco dos 3,00 s.>
 2) ROSTO NUNCA APARECE. A borda de cima do quadro corta sempre na altura do queixo, em todos os planos: aberto, médio e close. Quando ela anda na direção da câmera, o corpo cresce no quadro e a cabeça sai por cima, nunca entra. A câmera nunca inclina para cima. Nos closes da parte de cima, o enquadramento para abaixo do queixo. Nos giros, o cabelo cobre a nuca e o perfil fica fora do quadro. Nenhum rosto, boca, nariz ou olho em espelho, em nenhum reflexo e em nenhum quadro. <No B: Neste bloco ela não anda na direção da câmera e não gira de frente para a lente.>
 3) <SÓ PARA PEÇA DE CIMA OU DE BAIXO: É UMA <BLUSA CURTA / SAIA…>, NUNCA UM VESTIDO. Em todos os quadros o look é: <peça> + <look complementar> + <calçado>. A peça termina <altura exata da barra>; <o look complementar> aparece sempre <até onde>. A peça nunca cresce, nunca vira vestido, túnica ou peça longa, e o <look complementar> nunca some.>
 4) PRODUTO 100% FIEL À FOTO DE REFERÊNCIA DE CADA COR, EM TODOS OS QUADROS. A forma da peça nunca muda com o movimento. <Liste as medidas que não podem mudar: altura da barra, tamanho das fendas, comprimento da manga, desenho da gola, cintura, bolsos, laço…>. O tecido mantém sempre o mesmo acabamento e a cor exata. Não aparece costura, botão, estampa, cinto, logo ou detalhe novo. Nas puxadinhas, só o pedacinho de tecido entre os dedos se mexe e volta exatamente ao lugar.
 ```
+
+## Campo "forma_travada" (logo depois de "formato", nos dois blocos)
+Uma frase com a forma da peça pela geometria, as costuras que existem, o único franzido ou prega e a lista do que não existe. Termine com "Igual às imagens X e Y em todos os quadros". Nos takes, o campo "veste" diz "<cor> igual à imagem X". Nas ações, troque "barra balançando" por "a peça acompanha o corpo, lisa" quando a peça não for rodada.
 
 ## Campo "camera" (texto fixo nos dois blocos)
 ```
