@@ -52,7 +52,7 @@ Use os modelos de `referencias/prompts-imagem.md`.
 3, 4 e 5. **Vestida em cada cor**, de corpo inteiro, cada uma com uma pose que mostra um detalhe (bolso, fenda, cordão, manga…).
 
 ### Passo 5. Escrever os blocos do Grok
-Use os modelos de `referencias/blocos-grok.md`. Antes de cada JSON vem sempre o texto **REGRAS ABSOLUTAS**.
+Use os modelos de `referencias/blocos-grok.md`. As **REGRAS ABSOLUTAS** ficam **dentro do mesmo bloco de código do JSON**, logo antes dele, para a pessoa copiar tudo de uma vez e colar no Grok. Nunca entregue as regras num bloco separado.
 
 ### Passo 6. Conferir (seção 6) e entregar (seção 5)
 
@@ -104,12 +104,14 @@ No Flow: 🍌 Nano Banana · 9:16 · anexar sempre: 1 modelo, 2 cor A, 3 cor B, 
 [prompt]
 
 ## BLOCO A (Grok). Anexar: imagens geradas 1, 2, 3, 4, 5
-[REGRAS ABSOLUTAS]
-[JSON]
+```
+[REGRAS ABSOLUTAS + JSON no mesmo bloco de código]
+```
 
 ## BLOCO B (Grok). Anexar: último quadro do A + imagens 3, 4, 5
-[REGRAS ABSOLUTAS]
-[JSON]
+```
+[REGRAS ABSOLUTAS + JSON no mesmo bloco de código]
+```
 ```
 
 Para economizar crédito: nada de explicar as regras, nada de repetir o que já foi dito. Depois da entrega, só uma linha: "Gere a Imagem 1 primeiro e me avise se o enquadramento ficou bom."
@@ -124,9 +126,11 @@ Para economizar crédito: nada de explicar as regras, nada de repetir o que já 
 - [ ] A câmera do gancho está a 1,8 m e a das demonstrações a 2,3 m, e nunca em plano aberto demais?
 - [ ] No vídeo, o gancho cabe em 3 s e os cortes são de 1 a 1,5 s, alternando cor e plano?
 - [ ] A câmera do vídeo está travada, só com zoom, e não há nenhum take parado?
-- [ ] As REGRAS ABSOLUTAS estão antes de cada JSON?
+- [ ] As REGRAS ABSOLUTAS estão antes de cada JSON, **no mesmo bloco de código** que ele?
 - [ ] As demonstrações usam os detalhes reais desta peça (veja a biblioteca em `referencias/blocos-grok.md`)?
 
 ## 7. Exemplo aprovado
 
 `referencias/exemplo-vestido-camiseta.md`: vestido camiseta midi em preto, marrom e vermelho, com o pacote completo que foi aprovado.
+
+`referencias/exemplo-regata-alca-elastico.md`: regata com alça de elástico franzida em vermelho, verde-sálvia e marrom (só parte de cima, com calça jeans), já com as REGRAS ABSOLUTAS no mesmo bloco de código do JSON.

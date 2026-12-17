@@ -1,8 +1,8 @@
 # Blocos de animação para o Grok
 
-Cada bloco é entregue assim: primeiro o texto REGRAS ABSOLUTAS (adaptado à peça), depois o JSON. São 10 s por bloco.
+Cada bloco é entregue num **único bloco de código**: primeiro o texto REGRAS ABSOLUTAS (adaptado à peça), uma linha em branco e depois o JSON, tudo junto para copiar e colar no Grok de uma vez. Nunca separe as regras do JSON. São 10 s por bloco.
 
-## REGRAS ABSOLUTAS (antes de cada JSON)
+## REGRAS ABSOLUTAS (no mesmo bloco de código, antes do JSON)
 ```
 REGRAS ABSOLUTAS, VALEM MAIS QUE QUALQUER OUTRA INSTRUÇÃO:
 1) ROSTO NUNCA APARECE. A borda de cima do quadro corta sempre na altura do queixo, em todos os planos: aberto, médio e close. Quando ela anda na direção da câmera, o corpo cresce no quadro e a cabeça sai por cima, nunca entra. Nos closes da parte de cima, o enquadramento para abaixo do queixo. Nos giros, o cabelo cobre a nuca e o perfil fica fora do quadro. Nenhum rosto, boca, nariz ou olho em espelho, em nenhum reflexo e em nenhum quadro.

@@ -19,6 +19,7 @@ Skill que gera o pacote de um vídeo de provador de moda feminina para Reels e T
 - `.claude/skills/provador-moda/referencias/prompts-imagem.md`: modelos dos 5 prompts de imagem
 - `.claude/skills/provador-moda/referencias/blocos-grok.md`: estrutura dos blocos A e B e a lista de demonstrações
 - `.claude/skills/provador-moda/referencias/exemplo-vestido-camiseta.md`: exemplo aprovado
+- `.claude/skills/provador-moda/referencias/exemplo-regata-alca-elastico.md`: exemplo da regata com alça de elástico
 - `provador-moda.zip`: a skill compactada, pronta para enviar no claude.ai
 
 ## Como usar
