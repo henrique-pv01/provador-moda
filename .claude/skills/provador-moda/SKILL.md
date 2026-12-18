@@ -129,7 +129,8 @@ Para economizar crédito: nada de explicar as regras, nada de repetir o que já 
 - [ ] A câmera do gancho está a 1,8 m e a das demonstrações a 2,3 m, e nunca em plano aberto demais?
 - [ ] No vídeo, o gancho cabe em 3 s e os cortes são de 1 a 1,5 s, alternando cor e plano?
 - [ ] A câmera do vídeo está travada, só com zoom, e não há nenhum take parado?
-- [ ] As REGRAS ABSOLUTAS estão antes de cada JSON?
+- [ ] As REGRAS ABSOLUTAS estão antes de cada JSON, com os 3 itens (rosto, produto e cor)?
+- [ ] Se a blusa cobre o cós, nenhuma pose ou take mexe na barra dela (bolso, cintura, pinçada)?
 - [ ] O B começa de uma imagem limpa, sem o último quadro do A, e todo take cita o número da imagem da sua cor?
 - [ ] As demonstrações usam os detalhes reais desta peça (veja a biblioteca em `referencias/blocos-grok.md`)?
 
@@ -137,6 +138,8 @@ Para economizar crédito: nada de explicar as regras, nada de repetir o que já 
 1. **Tom de cor diferente da foto:** resolvido com o hex medido e o COLOR LOCK (Passo 1 e seção 4.3).
 2. **Grok mudou a roupa e mostrou o rosto no A:** as REGRAS ABSOLUTAS não foram coladas junto do JSON. Sempre colar as duas coisas juntas.
 3. **Grok mostrou o rosto inteiro e reinventou a roupa no começo do B:** o B partia do último quadro do A. Agora o B começa de uma imagem limpa (veja `referencias/blocos-grok.md`).
+4. **Grok mudou o tom da peça no vídeo:** as REGRAS ABSOLUTAS agora têm o item 3, COR, com o hex de cada cor e a luz e a exposição travadas, inclusive nos closes. Em close de tecido escuro, o Grok tende a clarear.
+5. **Grok colocou a blusa para dentro da calça:** havia mão no bolso e pinçada na barra de uma blusa que cobre o cós. Quando a parte de cima cobre o cós ou os bolsos, nenhuma demonstração mexe na barra da blusa, nem no vídeo nem nas poses das imagens 3 a 5. As REGRAS dizem "a blusa fica sempre solta por fora".
 
 ## 8. Exemplo aprovado
 

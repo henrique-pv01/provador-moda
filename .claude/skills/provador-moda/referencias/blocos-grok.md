@@ -6,7 +6,8 @@ Cada bloco é entregue assim: primeiro o texto REGRAS ABSOLUTAS (adaptado à pe�
 ```
 REGRAS ABSOLUTAS, VALEM MAIS QUE QUALQUER OUTRA INSTRUÇÃO:
 1) ROSTO NUNCA APARECE. A borda de cima do quadro corta sempre na altura do queixo, em todos os planos: aberto, médio e close. Quando ela anda na direção da câmera, o corpo cresce no quadro e a cabeça sai por cima, nunca entra. Nos closes da parte de cima, o enquadramento para abaixo do queixo. Nos giros, o cabelo cobre a nuca e o perfil fica fora do quadro. Nenhum rosto, boca, nariz ou olho em espelho, em nenhum reflexo e em nenhum quadro.
-2) PRODUTO 100% FIEL À FOTO DE REFERÊNCIA DE CADA COR, EM TODOS OS QUADROS. A forma da peça nunca muda com o movimento. <Liste as medidas que não podem mudar: altura da barra, tamanho das fendas, comprimento da manga, desenho da gola, cintura, bolsos, laço…>. O tecido mantém sempre o mesmo acabamento e o tom exato da foto de cada cor (<cor: hex medido>), sem clarear, escurecer, saturar ou puxar para outro tom com a luz ou o movimento. Não aparece costura, botão, estampa, cinto, logo ou detalhe novo. Nas puxadinhas, só o pedacinho de tecido entre os dedos se mexe e volta exatamente ao lugar.
+2) PRODUTO 100% FIEL À FOTO DE REFERÊNCIA DE CADA COR, EM TODOS OS QUADROS. A forma da peça nunca muda com o movimento. <Liste as medidas que não podem mudar: altura da barra, tamanho das fendas, comprimento da manga, desenho da gola, cintura, bolsos, laço…>. O tecido mantém sempre o mesmo acabamento e o tom exato da foto de cada cor (<cor: hex medido>), sem clarear, escurecer, saturar ou puxar para outro tom com a luz ou o movimento. Não aparece costura, botão, estampa, cinto, logo ou detalhe novo. Nas puxadinhas, só o pedacinho de tecido entre os dedos se mexe e volta exatamente ao lugar. <Se a blusa é usada por fora: A blusa fica sempre solta por fora da calça, cobrindo o cós, em todos os quadros; nunca é colocada para dentro, nunca é presa no cós e nunca sobe.>
+3) COR IDÊNTICA À IMAGEM DE CADA COR, EM TODOS OS QUADROS. <cor 1: hex>, <cor 2: hex>, <cor 3: hex>. A luz, a exposição e o contraste ficam iguais aos das imagens anexadas do começo ao fim, inclusive nos zooms e nos closes. Sem ajuste automático de exposição, sem filtro, sem correção de cor. O tecido não clareia, não escurece, não satura e não puxa para outro tom (<desvios proibidos por cor, ex.: vermelho nunca escarlate ou alaranjado; preto nunca acinzentado; azul nunca royal>).
 ```
 
 ## Campo "camera" (texto fixo nos dois blocos)
@@ -53,6 +54,7 @@ Testado: quando o B partia do último quadro do A (ela no meio do passo, com a c
 Regra: a cor nunca se repete em dois takes seguidos, e o tipo de plano também não.
 
 ## Biblioteca de demonstrações (escolha pelo que a peça tem)
+**Atenção (testado):** quando a blusa cobre o cós e os bolsos, **não use** bolso, mão na cintura por baixo da blusa nem pinçar a barra da blusa. O Grok coloca a blusa para dentro e muda o modelo. Nesse caso, mostre a calça pela perna (palma na coxa, passos, giro) e a blusa pela manga, pelo balanço solto da barra e pelo giro.
 - **Bolso:** as mãos entram até os nós dos dedos, afastam a abertura e saem.
 - **Fenda:** o passo abre a fenda alguns centímetros; a palma desce até a fenda.
 - **Cordão:** os dedos puxam as pontas do laço e soltam; zoom nas ponteiras.
