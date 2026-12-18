@@ -6,7 +6,7 @@ Cada bloco é entregue assim: primeiro o texto REGRAS ABSOLUTAS (adaptado à pe�
 ```
 REGRAS ABSOLUTAS, VALEM MAIS QUE QUALQUER OUTRA INSTRUÇÃO:
 1) ROSTO NUNCA APARECE. A borda de cima do quadro corta sempre na altura do queixo, em todos os planos: aberto, médio e close. Quando ela anda na direção da câmera, o corpo cresce no quadro e a cabeça sai por cima, nunca entra. Nos closes da parte de cima, o enquadramento para abaixo do queixo. Nos giros, o cabelo cobre a nuca e o perfil fica fora do quadro. Nenhum rosto, boca, nariz ou olho em espelho, em nenhum reflexo e em nenhum quadro.
-2) PRODUTO 100% FIEL À FOTO DE REFERÊNCIA DE CADA COR, EM TODOS OS QUADROS. A forma da peça nunca muda com o movimento. <Liste as medidas que não podem mudar: altura da barra, tamanho das fendas, comprimento da manga, desenho da gola, cintura, bolsos, laço…>. O tecido mantém sempre o mesmo acabamento e a cor exata. Não aparece costura, botão, estampa, cinto, logo ou detalhe novo. Nas puxadinhas, só o pedacinho de tecido entre os dedos se mexe e volta exatamente ao lugar.
+2) PRODUTO 100% FIEL À FOTO DE REFERÊNCIA DE CADA COR, EM TODOS OS QUADROS. A forma da peça nunca muda com o movimento. <Liste as medidas que não podem mudar: altura da barra, tamanho das fendas, comprimento da manga, desenho da gola, cintura, bolsos, laço…>. O tecido mantém sempre o mesmo acabamento e o tom exato da foto de cada cor (<cor: hex medido>), sem clarear, escurecer, saturar ou puxar para outro tom com a luz ou o movimento. Não aparece costura, botão, estampa, cinto, logo ou detalhe novo. Nas puxadinhas, só o pedacinho de tecido entre os dedos se mexe e volta exatamente ao lugar.
 ```
 
 ## Campo "camera" (texto fixo nos dois blocos)

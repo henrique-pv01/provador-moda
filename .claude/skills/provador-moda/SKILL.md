@@ -31,6 +31,8 @@ Você não gera imagem nem vídeo e não escreve narração, porque a pessoa gra
 ### Passo 1. Ler a peça
 Anote: tipo (vestido, calça, conjunto, blusa, short, macacão), tecido aparente, gola ou decote, manga ou alça, cintura (elástico, cordão, cinto), bolsos, fendas, zíper, botões, babados, estampa, comprimento exato da barra e as 3 cores com nome preciso ("marrom chocolate", "vermelho vivo").
 
+**Tom exato da cor (obrigatório):** meça a cor de cada peça direto na foto de produto, com Python/PIL, tirando a mediana de um trecho liso do tecido, longe de sombra e de brilho. Anote o hex de cada cor (ex.: vermelho `#9b0415`). Se a mesma cor aparece em duas fotos com tons diferentes (ex.: a modelo da foto 1 vestindo a peça sob outra luz), vale **só a foto de produto daquela cor**, e o prompt manda ignorar a cor da roupa da foto 1.
+
 ### Passo 2. Completar o look
 - **Conjunto ou peça inteira** (vestido, macacão): não acrescente roupa.
 - **Só parte de cima:** escolha uma parte de baixo neutra que combine com as 3 cores (por exemplo, calça pantalona preta ou legging preta).
@@ -68,7 +70,7 @@ Use os modelos de `referencias/blocos-grok.md`. Antes de cada JSON vem sempre o 
 - **Não use plano aberto demais** (3,5 m, modelo ocupando 65% do quadro). Foi testado e ficou ruim: a modelo some no cenário.
 
 ### 4.3 Produto 100% fiel
-Em todo prompt entra o bloco **THE DRESS / THE PIECE**, com a peça descrita item por item: tecido, gola, manga, silhueta, bolsos, fendas, barra e a lista do que **não** existe nela (estampa, cinto, botões, zíper…). Em cada imagem, diga qual foto de referência tem a cor exata.
+Em todo prompt entra o bloco **THE DRESS / THE PIECE**, com a peça descrita item por item: tecido, gola, manga, silhueta, bolsos, fendas, barra e a lista do que **não** existe nela (estampa, cinto, botões, zíper…). Em cada imagem, diga qual foto de referência tem a cor exata e inclua o bloco **COLOR LOCK** (veja `referencias/prompts-imagem.md`), com o nome da cor, o hex medido e o que a cor **não** pode virar (mais clara, mais viva, alaranjada, rosada, esverdeada…). O COLOR LOCK vale para a peça vestida e também para a peça dentro do saquinho ou aberta na mão.
 
 ### 4.4 Corpo
 Preserve o corpo da foto 1 (curvilíneo ou plus size, quando for o caso). Nunca emagreça nem remodele. Use o bloco BODY AND SKIN REALISM nos braços, mãos e pernas, e não no rosto.
@@ -120,6 +122,7 @@ Para economizar crédito: nada de explicar as regras, nada de repetir o que já 
 - [ ] O look complementar, o calçado e os acessórios são iguais nas 5 imagens?
 - [ ] O saquinho tem **1 peça só**?
 - [ ] Todo prompt tem FACE OUT OF FRAME e a borda do quadro cortando no queixo?
+- [ ] Todo prompt tem COLOR LOCK com o hex medido de cada cor que aparece na imagem?
 - [ ] Todo prompt tem o bloco da peça completo, com a lista do que ela **não** tem?
 - [ ] A câmera do gancho está a 1,8 m e a das demonstrações a 2,3 m, e nunca em plano aberto demais?
 - [ ] No vídeo, o gancho cabe em 3 s e os cortes são de 1 a 1,5 s, alternando cor e plano?

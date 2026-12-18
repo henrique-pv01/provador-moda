@@ -55,6 +55,12 @@ With both hands raised to shoulder height, she holds 1 <COR> <piece> open in fro
 - **Cordão ou elástico:** `Both hands hold the two drawstring ends at the front of the waistband, as if finishing the bow, the gold tips hanging below her fingers.`
 - **Cintura ou mão no quadril:** `Her right hand rests on her waist, her left arm relaxed, weight on one leg, one knee softly bent.`
 
+## COLOR LOCK (logo depois do bloco PIECE, e de novo para a peça do saquinho ou da mão)
+Use o hex medido na foto de produto (SKILL.md, Passo 1).
+```
+COLOR LOCK: the <COR> fabric must match the exact color of image <n>: <nome preciso da cor>, approximately hex <#xxxxxx>, same hue, same saturation, same darkness. Copy the color from image <n> only; ignore the color of any garment worn in image 1. The room's daylight must not shift it: no warm or cool tint on the fabric, no color grading, no filter, no brightening, no fading. Natural shading only: folds a little darker, lit areas a little lighter, the base color unchanged. The <COR> must not turn <desvios proibidos, ex.: brighter scarlet, orange-red, pinkish, wine-purple / lighter blue, royal blue, grayish / charcoal gray, brownish>.
+```
+
 ## BODY REALISM + ANCHOR + LOCKS (sempre no fim, texto fixo)
 ```
 BODY AND SKIN REALISM: real unretouched skin on the arms, hands and calves exactly as in image 1: natural uneven skin tone, fine creases at the knuckles and elbows, a few tiny moles. Her body keeps the same proportions as image 1, never slimmed or reshaped. No smoothing, no plastic skin, no glow. The woman is the same woman from image 1. Preserve her exact body shape and proportions, skin tone, hair color, hair length and accessories. Photorealistic raw candid iPhone photo, vertical 9:16, slight lens grain, no AI glow. No text. No logos. BODY AND HANDS: realistic human anatomy, the person has exactly two arms and two hands, each hand clearly attached to its own arm and shoulder, natural proportions and finger count. The hands hold <only what this description names / nothing>. FACE OUT OF FRAME: the face never appears, not in the frame and not as a reflection; the mirror reflects only the room.
