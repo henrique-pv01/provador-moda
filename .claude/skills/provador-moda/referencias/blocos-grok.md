@@ -32,10 +32,16 @@ Ritmo de vídeo de provador para Reels: corte seco a cada 1 a 1,5 segundo, sempr
 | 8,00–9,00 | CLOSE, cor 1: puxadinha na manga, alça ou barra |
 | 9,00–10,00 | PLANO ABERTO, cor 2: começa a andar na direção da câmera (o B continua daqui) |
 
-## Estrutura do BLOCO B (anexar o último quadro do A e as imagens 3, 4 e 5)
+## Estrutura do BLOCO B (anexar só as imagens 3, 4 e 5, nunca o último quadro do A)
+O B **não continua o A**. Ele começa limpo, de uma das imagens geradas, e a emenda com o A é um corte seco no editor.
+Testado: quando o B partia do último quadro do A (ela no meio do passo, com a cabeça saindo do quadro), o Grok reenquadrou, mostrou o rosto inteiro e reinventou a roupa.
+- O primeiro quadro do B é a imagem de uma cor **diferente** da última cor do A, copiada exatamente.
+- **Todo take do B cita a imagem da sua cor**, como no A: "PLANO MÉDIO, AZUL-MARINHO (imagem 3)".
+- O primeiro take do B fica **no lugar**, sem passo na direção da câmera.
+
 | Tempo | Take |
 |---|---|
-| 0,00–1,30 | PLANO ABERTO: completa o passo do A e as mãos vão ao quadril |
+| 0,00–1,30 | PLANO ABERTO, cor diferente da última do A, desde o primeiro quadro da imagem dessa cor: as mãos vão ao quadril, com balanço no lugar |
 | 1,30–2,60 | PLANO MÉDIO, outra cor: bolsos e balanço do quadril |
 | 2,60–3,80 | CLOSE, mesma cor: a palma desliza até a barra ou o detalhe |
 | 3,80–5,10 | PLANO ABERTO, outra cor: giro no lugar até três quartos de costas e volta |

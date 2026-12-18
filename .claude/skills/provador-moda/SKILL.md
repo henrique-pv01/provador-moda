@@ -109,10 +109,12 @@ No Flow: 🍌 Nano Banana · 9:16 · anexar sempre: 1 modelo, 2 cor A, 3 cor B, 
 [REGRAS ABSOLUTAS]
 [JSON]
 
-## BLOCO B (Grok). Anexar: último quadro do A + imagens 3, 4, 5
+## BLOCO B (Grok). Anexar: só as imagens 3, 4, 5 (nunca o último quadro do A)
 [REGRAS ABSOLUTAS]
 [JSON]
 ```
+
+Logo abaixo dos títulos dos blocos, uma linha: "Cole as REGRAS ABSOLUTAS e o JSON juntos, no mesmo campo do Grok."
 
 Para economizar crédito: nada de explicar as regras, nada de repetir o que já foi dito. Depois da entrega, só uma linha: "Gere a Imagem 1 primeiro e me avise se o enquadramento ficou bom."
 
@@ -128,8 +130,14 @@ Para economizar crédito: nada de explicar as regras, nada de repetir o que já 
 - [ ] No vídeo, o gancho cabe em 3 s e os cortes são de 1 a 1,5 s, alternando cor e plano?
 - [ ] A câmera do vídeo está travada, só com zoom, e não há nenhum take parado?
 - [ ] As REGRAS ABSOLUTAS estão antes de cada JSON?
+- [ ] O B começa de uma imagem limpa, sem o último quadro do A, e todo take cita o número da imagem da sua cor?
 - [ ] As demonstrações usam os detalhes reais desta peça (veja a biblioteca em `referencias/blocos-grok.md`)?
 
-## 7. Exemplo aprovado
+## 7. Lições dos testes (não repetir)
+1. **Tom de cor diferente da foto:** resolvido com o hex medido e o COLOR LOCK (Passo 1 e seção 4.3).
+2. **Grok mudou a roupa e mostrou o rosto no A:** as REGRAS ABSOLUTAS não foram coladas junto do JSON. Sempre colar as duas coisas juntas.
+3. **Grok mostrou o rosto inteiro e reinventou a roupa no começo do B:** o B partia do último quadro do A. Agora o B começa de uma imagem limpa (veja `referencias/blocos-grok.md`).
+
+## 8. Exemplo aprovado
 
 `referencias/exemplo-vestido-camiseta.md`: vestido camiseta midi em preto, marrom e vermelho, com o pacote completo que foi aprovado.
