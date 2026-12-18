@@ -58,7 +58,7 @@ Regra: a cor nunca se repete em dois takes seguidos, e o tipo de plano também n
 **Atenção (testado):** quando a blusa cobre o cós e os bolsos, **não use** bolso, mão na cintura por baixo da blusa nem pinçar a barra da blusa. O Grok coloca a blusa para dentro e muda o modelo. Nesse caso, mostre a calça pela perna (palma na coxa, passos, giro) e a blusa pela manga, pelo balanço solto da barra e pelo giro.
 - **Bolso:** as mãos entram até os nós dos dedos, afastam a abertura e saem.
 - **Fenda:** o passo abre a fenda alguns centímetros; a palma desce até a fenda.
-- **Cordão:** os dedos puxam as pontas do laço e soltam; zoom nas ponteiras.
+- **Cordão:** os dedos puxam as pontas do laço e soltam; zoom nas ponteiras. Use em 1 take só. Nas REGRAS, diga quantas pontas existem e que nada fica pendurado nas laterais (testado: o Grok inventou tiras soltas dos dois lados).
 - **Elástico:** os polegares puxam o cós para a frente, soltam e o cós volta.
 - **Cinto ou fivela:** a ponta dos dedos percorre o cinto até a fivela; zoom.
 - **Manga ou babado:** dois dedos levantam a barra da manga ou o babado e soltam.
