@@ -140,6 +140,7 @@ Para economizar crédito: nada de explicar as regras, nada de repetir o que já 
 3. **Grok mostrou o rosto inteiro e reinventou a roupa no começo do B:** o B partia do último quadro do A. Agora o B começa de uma imagem limpa (veja `referencias/blocos-grok.md`).
 4. **Grok mudou o tom da peça no vídeo:** as REGRAS ABSOLUTAS agora têm o item 3, COR, com o hex de cada cor e a luz e a exposição travadas, inclusive nos closes. Em close de tecido escuro, o Grok tende a clarear.
 5. **Grok colocou a blusa para dentro da calça:** havia mão no bolso e pinçada na barra de uma blusa que cobre o cós. Quando a parte de cima cobre o cós ou os bolsos, nenhuma demonstração mexe na barra da blusa, nem no vídeo nem nas poses das imagens 3 a 5. As REGRAS dizem "a blusa fica sempre solta por fora".
+6. **Grok trocou as partes da peça entre as cores no B:** uma das cores tinha outro modelo de blusa. Agora, quando uma cor tem modelo diferente, ela fica fora do B (veja `referencias/blocos-grok.md`). Nas REGRAS, escreva também o comprimento da blusa em relação ao cós e ao laço (ex.: "a barra cobre o cós e o nó do laço; só as pontas aparecem").
 
 ## 8. Exemplo aprovado
 

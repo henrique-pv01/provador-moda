@@ -39,6 +39,7 @@ Testado: quando o B partia do último quadro do A (ela no meio do passo, com a c
 - O primeiro quadro do B é a imagem de uma cor **diferente** da última cor do A, copiada exatamente.
 - **Todo take do B cita a imagem da sua cor**, como no A: "PLANO MÉDIO, AZUL-MARINHO (imagem 3)".
 - O primeiro take do B fica **no lugar**, sem passo na direção da câmera.
+- **Cor com modelo diferente** (ex.: uma cor com outra blusa): ela **não entra no B**. O B alterna só as cores do mesmo modelo e anexa só as imagens delas. No A, ela aparece em no máximo 2 takes. Testado: no B, misturando os dois modelos, o Grok trocou as partes entre as cores. A azul ganhou a manga de babado e a preta ficou cropped, com o laço à mostra.
 
 | Tempo | Take |
 |---|---|
