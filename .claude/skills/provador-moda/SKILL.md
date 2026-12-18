@@ -146,3 +146,5 @@ Para economizar crédito: nada de explicar as regras, nada de repetir o que já 
 ## 8. Exemplo aprovado
 
 `referencias/exemplo-vestido-camiseta.md`: vestido camiseta midi em preto, marrom e vermelho, com o pacote completo que foi aprovado.
+
+`referencias/exemplo-conjunto-pantalona.md`: conjunto de blusa e calça pantalona com laço, em azul-marinho, preto e vermelho, em que uma das cores tem outro modelo. Tem o Bloco B final aprovado, com as REGRAS de 3 itens (rosto, produto e cor). **Use este B como modelo** sempre que a peça tiver laço, blusa por fora ou uma cor de modelo diferente.
