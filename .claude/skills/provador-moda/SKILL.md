@@ -79,7 +79,7 @@ Preserve o corpo da foto 1 (curvilíneo ou plus size, quando for o caso). Nunca 
 - **Câmera travada no tripé:** nunca gira, nunca faz pan, nunca anda e nunca mostra partes do cenário fora da imagem. Só faz zoom de aproximação a partir do mesmo ponto.
 - **Gancho em 3 s:** rasga o saquinho, solta o saquinho de lado só com o braço (sem inclinar o corpo), abre a peça e corta.
 - **Depois do gancho, só demonstrações dinâmicas**, no ritmo do vídeo de referência da calça: corte seco a cada 1 a 1,5 s, sempre trocando a cor e o tipo de plano:
-  - **Plano aberto:** 2 passos na direção da câmera, giro de três quartos, passo de lado. Quando ela anda na direção da câmera, o quadro mostra **no máximo até o queixo**: a câmera não sobe nem recua para acompanhar a cabeça, que sai por cima do quadro. Ela nunca se inclina nem se abaixa.
+  - **Plano aberto:** passo de lado e volta, giro de três quartos, virar de frente com um passo no lugar. **Nunca andar na direção da câmera** (testado: o Grok reenquadra e mostra o rosto). Ela também nunca se inclina nem se abaixa.
   - **Plano médio na cintura:** mãos nos bolsos, puxar o elástico, balançar o quadril.
   - **Close de detalhe:** palma deslizando no tecido, dedos no cordão, na manga ou na gola.
 - **Cada corte recomeça da imagem daquela cor:** em todo take de demonstração escreva "corte seco para a imagem N exata" e repita a roupa daquela cor em poucas palavras. Sem isso o Grok transforma uma roupa na outra e muda o formato da peça (testado).
