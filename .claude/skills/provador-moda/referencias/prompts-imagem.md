@@ -3,8 +3,8 @@
 Antes de escrever, olhe as imagens de `enquadramento/`: elas mostram o resultado esperado de cada prompt.
 
 Cada prompt é **um parágrafo só**, em inglês, montado com os blocos abaixo nesta ordem:
-- **Gancho (imagens 1 e 2):** REFS → CAMERA GANCHO → ROOM → HANDS → AÇÃO DO GANCHO → PIECE (uma vez, vale para as 3 cores) → COLOR LOCK das 3 cores → REALISM + LOCKS.
-- **Demonstrações (imagens 3, 4 e 5):** REFS → CAMERA DEMONSTRAÇÃO → REAL-WORLD SCALE → ROOM → WOMAN → (o que ela veste) → PIECE → COLOR LOCK → POSE → REALISM + LOCKS.
+- **Gancho (imagens 1 e 2):** REFS → CAMERA GANCHO → ROOM → HANDS → AÇÃO DO GANCHO → PIECE (uma vez, vale para as 3 cores) → FABRIC LOCK → COLOR LOCK das 3 cores → REALISM + LOCKS.
+- **Demonstrações (imagens 3, 4 e 5):** REFS → CAMERA DEMONSTRAÇÃO → REAL-WORLD SCALE → ROOM → WOMAN → (o que ela veste) → PIECE → FABRIC LOCK → COLOR LOCK → POSE → REALISM + LOCKS.
 
 Troque tudo o que está entre `<>`. Repita os blocos inteiros em todos os prompts, porque cada prompt precisa funcionar sozinho.
 
@@ -29,7 +29,7 @@ HANDS: the forearms and hands of the same woman from image 1: <tom de pele>, rea
 
 ## AÇÃO DO GANCHO: imagem 1 (peças saindo do saquinho)
 ```
-The upper hand holds the top of 3 <pieces> stacked one behind the other, all open and flat, front facing the lens: the <COR DA FRENTE> <piece> in front, fully visible; the <COR DO MEIO> <piece> right behind it, shifted about 4 cm up and 4 cm to the right; the <COR DE TRÁS> <piece> at the back, shifted another 4 cm up and to the right, so the top edge and the right side of each color show, slightly misaligned. The thumb of the upper hand holds the <COR DO MEIO> and the <COR DE TRÁS> pieces together, and the other fingers hold the <COR DA FRENTE> piece. The lower half of the 3 pieces is still inside 1 clear transparent plastic bag: its open top edge crosses the pieces at about mid-height, and the lower hand pinches the bottom corner of the bag, pulling it down and off the pieces. The pieces are clearly visible through the plastic, which has natural creases and soft light reflections. The bag has no label, sticker or print. Exactly 3 pieces, one of each color, nothing else in the bag.
+The upper hand holds the top of 3 <pieces> stacked one behind the other, all open and flat, front facing the lens: the <COR DA FRENTE> <piece> in front, fully visible; the <COR DO MEIO> <piece> right behind it, shifted about 4 cm up and 4 cm to the right; the <COR DE TRÁS> <piece> at the back, shifted another 4 cm up and to the right, so the top edge and the right side of each color show, slightly misaligned. The thumb of the upper hand holds the <COR DO MEIO> and the <COR DE TRÁS> pieces together, and the other fingers hold the <COR DA FRENTE> piece. All 3 pieces are inside 1 clear transparent plastic bag, which covers a little more than the lower half of all 3 of them together: the open top edge of the bag crosses the 3 pieces horizontally at about 40% of their height from the top, <logo abaixo de quê, ex.: just below the waistbands and the pocket openings>, so <o que fica para fora, ex.: the waistbands and buttons of the 3 colors> stick out above the bag, and everything below it, <ex.: the legs, the front seams and the hems of all 3 pieces>, is inside the bag, seen through the plastic. The bag is wide enough to hold the 3 stacked pieces together, its sides wrapping around all 3; no piece hangs outside the bag below its top edge. The lower hand pinches the bottom corner of the bag, pulling it down. The plastic has natural creases and soft light reflections. The bag has no label, sticker or print. Exactly 3 pieces, one of each color, nothing else in the bag.
 ```
 
 ## AÇÃO DO GANCHO: imagem 2 (peças na mão)
@@ -66,7 +66,14 @@ She wears the <COR> <piece> (<nome preciso da cor>, exactly as in image <n>). TH
 ```
 No gancho, sem "She wears": `THE <PIECE> (the same model in the 3 colors, copy exactly from the product images): …`
 
-## COLOR LOCK (logo depois do bloco PIECE; no gancho, um para cada uma das 3 cores)
+## FABRIC LOCK (logo depois do bloco PIECE, em todos os prompts)
+Antes de escrever, amplie um trecho da peça na foto de produto (crop com PIL) e descreva o que se vê de verdade: liso ou com textura, fosco ou com brilho, peso, como estica no corpo, que tipo de vinco forma, cor da linha das costuras. Não invente textura que não aparece (ex.: "canelado" num tecido liso vira veludo cotelê na imagem).
+```
+FABRIC LOCK: the fabric is exactly the one in images 2, 3 and 4: <tecido real, ex.: medium-weight stretch bengaline suiting fabric, smooth and dense, with a soft matte finish and only a very faint soft sheen on the lit areas; no visible weave, no visible ribs, no grain lines>; <estrutura, ex.: tailored and structured, it holds the shape of the piece>. On the body <como se comporta, ex.: it stretches smoothly over the hips and thighs, forming only a few soft, shallow horizontal tension creases at the hips and thighs, exactly as in images 2, 3 and 4>. <costuras, ex.: All seams are neat flat topstitching in thread of the same color>. The fabric must never look like <tecidos proibidos, ex.: denim or jeans, cotton twill with visible diagonal weave, corduroy, ribbed knit, T-shirt jersey, shiny spandex or legging fabric, scuba or neoprene, linen, satin, suede or leather>; never wrinkled, crumpled, fuzzy, pilled, glossy or plastic-looking.
+```
+No gancho, acrescente: `Held in the hand, the fabric hangs flat and smooth with its own structured body, with only soft natural folds, never crumpled.`
+
+## COLOR LOCK (logo depois do FABRIC LOCK; no gancho, um para cada uma das 3 cores)
 ```
 COLOR LOCK: the <COR> fabric must match the exact color of image <n>: <nome preciso da cor>, approximately hex <#xxxxxx>, same hue, same saturation, same darkness. Copy the color from image <n> only; ignore the color of any garment worn in image 1. The room's light must not shift it: no warm or cool tint on the fabric, no color grading, no filter, no brightening, no fading. Natural shading only: folds a little darker, lit areas a little lighter, the base color unchanged. The <COR> must not turn <desvios proibidos>.
 ```

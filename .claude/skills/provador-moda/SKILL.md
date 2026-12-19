@@ -57,7 +57,7 @@ Anote: tipo (vestido, calça, short, conjunto, blusa, macacão), tecido aparente
 
 ### Passo 4. Escrever os 5 prompts de imagem
 Use os modelos de `referencias/prompts-imagem.md`.
-1. **Gancho, saquinho:** a mão de cima segura as 3 peças abertas pela parte de cima; a metade de baixo delas ainda está dentro do saquinho transparente aberto, e a mão de baixo puxa o saquinho pela ponta de baixo.
+1. **Gancho, saquinho:** a mão de cima segura as 3 peças abertas pela parte de cima. **As 3 peças estão juntas dentro do saquinho transparente**, que cobre um pouco mais que a metade de baixo delas (a borda aberta cruza as 3 a cerca de 40% da altura, a partir de cima). Só a parte de cima das 3 cores fica para fora. A mão de baixo puxa o saquinho pela ponta de baixo.
 2. **Gancho, peças na mão:** igual à 1, sem o saquinho. A mão de baixo segura a barra da peça da frente. O saquinho vazio fica amassado na cama.
 3, 4 e 5. **Vestida em cada cor**, em pé, de frente, braços soltos ao lado do corpo, **nada nas mãos**, com o enquadramento da seção 4.2.
 
@@ -82,7 +82,7 @@ Veja as imagens de `referencias/enquadramento/`.
 - **Nunca** mostre o quarto inteiro encolhido atrás dela. Foi testado: com a câmera longe e o quarto todo no quadro, os móveis ficaram pequenos e ela pareceu gigante. Com a câmera longe demais (3,5 m), ela sumiu no cenário. O plano fechado com os móveis ao lado resolve os dois problemas.
 
 ### 4.3 Produto 100% fiel
-Em todo prompt entra o bloco **THE PIECE** (THE DRESS, THE SHORTS…), com a peça descrita item por item: tecido, gola, manga, silhueta, bolsos, fendas, barra e a lista do que **não** existe nela (estampa, cinto, botões, zíper…). Em cada imagem, diga qual foto de referência tem a cor exata e inclua o bloco **COLOR LOCK** com o nome da cor, o hex medido e o que a cor **não** pode virar. No gancho, as 3 peças aparecem juntas: inclua o COLOR LOCK das 3 cores.
+Em todo prompt entra o bloco **THE PIECE** (THE DRESS, THE SHORTS…), com a peça descrita item por item: tecido, gola, manga, silhueta, bolsos, fendas, barra e a lista do que **não** existe nela (estampa, cinto, botões, zíper…). Logo depois vem o **FABRIC LOCK**: o tecido real, visto de perto na foto de produto (amplie um trecho com PIL), como ele estica e vinca no corpo, e a lista dos tecidos que ele **não** pode virar (jeans, sarja, veludo cotelê, malha, lycra brilhante, neoprene…). Em cada imagem, diga qual foto de referência tem a cor exata e inclua o bloco **COLOR LOCK** com o nome da cor, o hex medido e o que a cor **não** pode virar. No gancho, as 3 peças aparecem juntas: inclua o COLOR LOCK das 3 cores.
 
 ### 4.4 Corpo
 Preserve o corpo da foto 1 (curvilíneo ou plus size, quando for o caso). Nunca emagreça nem remodele. Use o bloco BODY AND SKIN REALISM nos braços, mãos e pernas, e não no rosto.
@@ -139,6 +139,8 @@ Para economizar crédito: nada de explicar as regras, nada de repetir o que já 
 - [ ] Todo prompt tem FACE OUT OF FRAME?
 - [ ] Todo prompt tem COLOR LOCK com o hex medido de cada cor que aparece na imagem (as 3 no gancho)?
 - [ ] Todo prompt tem o bloco da peça completo, com a lista do que ela **não** tem?
+- [ ] Todo prompt tem FABRIC LOCK, descrito a partir do tecido ampliado na foto de produto, sem textura inventada?
+- [ ] Na imagem 1, as 3 peças estão dentro do saquinho, coberto um pouco mais que a metade de baixo?
 - [ ] No vídeo, as peças nunca são sacudidas e caem uma por vez?
 - [ ] A câmera do vídeo está travada, só com zoom, e não há nenhum take parado?
 - [ ] As REGRAS ABSOLUTAS estão antes de cada JSON, com os 3 itens (rosto, produto e cor)?
@@ -157,6 +159,9 @@ Para economizar crédito: nada de explicar as regras, nada de repetir o que já 
 7. **Grok criou tiras soltas nas laterais do quadril:** em peça com laço, faixa ou cordão, conte nas REGRAS quantas pontas existem e de onde saem. Proíba tiras soltas nas laterais. No máximo 1 take mexe no laço.
 8. **A modelo ficou gigante e os móveis pequenos:** a câmera estava longe e o quarto inteiro aparecia atrás dela. Agora as demonstrações são em plano fechado, com ela ao lado dos móveis e o bloco REAL-WORLD SCALE (seção 4.2).
 9. **O Nano Banana copiou a roupa que a modelo da foto 1 vestia:** quando a foto 1 tem uma peça parecida (ex.: vestido de tela aberta), o prompt diz que ela é outra peça e manda nunca copiá-la. No bloco da peça, diga onde o tecido é fechado e onde é vazado.
+
+10. **O tecido saiu diferente do produto:** o prompt descrevia uma textura que a foto não mostra ("canelado fino" numa bengaline lisa), e não havia trava de tecido. Agora todo prompt tem o FABRIC LOCK, escrito depois de ampliar o tecido na foto de produto.
+11. **O saquinho ficou só atrás ou só na metade das peças:** agora o prompt diz que as 3 peças estão juntas dentro do saquinho, que cobre um pouco mais que a metade de baixo delas, com a borda a cerca de 40% da altura.
 
 ## 8. Exemplos aprovados
 
