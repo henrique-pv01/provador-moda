@@ -212,6 +212,7 @@ Para economizar crédito: nada de explicar as regras, nada de repetir o que já 
 
 21. **No Muse, o gancho não saiu nada parecido com o combinado:** o Muse recebia o bloco do Grok, com várias imagens e cortes num prompt só. Agora há o formato do Muse (`referencias/blocos-muse.md`): sempre 2 blocos (A e B), ações por segundo, cortes nomeados por imagem e mãos nomeadas (esquerda segura, direita puxa o saquinho e tira as peças).
 
+25. **No Muse, depois do saquinho a mão ficou alisando a preta e a roxa nem saiu:** a "balançadinha" e o corte para a imagem 2 no meio do gancho viraram alisar a peça. Agora, no Muse, o gancho é um plano contínuo da imagem 1, sem balançadinha e sem corte: assim que o saquinho sai, a direita já pega a barra da preta e tira do quadro do mesmo jeito que tirou o saquinho, depois a roxa, e sobra a vermelha. O prompt proíbe alisar, passar a mão ou tocar a frente das peças.
 24. **Mudar o jeito de tirar as peças estragou a animação:** pegar a ponta de cima ao lado do dedão ficou ruim no Muse. O aprovado é a direita puxar cada peça pela barra, para baixo e para fora do quadro.
 23. **O Muse pôs cabide e não completou o gancho em 4 s:** agora o gancho vai até 5 s, o prompt proíbe cabide e diz que o vídeo é sem narração.
 22. **Gancho comprido e giro de costas sem foto de costas:** o gancho fica em uns 4 s, o saquinho sai por baixo do quadro e fica lá, e as demonstrações não viram de costas quando não há foto de costas (o gerador inventa as costas).

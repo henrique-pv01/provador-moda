@@ -13,9 +13,10 @@ O Muse entende pouco, então:
 - Repita no prompt: o que tem em cada imagem, sem rosto, peça (tecido, cores com hex, tamanho adulto) e o AVOID.
 
 ## Gancho (padrão combinado)
-1. Imagem 1: a direita puxa o saquinho para baixo com 2 sacudidinhas até ele sair por baixo do quadro; ele fica lá embaixo e não volta.
-2. A esquerda dá uma balançadinha leve nas peças.
-3. Corte para a imagem 2: a direita pega a barra da peça da frente e puxa para baixo, para fora do quadro.
+Plano contínuo da imagem 1, **sem corte e sem balançadinha** (no Muse a balançadinha vira alisar a peça):
+1. A direita puxa o saquinho para baixo até ele sair por baixo do quadro; ele fica lá embaixo e não volta.
+2. Logo em seguida, a direita pega a barra da peça da frente e puxa para baixo, para fora do quadro, igual ao saquinho.
+3. Proíba no prompt: alisar, passar a mão ou tocar a frente das peças.
 4. A direita volta, pega a barra da do meio e tira do quadro, deixando só a última. (Aprovado no Muse: não mude.)
 5. A direita pega a barra da última, e as duas mãos arrastam a peça um pouco para a frente.
 6. Corte para as demonstrações, começando pela cor da última peça.
