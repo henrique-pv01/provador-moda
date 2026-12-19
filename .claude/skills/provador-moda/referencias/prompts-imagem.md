@@ -110,3 +110,9 @@ Gancho:
 ```
 SKIN REALISM: real unretouched skin on the forearms and hands exactly as in image 1: natural uneven skin tone, fine creases at the knuckles, visible tendons and veins, no smoothing, no plastic skin, no glow. Photorealistic raw candid iPhone photo, vertical 9:16, slight lens grain, no AI glow. No text. No logos. HANDS: realistic anatomy, each visible hand with five fingers and attached to its own forearm entering from the left edge of the frame; never an extra hand. The hands hold only the garments and the bag described above, nothing else. FACE AND BODY OUT OF FRAME: no face, head, shoulders or torso in the frame and no reflection of her; any mirror reflects only the room.
 ```
+
+## CORREÇÃO DE COR (imagem gerada com a cor errada)
+Anexar: 1 a imagem gerada · 2 `amostra-tecido-<cor>.png` · 3 `produto-<cor>.png`
+```
+EDIT THE FIRST ATTACHED IMAGE: keep absolutely everything identical: the same camera, framing, background, lighting, hands, body, pose, clothes, folds, creases, shadows, size and shape of every garment. Recolor only the fabric of the <COR> <piece> (and its fabric-covered buttons) to the exact color of the second attached image, which is a close-up swatch of the real fabric: copy its exact hue, saturation and lightness, <descrição positiva curta, ex.: a medium green with a slight cool blue undertone>, approximately hex <#xxxxxx>. The third attached image shows the same <piece> in this color, for reference only. The fabric keeps the smooth matte surface of the swatch and the same light and shading as the first image: folds slightly darker, lit areas slightly lighter. No other change. No text. No logos.
+```

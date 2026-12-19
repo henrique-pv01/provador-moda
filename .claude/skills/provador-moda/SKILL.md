@@ -41,6 +41,15 @@ Anote: tipo (vestido, calça, short, conjunto, blusa, macacão), tecido aparente
 
 **Tom exato da cor (obrigatório):** meça a cor de cada peça direto na foto de produto, com Python/PIL, tirando a mediana de vários trechos lisos do tecido, longe de sombra e de brilho. Anote o hex de cada cor (ex.: vermelho `#9b0415`) e, com `colorsys`, o matiz, a saturação e a claridade, para descrever o tom em palavras no COLOR LOCK (ex.: verde puxando para o azul, pouco saturado, claridade média). Se a mesma cor aparece em duas fotos com tons diferentes, vale **só a foto de produto daquela cor**.
 
+**Referências limpas de cor e tecido (obrigatório):** com PIL, gere para cada cor:
+- `produto-<cor>.png`: a foto de produto recortada só na peça, **sem a interface do app** (faixa de preço, selo "2/9", textos). A faixa rosa e o fundo da loja contaminam a cor.
+- `amostra-tecido-<cor>.png`: um recorte liso do tecido (uns 170 × 170 px, longe de sombra forte), ampliado para 1024 × 1024. É a referência mais forte de cor e de tecido para o Nano Banana.
+Mande os 6 arquivos para a pessoa (SendUserFile) e diga para anexar esses no Flow, no lugar dos prints da loja. Não faça commit deles.
+
+**Cor no prompt:** descreva a cor de forma positiva e curta (nome, hex e "exactly as the fabric swatch"). Não faça listas longas de cores proibidas: o Nano Banana às vezes puxa justamente as cores citadas.
+
+**Cor ainda diferente depois de gerar:** use o prompt de correção (`referencias/prompts-imagem.md`, CORREÇÃO DE COR), que edita a imagem gerada com a amostra de tecido anexada. Se mesmo assim não bater, peça as imagens geradas e corrija o tom da peça com Python, ajustando só os pixels da peça até a mediana bater com o hex medido.
+
 ### Passo 2. Completar o look (só nas demonstrações)
 - **Conjunto ou peça inteira** (vestido, macacão): não acrescente roupa.
 - **Só parte de cima:** escolha uma parte de baixo neutra que combine com as 3 cores (ex.: calça pantalona preta ou legging preta).
@@ -180,6 +189,8 @@ Para economizar crédito: nada de explicar as regras, nada de repetir o que já 
 13. **O Grok inventava a queda das peças:** com só 2 imagens de gancho, ele não sabia como ficava a mão depois de cada peça cair. Agora são 4 imagens de gancho, uma para cada momento (3, 2 e 1 peça).
 14. **De uma imagem para a outra, a cor e o tamanho das peças mudavam e a mão de baixo sumia:** cada imagem nascia do zero. Agora só as imagens 1 e 5 nascem do zero; as outras editam a imagem anterior (EDIT THE FIRST ATTACHED IMAGE), e a mão de baixo fica no mesmo lugar, segurando a barra da peça da frente.
 15. **A cor saiu com outro tom (ex.: verde amarelado em vez de verde sálvia):** o hex sozinho não basta. No COLOR LOCK, descreva também o matiz em palavras (ex.: "cool blue-green undertone, never yellow-green or olive"), a saturação ("low saturation, muted") e a claridade ("medium lightness"), medidos com `colorsys` no Passo 1.
+
+16. **A cor não batia mesmo com hex e COLOR LOCK:** os prints da loja traziam a faixa rosa de preço e o fundo cinza, e o prompt tinha listas longas de cores proibidas. Agora a skill gera a foto de produto recortada e a amostra de tecido de cada cor, e a cor é descrita de forma positiva, com a amostra como referência principal.
 
 ## 8. Exemplos aprovados
 
