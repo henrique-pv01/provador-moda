@@ -15,7 +15,7 @@ O Muse entende pouco, então:
 ## Gancho (padrão combinado)
 1. Imagem 1: a direita puxa o saquinho para baixo com 2 sacudidinhas até ele sair por baixo do quadro; ele fica lá embaixo e não volta.
 2. A esquerda dá uma balançadinha leve nas peças.
-3. Corte para a imagem 2: a direita sobe até a ponta de cima da peça da frente, bem ao lado do dedão esquerdo, pega nessa ponta, puxa para baixo e joga para fora do quadro.
-4. A direita volta, pega a ponta da do meio no mesmo lugar e joga para baixo.
+3. Corte para a imagem 2: a direita pega a barra da peça da frente e puxa para baixo, para fora do quadro.
+4. A direita volta, pega a barra da do meio e tira do quadro, deixando só a última. (Aprovado no Muse: não mude.)
 5. A direita pega a barra da última, e as duas mãos arrastam a peça um pouco para a frente.
 6. Corte para as demonstrações, começando pela cor da última peça.
