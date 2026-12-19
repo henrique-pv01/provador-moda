@@ -1,10 +1,10 @@
 # Prompts de animação para o Muse
 
 São sempre **2 blocos, 2 prompts de animação**, como no Grok:
-- **BLOCO A** (10 s): anexar as imagens 1 a 7, primeiro quadro = imagem 1. Gancho de até 5 s e depois só cortes de demonstração.
+- **BLOCO A** (10 s): anexar as imagens 1 a 7, primeiro quadro = imagem 1. Gancho de uns 6 s (2 s por ação: saquinho, preta, roxa) e depois só cortes de demonstração.
 - **BLOCO B** (10 s): anexar só as imagens 5, 6 e 7, primeiro quadro = a cor diferente da última do A. Só demonstrações.
 
-O Muse entende pouco, então:
+O Muse entende pouco, então **o prompt é curto**, na estrutura da skill clonar-video-muse (IMAGE-TO-VIDEO, CAMERA, BACKGROUND, PRODUCT, ACTION, AVOID), sem textos longos:
 - Prompt **em inglês**, tudo por extenso. **Sem copy e sem narração:** escreva "SILENT VIDEO: no narration, no voice, no talking, no music".
 - **Cabide:** só na última peça e só se as imagens tiverem o cabide de pregador (veja SKILL.md, 4.5). Sem cabide nas imagens, escreva "no hanger" no gancho e no AVOID.
 - **Mãos sempre nomeadas:** "LEFT hand (the UPPER hand)" segura as peças; "RIGHT hand (the LOWER hand)" puxa o saquinho e tira as peças.
