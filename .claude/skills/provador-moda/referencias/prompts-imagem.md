@@ -37,11 +37,12 @@ The upper hand holds the top of 3 <pieces> stacked one behind the other, all ope
 The upper hand holds the top of 3 <pieces> stacked one behind the other, all open and flat, front facing the lens: the <COR DA FRENTE> <piece> in front, fully visible; the <COR DO MEIO> <piece> right behind it, shifted about 4 cm up and 4 cm to the right; the <COR DE TRÁS> <piece> at the back, shifted another 4 cm up and to the right, so the top edge and the right side of each color show, slightly misaligned. The thumb of the upper hand holds the <COR DO MEIO> and the <COR DE TRÁS> pieces together, and the other fingers hold the <COR DA FRENTE> piece. The lower hand holds the bottom hem corner of the <COR DA FRENTE> piece, keeping it open and flat. There is no bag around the pieces: 1 empty clear plastic bag lies crumpled on the bed on the right side of the frame. Exactly 3 pieces, one of each color.
 ```
 
-## REFERÊNCIA DE ENQUADRAMENTO (imagens 3 e 4, logo depois do REFS)
-Nas imagens 3 e 4, a imagem 2 já gerada vai anexada como 6ª.
+## EDIÇÃO DA IMAGEM ANTERIOR (imagens 2, 3, 4, 6 e 7)
+Só as imagens 1 e 5 nascem do zero. As outras começam com este bloco e anexam em 1º lugar a imagem gerada anterior (2 edita a 1, 3 edita a 2, 4 edita a 3, 6 e 7 editam a 5). Depois do bloco vêm: CHANGES (o que muda, com a ação do gancho abaixo ou a troca de cor), STATE OF OBJECTS (quantas peças e onde está o saquinho), PIECE, FABRIC LOCK, COLOR LOCK e os LOCKS do fim.
 ```
-Image 6 is the previous frame of this same video: copy from it exactly the camera position, the framing, the background, the light, the size and position of the garments in the frame, and the position of both hands and forearms. Change only what this description says: the number of pieces held.
+EDIT THE FIRST ATTACHED IMAGE: keep exactly the same camera position, zoom, framing, background, furniture, lighting and color grade, <gancho: the same forearms and hands with the same accessories / demonstração: the same woman with the same body, pose, top, shoes and accessories>, and the same <pieces> with exactly the same size, shape, proportions, position in the frame, fabric and colors. Do not zoom, do not crop, do not move the camera, do not resize, reshape or recolor anything that this description does not change. The other attached images are product references: <lista: the second attached image is the <cor A> <piece>…>; use them only to keep each color and detail exact. Apply only the changes described next.
 ```
+Na troca de cor (imagens 6 e 7): `CHANGES: change only the color of the <piece> to <COR>, exactly as in the second attached image; the <piece> keeps exactly the same cut, size, fit, creases, details and fabric.`
 
 ## AÇÃO DO GANCHO: imagem 3 (2 peças na mão)
 ```

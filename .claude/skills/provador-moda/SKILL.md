@@ -62,7 +62,11 @@ Use os modelos de `referencias/prompts-imagem.md`.
 3. **Gancho, 2 peças:** a peça da frente já caiu para fora do quadro (não aparece). A mão de cima segura a do meio e a de trás, com o polegar, e **a mão de baixo continua embaixo, no mesmo lugar**, segurando a barra da peça que agora está na frente.
 4. **Gancho, 1 peça:** sobra só a peça de trás, na mão de cima, e a mão de baixo continua no mesmo lugar, segurando a barra dela.
 
-**Imagens 3 e 4 com o enquadramento idêntico ao da 2:** a pessoa gera primeiro a imagem 2 e depois anexa essa imagem gerada como **6ª referência** nos prompts 3 e 4. O prompt manda copiar dela a câmera, o fundo, a posição e o tamanho das peças e das duas mãos, e mudar só o número de peças. Avise isso na linha "No Flow" da entrega.
+**Só as imagens 1 e 5 nascem do zero. As outras são EDIÇÃO da imagem anterior** (regra de continuação da skill prompt-nano-banana): o prompt começa com `EDIT THE FIRST ATTACHED IMAGE`, a imagem gerada anterior vai anexada em 1º lugar e as fotos de produto depois. Assim a câmera, o fundo, a luz, o tamanho das peças e as cores não mudam de uma imagem para a outra.
+- Imagem 2 edita a 1 · imagem 3 edita a 2 · imagem 4 edita a 3 (anexar: imagem anterior, foto cor A, foto cor B, foto cor C).
+- Imagens 6 e 7 editam a 5, trocando só a cor da peça (anexar: imagem 5 gerada e a foto de produto da cor nova).
+- Diga na entrega, em cada imagem, o que anexar e em que ordem.
+- Nos prompts que nascem do zero, o bloco da peça, o FABRIC LOCK e o COLOR LOCK vêm logo depois da câmera, antes do cenário: o Nano Banana obedece mais ao que vem primeiro.
 5, 6 e 7. **Vestida em cada cor**, em pé, de frente, braços soltos ao lado do corpo, **nada nas mãos**, com o enquadramento da seção 4.2.
 
 ### Passo 5. Escrever os blocos do Grok
@@ -105,7 +109,7 @@ Peça: [tipo, detalhes] | Cores: A #hex, B #hex, C #hex
 Look: … | Calçado: … | Acessórios: …
 Gancho: frente [cor] · meio [cor] · trás [cor] (a que fica na mão)
 
-No Flow: 🍌 Nano Banana · 9:16 · anexar sempre: 1 modelo, 2 cor A, 3 cor B, 4 cor C, 5 cenário. Nas imagens 3 e 4, anexe também a imagem 2 já gerada, como 6ª. Gere 1 resultado por prompt.
+No Flow: 🍌 Nano Banana · 9:16 · Gere 1 resultado por prompt, na ordem. Imagens 1 e 5 anexam: 1 modelo, 2 cor A, 3 cor B, 4 cor C, 5 cenário. As outras anexam o que está escrito em cada uma.
 
 ## IMAGEM 1: gancho (peças saindo do saquinho)
 [prompt]
@@ -174,7 +178,7 @@ Para economizar crédito: nada de explicar as regras, nada de repetir o que já 
 11. **O saquinho ficou só atrás ou só na metade das peças:** agora o prompt diz que as 3 peças estão juntas dentro do saquinho, que cobre um pouco mais que a metade de baixo delas, com a borda a cerca de 40% da altura.
 12. **O tecido de alfaiataria saiu parecendo jeans:** pespontos marcados, braguilha em J e "topstitched" no prompt puxam para jeans. Em tecido de alfaiataria (bengaline, crepe, alfaiataria), as costuras são "fine tone-on-tone stitching, almost invisible", e o FABRIC LOCK diz que é tecido de calça social e proíbe jeans de qualquer cor, sarja, desbotado, rebite e pesponto grosso ou contrastante.
 13. **O Grok inventava a queda das peças:** com só 2 imagens de gancho, ele não sabia como ficava a mão depois de cada peça cair. Agora são 4 imagens de gancho, uma para cada momento (3, 2 e 1 peça).
-14. **Nas imagens 3 e 4 o enquadramento mudou e a mão de baixo sumiu:** agora elas anexam a imagem 2 gerada como 6ª referência, e a mão de baixo fica no mesmo lugar, segurando a barra da peça da frente.
+14. **De uma imagem para a outra, a cor e o tamanho das peças mudavam e a mão de baixo sumia:** cada imagem nascia do zero. Agora só as imagens 1 e 5 nascem do zero; as outras editam a imagem anterior (EDIT THE FIRST ATTACHED IMAGE), e a mão de baixo fica no mesmo lugar, segurando a barra da peça da frente.
 15. **A cor saiu com outro tom (ex.: verde amarelado em vez de verde sálvia):** o hex sozinho não basta. No COLOR LOCK, descreva também o matiz em palavras (ex.: "cool blue-green undertone, never yellow-green or olive"), a saturação ("low saturation, muted") e a claridade ("medium lightness"), medidos com `colorsys` no Passo 1.
 
 ## 8. Exemplos aprovados
