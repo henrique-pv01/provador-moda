@@ -25,3 +25,4 @@ Plano contínuo da imagem 1, **sem corte e sem balançadinha** (no Muse a balan�
 ## Regras que o Muse precisa ouvir sempre
 - Peça tirada no gancho: a mão direita puxa e **solta na hora**, a peça cai no chão, para fora do quadro, e nunca fica na mão.
 - Nas demonstrações, repita o **caimento da foto** em cada corte (ex.: regata solta: "loose, roomy and flowing, with extra fabric at the sides, never tight or clinging") e ponha "the garment becoming tight or clinging to the body" no AVOID.
+- **IDENTITY LOCK sempre**, mesmo no prompt curto, nos dois blocos: mesma mulher, mesmo corpo, pele, cabelo, acessórios, short e tênis; "do NOT replace her with another woman".
