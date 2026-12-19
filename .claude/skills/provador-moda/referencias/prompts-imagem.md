@@ -1,67 +1,87 @@
 # Modelos dos 5 prompts de imagem (Nano Banana / Flow)
 
+Antes de escrever, olhe as imagens de `enquadramento/`: elas mostram o resultado esperado de cada prompt.
+
 Cada prompt é **um parágrafo só**, em inglês, montado com os blocos abaixo nesta ordem:
-REFS → CAMERA → ROOM → WOMAN → (o que ela veste) → PIECE → AÇÃO DAS MÃOS → BODY REALISM → ANCHOR → LOCKS.
+- **Gancho (imagens 1 e 2):** REFS → CAMERA GANCHO → ROOM → HANDS → AÇÃO DO GANCHO → PIECE (uma vez, vale para as 3 cores) → COLOR LOCK das 3 cores → REALISM + LOCKS.
+- **Demonstrações (imagens 3, 4 e 5):** REFS → CAMERA DEMONSTRAÇÃO → REAL-WORLD SCALE → ROOM → WOMAN → (o que ela veste) → PIECE → COLOR LOCK → POSE → REALISM + LOCKS.
+
 Troque tudo o que está entre `<>`. Repita os blocos inteiros em todos os prompts, porque cada prompt precisa funcionar sozinho.
 
 ---
 
 ## REFS (sempre primeiro)
 ```
-ATTACHED IMAGES: image 1 is the identity and body reference of the woman. Images 2, 3 and 4 are product references of the same <piece> in <cor A>, <cor B> and <cor C>: copy only the <piece> itself (cut, length, neckline, sleeves, waistband, pockets, slits, details, fabric and exact color). Ignore everything else in images 2, 3 and 4: the other model's face, hair, body, pose, jewelry and shoes, the studio background, and the phone screen interface, icons and text around the photos. Image 5 is the exact <room>: keep its walls, window, curtains, furniture, floor and daylight.
+ATTACHED IMAGES: image 1 is the identity and body reference of the woman (skin tone, body shape, hands, hair). Images 2, 3 and 4 are product references of the same <piece> in <cor A>, <cor B> and <cor C>: copy only the <piece> itself (cut, length, neckline, sleeves, waistband, buttons, pockets, slits, details, fabric and exact color). Ignore everything else in images 2, 3 and 4: the other model's face, hair, body, pose, jewelry, bag, phone and shoes, the studio background, and the phone screen interface, icons, prices and text around the photos. Ignore the clothes worn in image 1<se for parecida: : the <roupa da foto 1> is a different garment, never copy it>. Image 5 is the exact <room>: keep its walls, furniture, curtains, bed, rug, floor and lighting.
 ```
 
-## CAMERA: gancho (imagens 1 e 2)
+---
+
+## CAMERA GANCHO (imagens 1 e 2)
 ```
-CAMERA POSITION: FACELESS MEDIUM-WIDE HOOK SHOT: phone on a tripod at the woman's chest height, about 1.8 m in front of her, straight-on, 26mm smartphone main lens; the top edge of the frame cuts across her chin, so her mouth, nose, eyes and the whole face are outside the frame; the frame shows her from the chin down to mid-calf, her body filling most of the frame height and about half of the frame width, with a little room on both sides: <móvel da esquerda> on the left edge of the frame and <móvel da direita> on the right edge<, the clear bag held at waist height in the center>. Vertical 9:16 smartphone-realistic photo with natural perspective.
+CAMERA POSITION: FACELESS HANDS-ONLY HOOK SHOT: phone on a tripod at chest height, about 1.2 m in front of the garments, straight-on, 26mm smartphone main lens. The woman stands just outside the left edge of the frame: only her two forearms and hands enter the frame from the left edge; her face, head, shoulders and body are never in the frame. The garments hang in the center of the frame, filling about 70% of the frame width, from the upper third of the frame down to near the bottom. Behind them the room is seen at its real size and in sharp focus: <esquerda, ex.: the glossy wardrobe doors with long vertical bar handles on the left>, <centro, ex.: the window with sheer gray curtains in the center>, <direita, ex.: the white nightstand with white flowers and the side of the bed on the right>, <chão, ex.: the gray shaggy rug and glossy floor at the bottom>. Vertical 9:16 smartphone-realistic photo with natural perspective.
 ```
 
-## CAMERA: demonstrações (imagens 3, 4 e 5)
+## HANDS (gancho)
 ```
-CAMERA POSITION: FACELESS FULL-LENGTH STANDING SHOT: phone on a tripod at the woman's waist height, about 2.3 m in front of her, straight-on, 26mm smartphone main lens; the top edge of the frame cuts across her chin, so her mouth, nose, eyes and the whole face are outside the frame; the frame shows her from the chin down to the <shoes>, with a strip of floor below her feet; <móvel da esquerda> is on the left side of the frame and <móvel da direita> on the right. Vertical 9:16 smartphone-realistic photo with natural perspective.
+HANDS: the forearms and hands of the same woman from image 1: <tom de pele>, real skin with fine knuckle creases, natural short nude manicure; <acessórios, ex.: 1 thin gold chain bracelet on each wrist>. Exactly two hands, both entering from the left edge of the frame: the upper hand at chest height and the lower hand near the bottom of the frame.
+```
+
+## AÇÃO DO GANCHO: imagem 1 (peças saindo do saquinho)
+```
+The upper hand holds the top of 3 <pieces> stacked one behind the other, all open and flat, front facing the lens: the <COR DA FRENTE> <piece> in front, fully visible; the <COR DO MEIO> <piece> right behind it, shifted about 4 cm up and 4 cm to the right; the <COR DE TRÁS> <piece> at the back, shifted another 4 cm up and to the right, so the top edge and the right side of each color show, slightly misaligned. The thumb of the upper hand holds the <COR DO MEIO> and the <COR DE TRÁS> pieces together, and the other fingers hold the <COR DA FRENTE> piece. The lower half of the 3 pieces is still inside 1 clear transparent plastic bag: its open top edge crosses the pieces at about mid-height, and the lower hand pinches the bottom corner of the bag, pulling it down and off the pieces. The pieces are clearly visible through the plastic, which has natural creases and soft light reflections. The bag has no label, sticker or print. Exactly 3 pieces, one of each color, nothing else in the bag.
+```
+
+## AÇÃO DO GANCHO: imagem 2 (peças na mão)
+```
+The upper hand holds the top of 3 <pieces> stacked one behind the other, all open and flat, front facing the lens: the <COR DA FRENTE> <piece> in front, fully visible; the <COR DO MEIO> <piece> right behind it, shifted about 4 cm up and 4 cm to the right; the <COR DE TRÁS> <piece> at the back, shifted another 4 cm up and to the right, so the top edge and the right side of each color show, slightly misaligned. The thumb of the upper hand holds the <COR DO MEIO> and the <COR DE TRÁS> pieces together, and the other fingers hold the <COR DA FRENTE> piece. The lower hand holds the bottom hem corner of the <COR DA FRENTE> piece, keeping it open and flat. There is no bag around the pieces: 1 empty clear plastic bag lies crumpled on the bed on the right side of the frame. Exactly 3 pieces, one of each color.
+```
+
+---
+
+## CAMERA DEMONSTRAÇÃO (imagens 3, 4 e 5)
+```
+CAMERA POSITION: FACELESS CLOSE FULL-LENGTH SHOT: phone on a tripod at the woman's hip height, about 1.6 m in front of her, straight-on, 26mm smartphone main lens; the top edge of the frame cuts just at her chin, so her mouth, nose, eyes and the whole face are outside the frame, and the neckline and the top of her chest are visible; the bottom edge of the frame is just below her <shoes>, which are fully visible with a little floor around them. Her body fills about 80% of the frame width, her arms close to the side edges of the frame. At the sides only narrow slices of the room show: <esquerda, ex.: a slice of the glossy wardrobe with its vertical bar handles on the left>, <direita, ex.: the side of the bed with the white quilted bedspread on the right, and the nightstand behind it>. Vertical 9:16 smartphone-realistic photo with natural perspective, no wide-angle distortion.
+```
+
+## REAL-WORLD SCALE (logo depois da câmera, nas demonstrações)
+```
+REAL-WORLD SCALE: the woman is a normal adult about 1.65 m tall. She stands right beside the <móvel ao lado, ex.: side of the bed>, close enough to touch it, at the same distance from the camera, with <fundo, ex.: the wardrobe> about 50 cm behind her. The furniture keeps its real size next to her: <âncoras, ex.: the top of the mattress reaches her hip, the nightstand top reaches her waist, the wardrobe handles rise from her waist to above her shoulders>. Because the frame is tight, only parts of the furniture are visible. Never show the whole room shrunk behind her, never miniature furniture, never an oversized or giant woman.
 ```
 
 ## ROOM (descreva a foto 5 de forma concreta)
 ```
-She stands in the <room> from image 5, <onde ela está, ex.: in the open floor space between the bed and the wardrobe, with the window behind her>: <paredes e cor>, <janela e o que se vê lá fora>, <cortinas>, <cama, roupa de cama e estampa>, <guarda-roupa ou outros móveis, com material e puxadores>, <piso e reflexos>. <luz, ex.: Bright soft natural daylight from the window>, real home atmosphere.
+The room is the <room> from image 5: <paredes e cor>, <janela e cortinas>, <cama, roupa de cama e estampa>, <guarda-roupa ou outros móveis, com material e puxadores>, <criado-mudo e objetos>, <tapete>, <piso e reflexos>. <luz, ex.: Bright soft natural daylight from the window>, real home atmosphere.
 ```
 
 ## WOMAN (descreva a foto 1, sem rosto)
 ```
-The same woman from image 1: <tipo de corpo, ex.: curvy plus-size body with full bust, soft belly, wide hips and full thighs>, <tom de pele>, <cabelo: cor, comprimento, liso ou ondulado, caindo sobre os ombros>; <acessórios, ex.: 1 gold link watch on her left wrist, 1 thin gold chain bracelet on her right wrist>; <calçado, ex.: clean white low-top leather sneakers with white laces>.<Se a peça não for inteira: She also wears <peça complementar descrita peça por peça>.>
+The same woman from image 1: <tipo de corpo, ex.: curvy plus-size body with full bust, soft belly, wide hips and full thighs>, <tom de pele>, <cabelo: cor, comprimento, liso ou ondulado, caindo atrás dos ombros>; <acessórios>; <calçado>.<Se a peça não for inteira: She also wears <peça complementar descrita item por item>.>
 ```
 
 ## PIECE (o bloco que garante a fidelidade)
+Na demonstração:
 ```
-She wears the <COR> <piece> (<nome preciso da cor>, exactly as in image <n>). THE <PIECE> (copy exactly from the product images, same model in every color): <tecido e acabamento>; <gola ou decote>; <manga ou alça>; <silhueta, ex.: straight relaxed column silhouette that skims her body without clinging and without flaring>; <cintura>; <bolsos>; <fendas>; <comprimento exato da barra>. No <tudo o que a peça NÃO tem: print, belt, drawstring, buttons, zipper, extra seams…>.
+She wears the <COR> <piece> (<nome preciso da cor>, exactly as in image <n>). THE <PIECE> (copy exactly from the product images, same model in every color): <tecido e acabamento; onde é fechado e onde é vazado>; <gola ou decote>; <manga ou alça>; <silhueta>; <cintura, botões, passantes>; <bolsos>; <fendas>; <comprimento exato da barra e acabamento>. No <tudo o que a peça NÃO tem: print, belt, drawstring, buttons, zipper, extra seams…>.
+```
+No gancho, sem "She wears": `THE <PIECE> (the same model in the 3 colors, copy exactly from the product images): …`
+
+## COLOR LOCK (logo depois do bloco PIECE; no gancho, um para cada uma das 3 cores)
+```
+COLOR LOCK: the <COR> fabric must match the exact color of image <n>: <nome preciso da cor>, approximately hex <#xxxxxx>, same hue, same saturation, same darkness. Copy the color from image <n> only; ignore the color of any garment worn in image 1. The room's light must not shift it: no warm or cool tint on the fabric, no color grading, no filter, no brightening, no fading. Natural shading only: folds a little darker, lit areas a little lighter, the base color unchanged. The <COR> must not turn <desvios proibidos>.
 ```
 
-## AÇÃO DAS MÃOS (uma função para cada mão)
-
-**Imagem 1, gancho:**
+## POSE (demonstrações, igual nas 3)
 ```
-Both hands hold the top edge of 1 clear transparent plastic bag in front of her waist, one hand at each top corner, the heat-sealed top edge still closed, the bag hanging flat and facing the lens. The bag is about 30 cm wide and 35 cm tall, with no label, sticker or print. Inside it there is exactly 1 <COR DO SAQUINHO> <piece> (<cor precisa>, as in image <n>), folded into a neat flat rectangle, its color and texture clearly visible through the plastic, nothing sticking out. The plastic has small natural creases and soft window reflections.
+POSE: she stands straight-on facing the lens, feet about hip-width apart, weight evenly on both legs, arms relaxed and hanging at her sides, hands open and resting lightly next to her thighs, fingers softly curved. Her hands hold nothing.
 ```
 
-**Imagem 2, peça aberta:**
+## REALISM + LOCKS (sempre no fim)
+Demonstração:
 ```
-With both hands raised to shoulder height, she holds 1 <COR> <piece> open in front of her body by <pontos de pegada: its two shoulder seams / both sides of the waistband>, one hand at each side; the piece hangs straight down by its own weight, front facing the lens, fully unfolded and flat: <liste todos os detalhes visíveis>; the <cor do gancho> <piece> she wears shows at the sides and below it. On <cama ou móvel> on the left side of the frame lies exactly 1 empty clear plastic bag, torn open at the top.
+BODY AND SKIN REALISM: real unretouched skin on the arms, hands and legs exactly as in image 1: natural uneven skin tone, fine creases at the knuckles and knees, a few tiny moles. Her body keeps the same proportions as image 1, never slimmed or reshaped. No smoothing, no plastic skin, no glow. The woman is the same woman from image 1. Preserve her exact body shape and proportions, skin tone, hair color, hair length and accessories. Photorealistic raw candid iPhone photo, vertical 9:16, slight lens grain, no AI glow. No text. No logos. BODY AND HANDS: realistic human anatomy, the person has exactly two arms and two hands, each hand clearly attached to its own arm and shoulder, natural proportions and finger count. The hands hold nothing. FACE OUT OF FRAME: the face never appears, not in the frame and not as a reflection; any mirror reflects only the room.
 ```
-
-**Imagens 3, 4 e 5, poses de demonstração** (escolha pelo detalhe da peça):
-- **Bolsos:** `Both hands are tucked into the two side pockets up to the knuckles, thumbs outside, elbows relaxed, the pocket openings gently open; her weight rests on her right leg, her left knee slightly bent.`
-- **Fenda ou lateral:** `Standing on the same spot, her body is turned about 45 degrees toward <móvel>, so the left side seam faces the lens and the left side slit is clearly visible; her left foot is slightly forward and the slit opens a few centimeters. Her left hand rests lightly on her left hip; her right arm hangs relaxed.`
-- **Tecido ou caimento:** `She faces the lens straight-on. Her right hand slides flat down the front of the <piece> at mid-thigh, fingers together, the fabric softly following the palm; her left hand is tucked into the left pocket up to the knuckles.`
-- **Cordão ou elástico:** `Both hands hold the two drawstring ends at the front of the waistband, as if finishing the bow, the gold tips hanging below her fingers.`
-- **Cintura ou mão no quadril:** `Her right hand rests on her waist, her left arm relaxed, weight on one leg, one knee softly bent.`
-
-## COLOR LOCK (logo depois do bloco PIECE, e de novo para a peça do saquinho ou da mão)
-Use o hex medido na foto de produto (SKILL.md, Passo 1).
+Gancho:
 ```
-COLOR LOCK: the <COR> fabric must match the exact color of image <n>: <nome preciso da cor>, approximately hex <#xxxxxx>, same hue, same saturation, same darkness. Copy the color from image <n> only; ignore the color of any garment worn in image 1. The room's daylight must not shift it: no warm or cool tint on the fabric, no color grading, no filter, no brightening, no fading. Natural shading only: folds a little darker, lit areas a little lighter, the base color unchanged. The <COR> must not turn <desvios proibidos, ex.: brighter scarlet, orange-red, pinkish, wine-purple / lighter blue, royal blue, grayish / charcoal gray, brownish>.
-```
-
-## BODY REALISM + ANCHOR + LOCKS (sempre no fim, texto fixo)
-```
-BODY AND SKIN REALISM: real unretouched skin on the arms, hands and calves exactly as in image 1: natural uneven skin tone, fine creases at the knuckles and elbows, a few tiny moles. Her body keeps the same proportions as image 1, never slimmed or reshaped. No smoothing, no plastic skin, no glow. The woman is the same woman from image 1. Preserve her exact body shape and proportions, skin tone, hair color, hair length and accessories. Photorealistic raw candid iPhone photo, vertical 9:16, slight lens grain, no AI glow. No text. No logos. BODY AND HANDS: realistic human anatomy, the person has exactly two arms and two hands, each hand clearly attached to its own arm and shoulder, natural proportions and finger count. The hands hold <only what this description names / nothing>. FACE OUT OF FRAME: the face never appears, not in the frame and not as a reflection; the mirror reflects only the room.
+SKIN REALISM: real unretouched skin on the forearms and hands exactly as in image 1: natural uneven skin tone, fine creases at the knuckles, visible tendons and veins, no smoothing, no plastic skin, no glow. Photorealistic raw candid iPhone photo, vertical 9:16, slight lens grain, no AI glow. No text. No logos. HANDS: realistic anatomy, exactly two hands, each with five fingers and attached to its own forearm entering from the left edge of the frame. The hands hold only what this description names. FACE AND BODY OUT OF FRAME: no face, head, shoulders or torso in the frame and no reflection of her; any mirror reflects only the room.
 ```

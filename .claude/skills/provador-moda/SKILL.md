@@ -1,6 +1,6 @@
 ---
 name: provador-moda
-description: Cria o pacote completo de um vídeo de provador de moda feminina para Reels/TikTok, a partir de 5 fotos (modelo, 3 cores da peça e cenário). Entrega 5 prompts de imagem para o Nano Banana (Google Flow), sem rosto e com a peça 100% fiel, e 2 blocos JSON de animação para o Grok (A com gancho do saquinho + demonstrações, B só demonstrações). Use quando a pessoa mandar fotos de roupa, de modelo e de cenário, ou pedir "prompts do provador", "vídeo da peça", "blocos do Grok", "faz esse produto".
+description: Cria o pacote completo de um vídeo de provador de moda feminina para Reels/TikTok, a partir de 5 fotos (modelo, 3 cores da peça e cenário). Entrega 5 prompts de imagem para o Nano Banana (Google Flow), sem rosto e com a peça 100% fiel (2 de gancho só com as mãos segurando as 3 peças e 3 de demonstração bem enquadradas no cenário), e 2 blocos JSON de animação para o Grok (A com o gancho das 3 peças caindo uma a uma + demonstrações, B só demonstrações). Use quando a pessoa mandar fotos de roupa, de modelo e de cenário, ou pedir "prompts do provador", "vídeo da peça", "blocos do Grok", "faz esse produto".
 ---
 
 # Skill: provador-moda
@@ -8,10 +8,17 @@ description: Cria o pacote completo de um vídeo de provador de moda feminina pa
 ## 1. O que faz
 
 A pessoa manda 5 fotos e você devolve:
-1. **5 prompts de imagem** (em inglês) para o Flow, modelo 🍌 Nano Banana, 9:16.
+1. **5 prompts de imagem** (em inglês) para o Flow, modelo 🍌 Nano Banana, 9:16:
+   - Imagens 1 e 2 são o **gancho**: só os antebraços e as mãos entram pela borda esquerda, segurando as 3 peças abertas, uma atrás da outra. Na 1 as peças ainda estão saindo do saquinho; na 2 o saquinho já foi tirado.
+   - Imagens 3, 4 e 5 são as **demonstrações**: ela veste cada cor, em pé, de frente, sem nada nas mãos, bem enquadrada no cenário.
 2. **2 blocos JSON de animação** (em português) para o Grok, de 10 s cada.
 
 Você não gera imagem nem vídeo e não escreve narração, porque a pessoa grava a narração por fora. Converse em português simples.
+
+**Antes de escrever, olhe as 3 imagens de referência de enquadramento** em `referencias/enquadramento/` (com a ferramenta de leitura de imagem). Elas foram aprovadas e são o padrão para qualquer produto:
+- `demonstracao.webp`: o enquadramento das imagens 3, 4 e 5.
+- `gancho-imagem-1-saquinho.webp`: a imagem 1.
+- `gancho-imagem-2-pecas.webp`: a imagem 2.
 
 ## 2. Entrada (ordem fixa das fotos)
 
@@ -25,84 +32,86 @@ Você não gera imagem nem vídeo e não escreve narração, porque a pessoa gra
 
 - Se faltar foto ou a ordem estiver confusa, faça **uma** pergunta curta. Fora isso, não pergunte nada: decida e declare a decisão em uma linha.
 - As fotos de produto costumam ser prints de loja, com outra modelo e com a interface do app. O prompt sempre manda copiar **só a peça**.
+- Se a modelo da foto 1 estiver vestindo outra roupa (mesmo parecida), o prompt manda ignorar a roupa dela.
 
 ## 3. Passo a passo
 
 ### Passo 1. Ler a peça
-Anote: tipo (vestido, calça, conjunto, blusa, short, macacão), tecido aparente, gola ou decote, manga ou alça, cintura (elástico, cordão, cinto), bolsos, fendas, zíper, botões, babados, estampa, comprimento exato da barra e as 3 cores com nome preciso ("marrom chocolate", "vermelho vivo").
+Anote: tipo (vestido, calça, short, conjunto, blusa, macacão), tecido aparente, gola ou decote, manga ou alça, cintura (elástico, cordão, cinto, botões), bolsos, fendas, zíper, botões, babados, estampa, comprimento exato da barra e as 3 cores com nome preciso ("marrom chocolate", "vermelho vivo").
 
-**Tom exato da cor (obrigatório):** meça a cor de cada peça direto na foto de produto, com Python/PIL, tirando a mediana de um trecho liso do tecido, longe de sombra e de brilho. Anote o hex de cada cor (ex.: vermelho `#9b0415`). Se a mesma cor aparece em duas fotos com tons diferentes (ex.: a modelo da foto 1 vestindo a peça sob outra luz), vale **só a foto de produto daquela cor**, e o prompt manda ignorar a cor da roupa da foto 1.
+**Tom exato da cor (obrigatório):** meça a cor de cada peça direto na foto de produto, com Python/PIL, tirando a mediana de um trecho liso do tecido, longe de sombra e de brilho. Anote o hex de cada cor (ex.: vermelho `#9b0415`). Se a mesma cor aparece em duas fotos com tons diferentes, vale **só a foto de produto daquela cor**.
 
-### Passo 2. Completar o look
+### Passo 2. Completar o look (só nas demonstrações)
 - **Conjunto ou peça inteira** (vestido, macacão): não acrescente roupa.
-- **Só parte de cima:** escolha uma parte de baixo neutra que combine com as 3 cores (por exemplo, calça pantalona preta ou legging preta).
-- **Só parte de baixo:** use em cima um body ou uma regata branca canelada justa, como nos vídeos de referência.
-- **Acessórios:** relógio dourado e pulseira dourada fina. Acrescente colar fino dourado só se o decote pedir.
+- **Só parte de cima:** escolha uma parte de baixo neutra que combine com as 3 cores (ex.: calça pantalona preta ou legging preta).
+- **Só parte de baixo:** use em cima uma camiseta branca justa de manga curta e decote quadrado, ou uma regata branca canelada justa, como na referência `demonstracao.webp`.
+- **Acessórios:** pulseira fina (dourada ou prateada) e, se quiser, relógio. Colar fino só se o decote pedir. Os mesmos acessórios aparecem nos pulsos das imagens do gancho.
 - **Calçado:** tênis branco para peça casual; sandália nude de tiras finas para peça social ou elegante.
-- **O look complementar é o mesmo nas 5 imagens.**
+- **O look complementar é o mesmo nas imagens 3, 4 e 5.**
 - Declare em uma linha: `Look: … | Calçado: … | Acessórios: …`
 
 ### Passo 3. Distribuir as cores
-- **Cor que ela veste no gancho:** a mais neutra ou escura (geralmente preto).
-- **Cor que vai no saquinho:** a mais viva. É a peça que ela tira, abre e mostra.
-- Imagens 3, 4 e 5: uma cor em cada, cada uma com uma demonstração diferente.
+- **No gancho, as 3 peças ficam uma atrás da outra:** na frente a mais escura ou neutra, no meio a intermediária e atrás a mais viva.
+- **A peça de trás é a última que sobra na mão.** Ela é da mesma cor da primeira demonstração do Bloco A, para a passagem ficar natural.
+- Imagens 3, 4 e 5: uma cor em cada, **na ordem das fotos de produto** (imagem 3 = cor da foto 2, imagem 4 = cor da foto 3, imagem 5 = cor da foto 4).
 
 ### Passo 4. Escrever os 5 prompts de imagem
 Use os modelos de `referencias/prompts-imagem.md`.
-1. **Gancho:** vestindo a cor do gancho, segurando o saquinho fechado com **1 peça só** dobrada dentro (a cor do saquinho).
-2. **Peça aberta:** ainda com a cor do gancho, segurando a peça do saquinho aberta, de frente para a lente. O saquinho vazio fica na cama ou num móvel do lado.
-3, 4 e 5. **Vestida em cada cor**, de corpo inteiro, cada uma com uma pose que mostra um detalhe (bolso, fenda, cordão, manga…).
+1. **Gancho, saquinho:** a mão de cima segura as 3 peças abertas pela parte de cima; a metade de baixo delas ainda está dentro do saquinho transparente aberto, e a mão de baixo puxa o saquinho pela ponta de baixo.
+2. **Gancho, peças na mão:** igual à 1, sem o saquinho. A mão de baixo segura a barra da peça da frente. O saquinho vazio fica amassado na cama.
+3, 4 e 5. **Vestida em cada cor**, em pé, de frente, braços soltos ao lado do corpo, **nada nas mãos**, com o enquadramento da seção 4.2.
 
 ### Passo 5. Escrever os blocos do Grok
-Use os modelos de `referencias/blocos-grok.md`. Antes de cada JSON vem sempre o texto **REGRAS ABSOLUTAS**.
+Use os modelos de `referencias/blocos-grok.md`. Antes de cada JSON vem sempre o texto **REGRAS ABSOLUTAS**. Escreva tudo por extenso: nunca deixe `<...>` nem "(mesmo texto do BLOCO_A)" na entrega.
 
 ### Passo 6. Conferir (seção 6) e entregar (seção 5)
 
 ## 4. Regras que não mudam (aprovadas em teste)
 
 ### 4.1 Rosto
-- **O rosto nunca aparece:** nem na imagem, nem no vídeo, nem em reflexo de espelho. A borda de cima do quadro corta no queixo.
+- **O rosto nunca aparece:** nem na imagem, nem no vídeo, nem em reflexo de espelho.
+- **Gancho (imagens 1 e 2):** a mulher fica fora do quadro, à esquerda. Só os antebraços e as mãos entram pela borda esquerda. Cabeça, ombros e corpo nunca aparecem.
+- **Demonstrações (imagens 3 a 5):** a borda de cima do quadro corta no queixo.
 - Nunca escreva nome de pessoa no prompt. Use sempre "the woman".
 
-### 4.2 Câmera das imagens
-- **Gancho (imagens 1 e 2):** tripé na altura do peito, a cerca de 1,8 m, lente 26 mm. Quadro do queixo até o meio da canela, com um pouco de cenário de cada lado.
-- **Demonstrações (imagens 3 a 5):** tripé na altura da cintura, a cerca de 2,3 m. Quadro do queixo até os pés, com uma faixa de chão embaixo.
-- **Não use plano aberto demais** (3,5 m, modelo ocupando 65% do quadro). Foi testado e ficou ruim: a modelo some no cenário.
+### 4.2 Câmera e enquadramento (padrão para qualquer produto)
+Veja as imagens de `referencias/enquadramento/`.
+- **Gancho (imagens 1 e 2):** tripé na altura do peito, a cerca de 1,2 m das peças, lente 26 mm, de frente. As 3 peças ocupam o centro do quadro, com cerca de 70% da largura. Atrás delas o quarto aparece no tamanho real: guarda-roupa à esquerda, janela com cortina no meio, criado-mudo e cama à direita, tapete embaixo.
+- **Demonstrações (imagens 3 a 5): plano fechado de corpo inteiro.** Tripé na altura do quadril, a cerca de 1,6 m dela, lente 26 mm, de frente. A borda de cima corta no queixo, mostrando o decote e o alto do peito; a borda de baixo fica logo abaixo do calçado, com um pouco de chão. **O corpo ocupa cerca de 80% da largura do quadro**, com os braços perto das bordas.
+- **Os móveis ficam do tamanho real, ao lado dela e na mesma distância da câmera.** Ela fica em pé encostada na lateral da cama ou do móvel, perto o bastante para tocar. Nas laterais do quadro aparecem só fatias dos móveis: uma fatia do guarda-roupa com os puxadores de um lado e a lateral da cama do outro, com o topo do colchão na altura do quadril dela. Sempre inclua o bloco **REAL-WORLD SCALE** (veja `referencias/prompts-imagem.md`).
+- **Nunca** mostre o quarto inteiro encolhido atrás dela. Foi testado: com a câmera longe e o quarto todo no quadro, os móveis ficaram pequenos e ela pareceu gigante. Com a câmera longe demais (3,5 m), ela sumiu no cenário. O plano fechado com os móveis ao lado resolve os dois problemas.
 
 ### 4.3 Produto 100% fiel
-Em todo prompt entra o bloco **THE DRESS / THE PIECE**, com a peça descrita item por item: tecido, gola, manga, silhueta, bolsos, fendas, barra e a lista do que **não** existe nela (estampa, cinto, botões, zíper…). Em cada imagem, diga qual foto de referência tem a cor exata e inclua o bloco **COLOR LOCK** (veja `referencias/prompts-imagem.md`), com o nome da cor, o hex medido e o que a cor **não** pode virar (mais clara, mais viva, alaranjada, rosada, esverdeada…). O COLOR LOCK vale para a peça vestida e também para a peça dentro do saquinho ou aberta na mão.
+Em todo prompt entra o bloco **THE PIECE** (THE DRESS, THE SHORTS…), com a peça descrita item por item: tecido, gola, manga, silhueta, bolsos, fendas, barra e a lista do que **não** existe nela (estampa, cinto, botões, zíper…). Em cada imagem, diga qual foto de referência tem a cor exata e inclua o bloco **COLOR LOCK** com o nome da cor, o hex medido e o que a cor **não** pode virar. No gancho, as 3 peças aparecem juntas: inclua o COLOR LOCK das 3 cores.
 
 ### 4.4 Corpo
 Preserve o corpo da foto 1 (curvilíneo ou plus size, quando for o caso). Nunca emagreça nem remodele. Use o bloco BODY AND SKIN REALISM nos braços, mãos e pernas, e não no rosto.
 
 ### 4.5 Vídeo (Grok)
 - **Câmera travada no tripé:** nunca gira, nunca faz pan, nunca anda e nunca mostra partes do cenário fora da imagem. Só faz zoom de aproximação a partir do mesmo ponto.
-- **Gancho em 3 s:** rasga o saquinho, joga o saquinho de lado, abre a peça e corta.
-- **Depois do gancho, só demonstrações dinâmicas**, no ritmo do vídeo de referência da calça: corte seco a cada 1 a 1,5 s, sempre trocando a cor e o tipo de plano:
-  - **Plano aberto:** 2 passos na direção da câmera, giro de três quartos, passo de lado.
-  - **Plano médio na cintura:** mãos nos bolsos, puxar o elástico, balançar o quadril.
-  - **Close de detalhe:** palma deslizando no tecido, dedos no cordão, na manga ou na gola.
+- **Gancho até uns 4,8 s:** a mão de baixo tira o saquinho e joga na cama; as peças ficam penduradas abertas na mão de cima; os dedos soltam uma peça por vez, que cai reto para fora do quadro, até sobrar a de trás; zoom rápido nela e corte seco. **As peças nunca são sacudidas nem balançadas no gancho**: só seguras e soltas, uma de cada vez, nunca duas juntas.
+- **Depois do gancho, só demonstrações dinâmicas:** corte seco a cada 1 a 1,5 s, sempre trocando a cor e o tipo de plano (aberto, médio na cintura, close de detalhe).
 - **Nenhum take parado.** Sempre tem um passo, uma mão ou um tecido em movimento.
 - Sem narração, música, texto ou preço.
 
 ## 5. Formato da entrega (curto, sem explicação longa)
 
 ```
-Peça: [tipo, detalhes] | Cores: A, B, C
+Peça: [tipo, detalhes] | Cores: A #hex, B #hex, C #hex
 Look: … | Calçado: … | Acessórios: …
-Gancho: veste [cor] · saquinho com [cor]
+Gancho: frente [cor] · meio [cor] · trás [cor] (a que fica na mão)
 
 No Flow: 🍌 Nano Banana · 9:16 · anexar sempre: 1 modelo, 2 cor A, 3 cor B, 4 cor C, 5 cenário. Gere 1 resultado por prompt.
 
-## IMAGEM 1: gancho (saquinho)
+## IMAGEM 1: gancho (peças saindo do saquinho)
 [prompt]
-## IMAGEM 2: peça aberta na mão
+## IMAGEM 2: gancho (peças na mão)
 [prompt]
-## IMAGEM 3: [cor] ([demonstração])
+## IMAGEM 3: [cor]
 [prompt]
-## IMAGEM 4: [cor] ([demonstração])
+## IMAGEM 4: [cor]
 [prompt]
-## IMAGEM 5: [cor] ([demonstração])
+## IMAGEM 5: [cor]
 [prompt]
 
 ## BLOCO A (Grok). Anexar: imagens geradas 1, 2, 3, 4, 5
@@ -121,30 +130,36 @@ Para economizar crédito: nada de explicar as regras, nada de repetir o que já 
 ## 6. Autochecagem
 
 - [ ] As fotos foram lidas na ordem: 1 modelo, 2 a 4 cores, 5 cenário?
-- [ ] O look complementar, o calçado e os acessórios são iguais nas 5 imagens?
-- [ ] O saquinho tem **1 peça só**?
-- [ ] Todo prompt tem FACE OUT OF FRAME e a borda do quadro cortando no queixo?
-- [ ] Todo prompt tem COLOR LOCK com o hex medido de cada cor que aparece na imagem?
+- [ ] Nas imagens 1 e 2, só os antebraços e as mãos aparecem, entrando pela borda esquerda?
+- [ ] No gancho, as 3 peças estão uma atrás da outra, com as bordas levemente desalinhadas, e a de trás é a cor da primeira demonstração do A?
+- [ ] O polegar da mão de cima segura as 2 peças de trás e os outros dedos seguram a da frente?
+- [ ] Nas imagens 3 a 5, o plano é fechado (corpo com cerca de 80% da largura, queixo cortado em cima, calçado logo acima da borda de baixo), com nada nas mãos?
+- [ ] Todo prompt de demonstração tem o bloco REAL-WORLD SCALE, com ela ao lado dos móveis e só fatias deles aparecendo?
+- [ ] O look complementar, o calçado e os acessórios são iguais nas imagens 3 a 5, e os acessórios dos pulsos são iguais no gancho?
+- [ ] Todo prompt tem FACE OUT OF FRAME?
+- [ ] Todo prompt tem COLOR LOCK com o hex medido de cada cor que aparece na imagem (as 3 no gancho)?
 - [ ] Todo prompt tem o bloco da peça completo, com a lista do que ela **não** tem?
-- [ ] A câmera do gancho está a 1,8 m e a das demonstrações a 2,3 m, e nunca em plano aberto demais?
-- [ ] No vídeo, o gancho cabe em 3 s e os cortes são de 1 a 1,5 s, alternando cor e plano?
+- [ ] No vídeo, as peças nunca são sacudidas e caem uma por vez?
 - [ ] A câmera do vídeo está travada, só com zoom, e não há nenhum take parado?
 - [ ] As REGRAS ABSOLUTAS estão antes de cada JSON, com os 3 itens (rosto, produto e cor)?
-- [ ] Se a blusa cobre o cós, nenhuma pose ou take mexe na barra dela (bolso, cintura, pinçada)?
+- [ ] Se a blusa cobre o cós, nenhum take mexe na barra dela (bolso, cintura, pinçada)?
 - [ ] O B começa de uma imagem limpa, sem o último quadro do A, e todo take cita o número da imagem da sua cor?
 - [ ] As demonstrações usam os detalhes reais desta peça (veja a biblioteca em `referencias/blocos-grok.md`)?
+- [ ] Nada de `<...>` nem "(mesmo texto)" na entrega?
 
 ## 7. Lições dos testes (não repetir)
 1. **Tom de cor diferente da foto:** resolvido com o hex medido e o COLOR LOCK (Passo 1 e seção 4.3).
 2. **Grok mudou a roupa e mostrou o rosto no A:** as REGRAS ABSOLUTAS não foram coladas junto do JSON. Sempre colar as duas coisas juntas.
 3. **Grok mostrou o rosto inteiro e reinventou a roupa no começo do B:** o B partia do último quadro do A. Agora o B começa de uma imagem limpa (veja `referencias/blocos-grok.md`).
-4. **Grok mudou o tom da peça no vídeo:** as REGRAS ABSOLUTAS agora têm o item 3, COR, com o hex de cada cor e a luz e a exposição travadas, inclusive nos closes. Em close de tecido escuro, o Grok tende a clarear.
-5. **Grok colocou a blusa para dentro da calça:** havia mão no bolso e pinçada na barra de uma blusa que cobre o cós. Quando a parte de cima cobre o cós ou os bolsos, nenhuma demonstração mexe na barra da blusa, nem no vídeo nem nas poses das imagens 3 a 5. As REGRAS dizem "a blusa fica sempre solta por fora".
-6. **Grok trocou as partes da peça entre as cores no B:** uma das cores tinha outro modelo de blusa. Agora, quando uma cor tem modelo diferente, ela fica fora do B (veja `referencias/blocos-grok.md`). Nas REGRAS, escreva também o comprimento da blusa em relação ao cós e ao laço (ex.: "a barra cobre o cós e o nó do laço; só as pontas aparecem").
-7. **Grok criou tiras soltas nas laterais do quadril:** a faixa do laço era citada várias vezes ("as pontas balançam"). Em peça com laço, faixa ou cordão, conte nas REGRAS quantas pontas existem e de onde saem (ex.: "só 2 pontas, as duas saindo do laço na frente"). Proíba tiras, fitas e pontas soltas nas laterais. Não use o balanço das pontas como ação em vários takes, no máximo 1 take mexe no laço.
+4. **Grok mudou o tom da peça no vídeo:** as REGRAS ABSOLUTAS têm o item 3, COR, com o hex de cada cor e a luz e a exposição travadas, inclusive nos closes. Em close de tecido escuro, o Grok tende a clarear.
+5. **Grok colocou a blusa para dentro da calça:** quando a parte de cima cobre o cós ou os bolsos, nenhuma demonstração mexe na barra da blusa. As REGRAS dizem "a blusa fica sempre solta por fora".
+6. **Grok trocou as partes da peça entre as cores no B:** quando uma cor tem modelo diferente, ela fica fora do B (veja `referencias/blocos-grok.md`). Nas REGRAS, escreva também o comprimento da blusa em relação ao cós e ao laço.
+7. **Grok criou tiras soltas nas laterais do quadril:** em peça com laço, faixa ou cordão, conte nas REGRAS quantas pontas existem e de onde saem. Proíba tiras soltas nas laterais. No máximo 1 take mexe no laço.
+8. **A modelo ficou gigante e os móveis pequenos:** a câmera estava longe e o quarto inteiro aparecia atrás dela. Agora as demonstrações são em plano fechado, com ela ao lado dos móveis e o bloco REAL-WORLD SCALE (seção 4.2).
+9. **O Nano Banana copiou a roupa que a modelo da foto 1 vestia:** quando a foto 1 tem uma peça parecida (ex.: vestido de tela aberta), o prompt diz que ela é outra peça e manda nunca copiá-la. No bloco da peça, diga onde o tecido é fechado e onde é vazado.
 
-## 8. Exemplo aprovado
+## 8. Exemplos aprovados
 
-`referencias/exemplo-vestido-camiseta.md`: vestido camiseta midi em preto, marrom e vermelho, com o pacote completo que foi aprovado.
+`referencias/enquadramento/`: as 3 imagens de enquadramento aprovadas (short de alfaiataria em preto, bege e verde). São o padrão de câmera de toda entrega.
 
-`referencias/exemplo-conjunto-pantalona.md`: conjunto de blusa e calça pantalona com laço, em azul-marinho, preto e vermelho, em que uma das cores tem outro modelo. Tem o Bloco B final aprovado, com as REGRAS de 3 itens (rosto, produto e cor). **Use este B como modelo** sempre que a peça tiver laço, blusa por fora ou uma cor de modelo diferente.
+`referencias/exemplo-vestido-camiseta.md` e `referencias/exemplo-conjunto-pantalona.md`: pacotes aprovados no formato antigo do gancho (ela vestida segurando o saquinho com 1 peça). Use-os como modelo do bloco da peça, das REGRAS e do Bloco B. O gancho e as câmeras das imagens agora seguem esta versão da skill.
