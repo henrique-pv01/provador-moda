@@ -56,7 +56,7 @@ Use os modelos de `referencias/prompts-imagem.md`.
 ### Passo 5. Escrever os blocos do Grok
 Use os modelos de `referencias/blocos-grok.md`. Antes de cada JSON vem sempre o texto **REGRAS ABSOLUTAS**.
 
-**Se a pessoa pedir Muse em vez de Grok:** siga `referencias/blocos-muse.md` (1 prompt por imagem, ações lentas numeradas por segundo, sem zoom).
+**Se a pessoa pedir Muse em vez de Grok:** siga `referencias/blocos-muse.md` (sempre 2 blocos: A da Imagem 1 com o gancho, B da imagem vestida na cor do saquinho; ações lentas numeradas por segundo, sem zoom).
 
 ### Passo 6. Conferir (seção 6) e entregar (seção 5)
 
