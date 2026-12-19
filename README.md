@@ -11,12 +11,14 @@ Skill que gera o pacote de um vídeo de provador de moda feminina para Reels e T
 
 **Você recebe:**
 - 5 prompts de imagem para o Google Flow (Nano Banana, 9:16), sem rosto e com a peça 100% fiel
-- 2 blocos JSON de animação para o Grok: o A tem o gancho do saquinho em 3 s e depois as demonstrações; o B só tem demonstrações
+- 2 blocos de animação para o Flow, em texto simples (formato principal): o A tem o gancho do saquinho em 3 s e depois as demonstrações alternando as cores; o B só tem demonstrações, 8 takes alternando cor e plano. Grok (JSON) ou Muse só se você pedir
 
 ## Onde ficam os arquivos
 
 - `.claude/skills/provador-moda/SKILL.md`: regras e passo a passo
 - `.claude/skills/provador-moda/referencias/prompts-imagem.md`: modelos dos 5 prompts de imagem
+- `.claude/skills/provador-moda/referencias/blocos-flow.md`: formato principal dos blocos A e B, com o exemplo aprovado da regata
+- `.claude/skills/provador-moda/referencias/blocos-muse.md`: blocos para o Muse
 - `.claude/skills/provador-moda/referencias/blocos-grok.md`: estrutura dos blocos A e B e a lista de demonstrações
 - `.claude/skills/provador-moda/referencias/exemplo-vestido-camiseta.md`: exemplo aprovado (vestido)
 - `.claude/skills/provador-moda/referencias/exemplo-conjunto-pantalona.md`: exemplo aprovado (conjunto com laço e uma cor de modelo diferente), com o Bloco B final
@@ -26,6 +28,8 @@ Skill que gera o pacote de um vídeo de provador de moda feminina para Reels e T
 ## Como usar
 
 **Em qualquer chat do claude.ai:** baixe o `provador-moda.zip` e envie em Configurações → Capabilities → Skills.
+
+**No Flow:** no Bloco A, anexe as imagens 1, 3, 4 e 5; no Bloco B, só as 3, 4 e 5.
 
 **No Grok:** cole sempre as REGRAS ABSOLUTAS e o JSON juntos, no mesmo campo. No Bloco B, anexe só as imagens indicadas, nunca o último quadro do A.
 

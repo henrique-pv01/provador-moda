@@ -1,6 +1,6 @@
 ---
 name: provador-moda
-description: Cria o pacote completo de um vídeo de provador de moda feminina para Reels/TikTok, a partir de 5 fotos (modelo, 3 cores da peça e cenário). Entrega 5 prompts de imagem para o Nano Banana (Google Flow), sem rosto e com a peça 100% fiel, e 2 blocos JSON de animação para o Grok (A com gancho do saquinho + demonstrações, B só demonstrações). Use quando a pessoa mandar fotos de roupa, de modelo e de cenário, ou pedir "prompts do provador", "vídeo da peça", "blocos do Grok", "faz esse produto".
+description: Cria o pacote completo de um vídeo de provador de moda feminina para Reels/TikTok, a partir de 5 fotos (modelo, 3 cores da peça e cenário). Entrega 5 prompts de imagem para o Nano Banana (Google Flow), sem rosto e com a peça 100% fiel, e 2 blocos de animação para o Flow (A com gancho do saquinho + demonstrações, B só demonstrações; Grok ou Muse se a pessoa pedir). Use quando a pessoa mandar fotos de roupa, de modelo e de cenário, ou pedir "prompts do provador", "vídeo da peça", "blocos do Flow", "blocos do Grok", "faz esse produto".
 ---
 
 # Skill: provador-moda
@@ -9,7 +9,7 @@ description: Cria o pacote completo de um vídeo de provador de moda feminina pa
 
 A pessoa manda 5 fotos e você devolve:
 1. **5 prompts de imagem** (em inglês) para o Flow, modelo 🍌 Nano Banana, 9:16.
-2. **2 blocos JSON de animação** (em português) para o Grok, de 10 s cada.
+2. **2 blocos de animação para o Flow** (em inglês, texto simples), no formato aprovado de `referencias/blocos-flow.md`. Grok (JSON) ou Muse só quando a pessoa pedir.
 
 Você não gera imagem nem vídeo e não escreve narração, porque a pessoa grava a narração por fora. Converse em português simples.
 
@@ -53,7 +53,10 @@ Use os modelos de `referencias/prompts-imagem.md`.
 2. **Peça aberta:** ainda com a cor do gancho, segurando a peça do saquinho aberta, de frente para a lente. O saquinho vazio fica na cama ou num móvel do lado.
 3, 4 e 5. **Vestida em cada cor**, de corpo inteiro, cada uma com uma pose que mostra um detalhe (bolso, fenda, cordão, manga…).
 
-### Passo 5. Escrever os blocos do Grok
+### Passo 5. Escrever os blocos de animação
+**Padrão: Flow.** Use `referencias/blocos-flow.md`: copie a estrutura do exemplo aprovado e adapte só a peça, as cores, os hex e os detalhes das demonstrações.
+
+**Se a pessoa pedir Grok:**
 Use os modelos de `referencias/blocos-grok.md`. Antes de cada JSON vem sempre o texto **REGRAS ABSOLUTAS**.
 
 **Se a pessoa pedir Muse em vez de Grok:** siga `referencias/blocos-muse.md` (sempre 2 blocos: A da Imagem 1 com o gancho, B da imagem vestida na cor do saquinho; ações lentas numeradas por segundo, sem zoom).
@@ -107,16 +110,14 @@ No Flow: 🍌 Nano Banana · 9:16 · anexar sempre: 1 modelo, 2 cor A, 3 cor B, 
 ## IMAGEM 5: [cor] ([demonstração])
 [prompt]
 
-## BLOCO A (Grok). Anexar: imagens geradas 1, 2, 3, 4, 5
-[REGRAS ABSOLUTAS]
-[JSON]
+## BLOCO A (Flow). Anexar: imagens geradas 1, 3, 4 e 5
+[prompt]
 
-## BLOCO B (Grok). Anexar: só as imagens 3, 4, 5 (nunca o último quadro do A)
-[REGRAS ABSOLUTAS]
-[JSON]
+## BLOCO B (Flow). Anexar: só as imagens 3, 4 e 5
+[prompt]
 ```
 
-Logo abaixo dos títulos dos blocos, uma linha: "Cole as REGRAS ABSOLUTAS e o JSON juntos, no mesmo campo do Grok."
+Se for Grok, os blocos levam REGRAS ABSOLUTAS + JSON, e logo abaixo dos títulos vem a linha: "Cole as REGRAS ABSOLUTAS e o JSON juntos, no mesmo campo do Grok."
 
 Para economizar crédito: nada de explicar as regras, nada de repetir o que já foi dito. Depois da entrega, só uma linha: "Gere a Imagem 1 primeiro e me avise se o enquadramento ficou bom."
 
@@ -145,6 +146,7 @@ Para economizar crédito: nada de explicar as regras, nada de repetir o que já 
 6. **Grok trocou as partes da peça entre as cores no B:** uma das cores tinha outro modelo de blusa. Agora, quando uma cor tem modelo diferente, ela fica fora do B (veja `referencias/blocos-grok.md`). Nas REGRAS, escreva também o comprimento da blusa em relação ao cós e ao laço (ex.: "a barra cobre o cós e o nó do laço; só as pontas aparecem").
 7. **Grok criou tiras soltas nas laterais do quadril:** a faixa do laço era citada várias vezes ("as pontas balançam"). Em peça com laço, faixa ou cordão, conte nas REGRAS quantas pontas existem e de onde saem (ex.: "só 2 pontas, as duas saindo do laço na frente"). Proíba tiras, fitas e pontas soltas nas laterais. Não use o balanço das pontas como ação em vários takes, no máximo 1 take mexe no laço.
 8. **Peça aberta na mão saiu pequena demais (imagem 2):** numa regata plus size, a peça fora do saquinho parecia de criança perto do corpo da modelo. Agora a imagem 2 leva sempre o PIECE SIZE LOCK (veja `referencias/prompts-imagem.md`): a peça na mão tem o mesmo tamanho da que ela veste, a largura do tronco ou do quadril dela e o comprimento até a barra real, e cobre o corpo dela quando ela a segura nos ombros. No Grok, o take da peça abrindo repete isso: "a peça aberta tem o tamanho do corpo dela".
+9. **Bloco B do Flow saiu sem movimento:** o primeiro take era uma pose ("mãos no quadril") e o prompt mandava "começar igual à imagem". Agora todo take começa por um verbo de movimento e o B abre com "She is moving in every shot" (veja `referencias/blocos-flow.md`).
 
 ## 8. Exemplo aprovado
 
