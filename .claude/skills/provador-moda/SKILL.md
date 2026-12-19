@@ -149,7 +149,7 @@ No Flow: 🍌 Nano Banana · 9:16 · Gere 1 resultado por prompt, na ordem. Imag
 [JSON]
 ```
 
-**Todo prompt de imagem vai inteiro, pronto para copiar e colar.** Nunca escreva "é o mesmo prompt da imagem X, troque o trecho…": a pessoa não tem como saber o que trocar.
+**Todo prompt de imagem vai inteiro, pronto para copiar e colar.** Nunca escreva "é o mesmo prompt da imagem X, troque o trecho…": a pessoa não tem como saber o que trocar. **Quando refizer qualquer parte, mande de novo as 7 imagens inteiras, mesmo as que não mudaram** (a pessoa sentiu falta das imagens da modelo quando só o gancho foi reenviado). Os blocos do Grok vão juntos se algo neles mudou.
 
 Logo abaixo dos títulos dos blocos, uma linha: "Cole as REGRAS ABSOLUTAS e o JSON juntos, no mesmo campo do Grok."
 
@@ -201,6 +201,8 @@ Para economizar crédito: nada de explicar as regras, nada de repetir o que já 
 17. **A regata plus size saiu pequena na imagem 1:** o prompt não dizia o tamanho e a câmera estava longe (peças em 70% da largura). Agora o Passo 1 analisa o tamanho da peça, todas as imagens do gancho têm o SIZE LOCK (medida em cm e em comprimentos de mão) e as peças ocupam 85–90% da largura do quadro.
 18. **O saquinho ficava no meio das peças:** a borda do saquinho fica um pouco abaixo da ponta de cima das peças (uns 8–10 cm abaixo da mão). A mão de cima pega direto no tecido, nunca no plástico, e o plástico tem que ficar bem visível (brilho, vincos e borda).
 19. **Mesmo com o SIZE LOCK, as peças continuaram pequenininhas, com cara de roupa de criança:** a câmera a 0,9 m e a descrição do quarto inteiro faziam o Nano Banana afastar o quadro. Agora a câmera fica a 0,6 m, as peças enchem uns 95% da largura, o quarto aparece só em fatias, e o SIZE LOCK diz que é roupa ADULTA, larga como o tronco de uma mulher e mais larga que um travesseiro, com a medida em palmos. Vale para qualquer produto: roupa sempre de adulto, nunca de criança.
+
+20. **No refazer, faltaram as imagens da modelo:** só as imagens do gancho foram reenviadas. Agora todo refazer manda as 7 imagens inteiras.
 
 ## 8. Exemplos aprovados
 
