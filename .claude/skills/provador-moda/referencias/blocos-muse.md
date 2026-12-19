@@ -17,6 +17,7 @@ Plano contínuo da imagem 1, **sem corte e sem balançadinha** (no Muse a balan�
 1. A direita puxa o saquinho para baixo até ele sair por baixo do quadro; ele fica lá embaixo e não volta.
 2. Logo em seguida, a direita pega a barra da peça da frente e puxa para baixo, para fora do quadro, igual ao saquinho.
 3. Proíba no prompt: alisar, passar a mão ou tocar a frente das peças.
+4. Use as imagens 2, 3 e 4 como **quadros-chave com tempo marcado** (ex.: "at 2.3s the frame looks exactly like IMAGE 3"). A mão direita fica embaixo, perto da borda de baixo, e só alcança a barra, sem braço cruzando as peças. O enquadramento das imagens 1 a 4 fica até os 5 s, e o corpo da modelo não aparece antes do corte.
 4. A direita volta, pega a barra da do meio e tira do quadro, deixando só a última. (Aprovado no Muse: não mude.)
 5. A direita pega a barra da última, e as duas mãos arrastam a peça um pouco para a frente.
 6. Corte para as demonstrações, começando pela cor da última peça.
