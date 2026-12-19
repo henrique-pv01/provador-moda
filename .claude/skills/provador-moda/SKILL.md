@@ -54,7 +54,7 @@ Use os modelos de `referencias/prompts-imagem.md`.
 3, 4 e 5. **Vestida em cada cor**, de corpo inteiro, cada uma com uma pose que mostra um detalhe (bolso, fenda, cordão, manga…).
 
 ### Passo 5. Escrever os blocos de animação
-**Padrão: Flow.** Use `referencias/blocos-flow.md`: copie a estrutura do exemplo aprovado e adapte só a peça, as cores, os hex e os detalhes das demonstrações.
+**Padrão: Flow.** Use `referencias/blocos-flow.md`: copie a estrutura do **exemplo aprovado ATUAL (vestido tubinho)**, com a abertura de movimento contínuo e o COLOR LOCK da cor mais difícil, e adapte só a peça, as cores, os hex e os detalhes das demonstrações.
 
 **Se a pessoa pedir Grok:**
 Use os modelos de `referencias/blocos-grok.md`. Antes de cada JSON vem sempre o texto **REGRAS ABSOLUTAS**.
@@ -135,6 +135,7 @@ Para economizar crédito: nada de explicar as regras, nada de repetir o que já 
 - [ ] As REGRAS ABSOLUTAS estão antes de cada JSON, com os 3 itens (rosto, produto e cor)?
 - [ ] Se a blusa cobre o cós, nenhuma pose ou take mexe na barra dela (bolso, cintura, pinçada)?
 - [ ] O B começa de uma imagem limpa, sem o último quadro do A, e todo take cita o número da imagem da sua cor?
+- [ ] Os blocos do Flow abrem com "continuous real-time motion, not a slideshow", têm ações contínuas e o COLOR LOCK da cor que costuma desviar?
 - [ ] As demonstrações usam os detalhes reais desta peça (veja a biblioteca em `referencias/blocos-grok.md`)?
 
 ## 7. Lições dos testes (não repetir)
@@ -148,8 +149,14 @@ Para economizar crédito: nada de explicar as regras, nada de repetir o que já 
 8. **Peça aberta na mão saiu pequena demais (imagem 2):** numa regata plus size, a peça fora do saquinho parecia de criança perto do corpo da modelo. Agora a imagem 2 leva sempre o PIECE SIZE LOCK (veja `referencias/prompts-imagem.md`): a peça na mão tem o mesmo tamanho da que ela veste, a largura do tronco ou do quadril dela e o comprimento até a barra real, e cobre o corpo dela quando ela a segura nos ombros. No Grok, o take da peça abrindo repete isso: "a peça aberta tem o tamanho do corpo dela".
 9. **Bloco B do Flow saiu sem movimento:** o primeiro take era uma pose ("mãos no quadril") e o prompt mandava "começar igual à imagem". Agora todo take começa por um verbo de movimento e o B abre com "She is moving in every shot" (veja `referencias/blocos-flow.md`).
 
+10. **Flow congelou o gancho e as poses (vestido tubinho):** ela só segurava o saquinho, sem rasgar, e a mão na cintura e o dedo no decote ficaram parados. Agora os dois blocos abrem com "with continuous real-time motion, not a slideshow of still photos. She is moving in every shot, from the first frame to the last.", o gancho diz "from the very first frame her hands are already pulling… the plastic visibly rips open", e as ações de mão são contínuas ("keeps sliding", "keeps gliding"). Nenhum take termina em pose. Não encurtar o prompt: a versão curta foi descartada; vale a versão completa de `referencias/blocos-flow.md`.
+11. **Flow puxou o terracota para o vermelho no vídeo:** o #c94b36 saiu #a03731. Agora os blocos do Flow levam uma frase `<COR> COLOR LOCK` para a cor que costuma desviar (vermelho, terracota, laranja, tons escuros), com a descrição do tom ("burnt clay orange-red with a clearly visible orange undertone"), os desvios proibidos e "same exposure and light as image <n> in every shot, including close-ups". Antes de gerar o vídeo, confira se a imagem gerada dessa cor já não saiu desviada.
+12. **Não mudar o formato aprovado por conta própria.** Se algo falhar, ajuste só o trecho que falhou e mantenha estrutura, número de takes, tempos e tamanho do prompt.
+
 ## 8. Exemplo aprovado
 
 `referencias/exemplo-vestido-camiseta.md`: vestido camiseta midi em preto, marrom e vermelho, com o pacote completo que foi aprovado.
+
+`referencias/exemplo-vestido-tubinho-linho.md`: **exemplo mais recente e o modelo atual dos blocos do Flow.** Vestido tubinho de linho em preto, bege e terracota, com as imagens 1 e 2 completas e os blocos A e B finais (em `blocos-flow.md`).
 
 `referencias/exemplo-conjunto-pantalona.md`: conjunto de blusa e calça pantalona com laço, em azul-marinho, preto e vermelho, em que uma das cores tem outro modelo. Tem o Bloco B final aprovado, com as REGRAS de 3 itens (rosto, produto e cor). **Use este B como modelo** sempre que a peça tiver laço, blusa por fora ou uma cor de modelo diferente.
