@@ -54,7 +54,7 @@ Use os modelos de `referencias/prompts-imagem.md`.
 3, 4 e 5. **Vestida em cada cor**, de corpo inteiro, cada uma com uma pose que mostra um detalhe (bolso, fenda, cordão, manga…).
 
 ### Passo 5. Escrever os blocos de animação
-**Padrão: Flow.** Use `referencias/blocos-flow.md`: copie a estrutura do **exemplo aprovado ATUAL (vestido tubinho)**, com a abertura de movimento contínuo e o COLOR LOCK da cor mais difícil, e adapte só a peça, as cores, os hex e os detalhes das demonstrações.
+**Padrão: Flow.** Use `referencias/blocos-flow.md`: use para o **Bloco A** o "Modelo do BLOCO A — PADRÃO ATUAL" (imagens 1, 2, 4 e 5, texto curto, takes antes e linha Product no final) e para o **Bloco B** o B do exemplo do vestido tubinho (com a abertura de movimento contínuo e o COLOR LOCK da cor mais difícil), e adapte só a peça, as cores, os hex e os detalhes das demonstrações.
 
 **Se a pessoa pedir Grok:**
 Use os modelos de `referencias/blocos-grok.md`. Antes de cada JSON vem sempre o texto **REGRAS ABSOLUTAS**.
@@ -110,7 +110,7 @@ No Flow: 🍌 Nano Banana · 9:16 · anexar sempre: 1 modelo, 2 cor A, 3 cor B, 
 ## IMAGEM 5: [cor] ([demonstração])
 [prompt]
 
-## BLOCO A (Flow). Anexar: imagens geradas 1, 3, 4 e 5
+## BLOCO A (Flow). Anexar: imagens geradas 1, 2, 4 e 5
 [prompt]
 
 ## BLOCO B (Flow). Anexar: só as imagens 3, 4 e 5
@@ -135,6 +135,7 @@ Para economizar crédito: nada de explicar as regras, nada de repetir o que já 
 - [ ] As REGRAS ABSOLUTAS estão antes de cada JSON, com os 3 itens (rosto, produto e cor)?
 - [ ] Se a blusa cobre o cós, nenhuma pose ou take mexe na barra dela (bolso, cintura, pinçada)?
 - [ ] O B começa de uma imagem limpa, sem o último quadro do A, e todo take cita o número da imagem da sua cor?
+- [ ] O Bloco A anexa 1, 2, 4 e 5, é curto e tem a linha Product no final?
 - [ ] Os blocos do Flow abrem com "continuous real-time motion, not a slideshow", têm ações contínuas e o COLOR LOCK da cor que costuma desviar?
 - [ ] As demonstrações usam os detalhes reais desta peça (veja a biblioteca em `referencias/blocos-grok.md`)?
 
@@ -151,6 +152,7 @@ Para economizar crédito: nada de explicar as regras, nada de repetir o que já 
 
 10. **Flow congelou o gancho e as poses (vestido tubinho):** ela só segurava o saquinho, sem rasgar, e a mão na cintura e o dedo no decote ficaram parados. Agora os dois blocos abrem com "with continuous real-time motion, not a slideshow of still photos. She is moving in every shot, from the first frame to the last.", o gancho diz "from the very first frame her hands are already pulling… the plastic visibly rips open", e as ações de mão são contínuas ("keeps sliding", "keeps gliding"). Nenhum take termina em pose. Não encurtar o prompt: a versão curta foi descartada; vale a versão completa de `referencias/blocos-flow.md`.
 11. **Flow puxou o terracota para o vermelho no vídeo:** o #c94b36 saiu #a03731. Agora os blocos do Flow levam uma frase `<COR> COLOR LOCK` para a cor que costuma desviar (vermelho, terracota, laranja, tons escuros), com a descrição do tom ("burnt clay orange-red with a clearly visible orange undertone"), os desvios proibidos e "same exposure and light as image <n> in every shot, including close-ups". Antes de gerar o vídeo, confira se a imagem gerada dessa cor já não saiu desviada.
+13. **Bloco A ficou parado com texto longo (short estampado):** com 3 estampas e 10 hex antes dos takes, o Flow não animou, nem com 4 imagens. Sem descrição da peça, animou mas mudou a estampa. Resolvido: o A anexa 1, 2, 4 e 5 (a Imagem 2 representa a cor do saquinho), o texto é curto, os takes vêm logo depois da câmera e a descrição da peça vai numa linha "Product:" no FINAL. Esse é o padrão do Bloco A.
 12. **Não mudar o formato aprovado por conta própria.** Se algo falhar, ajuste só o trecho que falhou e mantenha estrutura, número de takes, tempos e tamanho do prompt.
 
 ## 8. Exemplo aprovado

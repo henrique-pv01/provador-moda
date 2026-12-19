@@ -5,7 +5,7 @@ Este é o formato padrão dos blocos de vídeo. Grok (`blocos-grok.md`) e Muse (
 Regras do formato (aprovado em teste, não mude a estrutura):
 - **Um parágrafo curto de regras + takes numerados por segundo.** Nada de JSON, nada de REGRAS ABSOLUTAS separadas, nada de blocos com título. O Flow entende melhor texto simples.
 - Prompt em inglês. Os dois blocos são entregues prontos para colar, cada um num bloco de código.
-- **Bloco A:** anexar as imagens 1, 3, 4 e 5. Gancho em 3 takes (rasga, tira e joga o saquinho, abre a peça do tamanho do corpo dela) e depois 4 takes de demonstração alternando cor e plano.
+- **Bloco A:** anexar as imagens 1, 2, 4 e 5 (veja o PADRÃO ATUAL abaixo: texto curto, takes antes, linha Product no final). Gancho em 3 takes (rasga, tira e joga o saquinho, abre a peça do tamanho do corpo dela) e depois 4 takes de demonstração alternando cor e plano.
 - **Bloco B:** anexar só as imagens 3, 4 e 5. 8 takes de 1 s, sempre trocando a cor e o plano, sem a mesma cor em dois takes seguidos.
 - **Abertura fixa dos dois blocos:** "with continuous real-time motion, not a slideshow of still photos. She is moving in every shot, from the first frame to the last." Sem ela, o Flow congelou o gancho (ela só segurava o saquinho) e as poses de mão na cintura e dedo no decote.
 - **Ações contínuas:** use "keeps sliding", "keeps gliding", "shifts her weight… as the skirt swings and settles". No gancho, "from the very first frame her hands are already pulling… the plastic visibly rips open". Nunca termine um take numa pose ("she stops…").
@@ -15,7 +15,40 @@ Regras do formato (aprovado em teste, não mude a estrutura):
 - Frases fixas: câmera no tripé só com zoom; o queixo na borda de cima; mesma mulher, corpo, quarto e luz; a peça sem mudar; hex de cada cor; "No text, no music, no voice."
 - **Para adaptar a outra peça:** troque só o nome da peça, a regra de caimento (ex.: "always outside the shorts, never tucked in, nobody touches the hem" quando a blusa cobre o cós), as cores e os hex, e os detalhes das demonstrações (alça, cava, decote → bolso, fenda, cordão, gola, manga…), usando a biblioteca de demonstrações de `blocos-grok.md`. Mantenha o número de takes, os tempos, a alternância de cor e de plano e as frases fixas.
 
-## Modelo do BLOCO A (anexar imagens 1, 3, 4 e 5)
+## Modelo do BLOCO A (anexar imagens 1, 2, 4 e 5) — PADRÃO ATUAL, aprovado no short estampado
+Regras deste bloco (testado, não mude):
+- **Anexar 1, 2, 4 e 5.** O Flow aceita só 4 imagens. A Imagem 2 já mostra a peça do saquinho inteira, então ela substitui a imagem vestida dessa cor. O take em que ela veste a cor do saquinho diz "she now wears the <piece> from image 2".
+- **Texto curto e nesta ordem:** abertura de movimento → câmera e rosto → takes → linha "Product:" no FINAL. O Flow dá mais peso ao começo do texto. Com a descrição da peça antes dos takes (ou longa demais), a modelo ficou parada. Sem a descrição da peça, a estampa mudou. Com a descrição curta no final, saiu com movimento e com a peça certa.
+- **Linha Product:** 1 frase da peça + cada cor em parênteses curtos (base, desenho, detalhe que muda: cinto, botão…) + "never invented, mixed or swapped". Hex só da cor que costuma desviar.
+- Peça 2 resultados no Flow: se só um se mexer, é variação do Flow, não do texto.
+```
+Vertical 9:16 try-on video for Reels with continuous real-time motion, not a slideshow of still photos. She is moving in every shot, from the first frame to the last. Tripod camera, never moves; closer shots are only zoom-ins. The frame always cuts at her chin: her face never appears. Same <plus-size / curvy> woman, same body, bedroom and light as the images. Hard cut every 1 to 1.5 seconds, always moving, never still:
+0–1s (image 1): from the very first frame her hands are already ripping open the top of the clear bag.
+1–2s: her right hand pulls out the folded <cor do saquinho> <piece>, her left hand tosses the empty bag onto the <móvel>.
+2–3s (ends as image 2): she shakes the <cor do saquinho> <piece> open by <pontos de pegada>, <as wide as her hips / as long as her body>. Quick zoom-in. Hard cut.
+3–4.3s (image 5, <COR>, wide): she takes 2 steps toward the camera, arms swinging; her head never enters the frame.
+4.3–5.5s (image 4, <COR>, waist shot): she sways her hips while her palm keeps sliding along <detalhe da cintura> and back.
+5.5–6.8s (<COR DO SAQUINHO>, wide: she now wears the <piece> from image 2): side step and three-quarter turn, showing the hip and the back.
+6.8–8s (image 4, <COR>, close-up): her hand keeps <movimento contínuo num detalhe: slipping into the pocket and out again / gliding along the neckline>.
+Product: <peça em 1 frase, ex.: high-waisted printed shorts with a wide belt and round buckle, white tank top always tucked in>, same model in every color. Each color exactly as its image, never invented, mixed or swapped: <cor do saquinho> = image 2 (<descrição curta>, <hex da cor difícil>); <cor> = image 4 (<descrição curta>); <cor> = image 5 (<descrição curta>).
+No text, no music, no voice.
+```
+
+Exemplo aprovado (short estampado; saquinho red-rose, imagem 4 blue-leaf, imagem 5 pink-brown):
+```
+Vertical 9:16 try-on video for Reels with continuous real-time motion, not a slideshow of still photos. She is moving in every shot, from the first frame to the last. Tripod camera, never moves; closer shots are only zoom-ins. The frame always cuts at her chin: her face never appears. Same curvy woman, same body, bedroom and light as the images. Hard cut every 1 to 1.5 seconds, always moving, never still:
+0–1s (image 1): from the very first frame her hands are already ripping open the top of the clear bag.
+1–2s: her right hand pulls out the folded red-rose shorts, her left hand tosses the empty bag onto the bed.
+2–3s (ends as image 2): she shakes the red-rose shorts open by the waistband, as wide as her hips. Quick zoom-in. Hard cut.
+3–4.3s (image 5, PINK-BROWN, wide): she takes 2 steps toward the camera, arms swinging; her head never enters the frame.
+4.3–5.5s (image 4, BLUE-LEAF, waist shot): she sways her hips while her palm keeps sliding along the belt to the buckle and back.
+5.5–6.8s (RED-ROSE, wide: she now wears the shorts from image 2): side step and three-quarter turn, showing the hip and the back.
+6.8–8s (image 4, BLUE-LEAF, close-up): her hand keeps slipping into the side pocket and out again.
+Product: high-waisted printed shorts with a wide belt and round buckle, white tank top always tucked in, same model in every print. Each print exactly as its image, never invented, mixed or swapped: red-rose = image 2 (cream base, red roses #bb1a14, black leaves, gold chains, black belt); blue-leaf = image 4 (cream base, cobalt-blue leaves, salmon blocks, black belt); pink-brown = image 5 (cream base, magenta flowers, brown patterns, brown belt).
+No text, no music, no voice.
+```
+
+## Modelo antigo do BLOCO A (anexar 1, 3, 4 e 5) — não use mais; fica só como histórico
 ```
 Vertical 9:16 try-on video for Reels with continuous real-time motion, not a slideshow of still photos. She is moving in every shot, from the first frame to the last. Tripod camera, never moves, never pans; closer shots are only zoom-ins from the same spot. The frame always cuts at her chin: her face never appears, not even in reflections<, ex.: on the glossy wardrobe>. Same <plus-size> woman, same body, same bedroom and same light as the images. <regra da peça, ex.: Fitted sleeveless linen midi sheath dress, same model in every color: round neckline, wide shoulder straps, 4 cm waistband at the waist seam, pencil skirt, one center-front slit, hem at mid-calf; never shorter, no belt, no side slits.> Each color exactly as its image: <cor do gancho> #xxxxxx, <cor 2> #xxxxxx, <cor do saquinho> #xxxxxx. <COR> COLOR LOCK: the <cor> is <descrição precisa, ex.: a burnt clay orange-red with a clearly visible orange undertone>, exactly as in image <n>, hex #xxxxxx; it must never turn <desvios proibidos, ex.: true red, brick red, tomato red, wine or darker>; same exposure and light as image <n> in every shot, in the bag, in her hands and in close-ups. Hard cut every 1 to 1.5 seconds, always moving, never still:
 0–1s (image 1): from the very first frame her hands are already pulling the sealed top of the clear bag apart in opposite directions; the plastic visibly rips open.
@@ -42,10 +75,10 @@ Fast-paced vertical 9:16 try-on video for Reels with continuous real-time motion
 No text, no music, no voice.
 ```
 
-## Exemplo aprovado ATUAL (use como modelo): vestido tubinho de linho (preto, bege, terracota)
+## Exemplo aprovado: vestido tubinho de linho (preto, bege, terracota). O BLOCO B dele é o modelo do B; o A é antigo, use o PADRÃO ATUAL
 Imagem 3 = terracota, imagem 4 = bege, imagem 5 = preto. Gancho de preto, saquinho com terracota. Aprovado no Flow (Veo, Ingredientes para vídeo): com movimento do começo ao fim e o terracota no tom certo depois do COLOR LOCK.
 
-BLOCO A:
+BLOCO A (antigo, anexava 1, 3, 4 e 5; não use):
 ```
 Vertical 9:16 try-on video for Reels with continuous real-time motion, not a slideshow of still photos. She is moving in every shot, from the first frame to the last. Tripod camera, never moves, never pans; closer shots are only zoom-ins from the same spot. The frame always cuts at her chin: her face never appears, not even in reflections on the glossy wardrobe. Same plus-size woman, same body, same bedroom and same light as the images. Fitted sleeveless linen midi sheath dress, same model in every color: round neckline, wide shoulder straps, 4 cm waistband at the waist seam, pencil skirt, one center-front slit, hem at mid-calf; never shorter, no belt, no side slits. Each color exactly as its image: black #2a2825, beige #d0c3b3, terracotta #c94b36. TERRACOTTA COLOR LOCK: the terracotta is a burnt clay orange-red with a clearly visible orange undertone, exactly as in image 3, hex #c94b36; it must never turn true red, brick red, tomato red, wine or darker; same exposure and light as image 3 in every shot, in the bag, in her hands and in close-ups. Hard cut every 1 to 1.5 seconds, always moving, never still:
 0–1s (image 1): from the very first frame her hands are already pulling the sealed top of the clear bag apart in opposite directions; the plastic visibly rips open.

@@ -30,7 +30,7 @@ Skill que gera o pacote de um vídeo de provador de moda feminina para Reels e T
 
 **Em qualquer chat do claude.ai:** baixe o `provador-moda.zip` e envie em Configurações → Capabilities → Skills.
 
-**No Flow:** gere o vídeo no modo Veo → Ingredientes para vídeo. No Bloco A, anexe as imagens 1, 3, 4 e 5; no Bloco B, só as 3, 4 e 5.
+**No Flow:** gere o vídeo no modo Veo → Ingredientes para vídeo. No Bloco A, anexe as imagens 1, 2, 4 e 5 (o Flow aceita só 4); no Bloco B, só as 3, 4 e 5.
 
 **No Grok:** cole sempre as REGRAS ABSOLUTAS e o JSON juntos, no mesmo campo. No Bloco B, anexe só as imagens indicadas, nunca o último quadro do A.
 
