@@ -129,6 +129,8 @@ No Flow: 🍌 Nano Banana · 9:16 · anexar sempre: 1 modelo, 2 cor A, 3 cor B, 
 [JSON]
 ```
 
+**Todo prompt de imagem vai inteiro, pronto para copiar e colar.** Nunca escreva "é o mesmo prompt da imagem X, troque o trecho…": a pessoa não tem como saber o que trocar.
+
 Logo abaixo dos títulos dos blocos, uma linha: "Cole as REGRAS ABSOLUTAS e o JSON juntos, no mesmo campo do Grok."
 
 Para economizar crédito: nada de explicar as regras, nada de repetir o que já foi dito. Depois da entrega, só uma linha: "Gere a Imagem 1 primeiro e me avise se o enquadramento ficou bom."
@@ -153,7 +155,7 @@ Para economizar crédito: nada de explicar as regras, nada de repetir o que já 
 - [ ] Se a blusa cobre o cós, nenhum take mexe na barra dela (bolso, cintura, pinçada)?
 - [ ] O B começa de uma imagem limpa, sem o último quadro do A, e todo take cita o número da imagem da sua cor?
 - [ ] As demonstrações usam os detalhes reais desta peça (veja a biblioteca em `referencias/blocos-grok.md`)?
-- [ ] Nada de `<...>` nem "(mesmo texto)" na entrega?
+- [ ] Nada de `<...>` nem "(mesmo texto)" na entrega, e cada um dos 7 prompts está inteiro, sem "troque o trecho"?
 
 ## 7. Lições dos testes (não repetir)
 1. **Tom de cor diferente da foto:** resolvido com o hex medido e o COLOR LOCK (Passo 1 e seção 4.3).
