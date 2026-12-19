@@ -37,14 +37,20 @@ The upper hand holds the top of 3 <pieces> stacked one behind the other, all ope
 The upper hand holds the top of 3 <pieces> stacked one behind the other, all open and flat, front facing the lens: the <COR DA FRENTE> <piece> in front, fully visible; the <COR DO MEIO> <piece> right behind it, shifted about 4 cm up and 4 cm to the right; the <COR DE TRÁS> <piece> at the back, shifted another 4 cm up and to the right, so the top edge and the right side of each color show, slightly misaligned. The thumb of the upper hand holds the <COR DO MEIO> and the <COR DE TRÁS> pieces together, and the other fingers hold the <COR DA FRENTE> piece. The lower hand holds the bottom hem corner of the <COR DA FRENTE> piece, keeping it open and flat. There is no bag around the pieces: 1 empty clear plastic bag lies crumpled on the bed on the right side of the frame. Exactly 3 pieces, one of each color.
 ```
 
+## REFERÊNCIA DE ENQUADRAMENTO (imagens 3 e 4, logo depois do REFS)
+Nas imagens 3 e 4, a imagem 2 já gerada vai anexada como 6ª.
+```
+Image 6 is the previous frame of this same video: copy from it exactly the camera position, the framing, the background, the light, the size and position of the garments in the frame, and the position of both hands and forearms. Change only what this description says: the number of pieces held.
+```
+
 ## AÇÃO DO GANCHO: imagem 3 (2 peças na mão)
 ```
-The <COR DA FRENTE> <piece> has already dropped out of the frame and is not visible anywhere. The upper hand now holds only 2 <pieces> stacked one behind the other, open and flat, front facing the lens: the <COR DO MEIO> <piece> in front, fully visible, and the <COR DE TRÁS> <piece> right behind it, shifted about 4 cm up and 4 cm to the right, its top edge and right side showing, slightly misaligned. The thumb of the upper hand holds both pieces together at the top left corner; the other fingers rest open beside them. The lower hand is out of the frame. The empty clear plastic bag lies crumpled on <cama ou móvel>. Exactly 2 pieces in the frame.
+The <COR DA FRENTE> <piece> has already dropped out of the frame and is not visible anywhere. The upper hand now holds only 2 <pieces> stacked one behind the other, open and flat, front facing the lens: the <COR DO MEIO> <piece> in front, fully visible, and the <COR DE TRÁS> <piece> right behind it, shifted about 4 cm up and 4 cm to the right, its top edge and right side showing, slightly misaligned. The thumb of the upper hand holds both pieces together at the top left corner; the other fingers rest open beside them. The lower hand stays exactly where it is in image 6, near the bottom of the frame, now holding the bottom left corner of the hem of the <COR DO MEIO> piece. The empty clear plastic bag lies crumpled on <cama ou móvel>. Exactly 2 pieces in the frame.
 ```
 
 ## AÇÃO DO GANCHO: imagem 4 (1 peça na mão)
 ```
-The <COR DA FRENTE> and <COR DO MEIO> <pieces> have already dropped out of the frame and are not visible anywhere. The upper hand now holds only 1 <COR DE TRÁS> <piece> by the top left corner, between the thumb and the fingers, open and flat, front facing the lens, fully visible: <detalhes principais da peça>. The lower hand is out of the frame. The empty clear plastic bag lies crumpled on <cama ou móvel>. Exactly 1 piece in the frame.
+The <COR DA FRENTE> and <COR DO MEIO> <pieces> have already dropped out of the frame and are not visible anywhere. The upper hand now holds only 1 <COR DE TRÁS> <piece> by the top left corner, between the thumb and the fingers, open and flat, front facing the lens, fully visible: <detalhes principais da peça>. The lower hand stays exactly where it is in image 6, near the bottom of the frame, now holding the bottom left corner of the hem of the <COR DE TRÁS> piece. The empty clear plastic bag lies crumpled on <cama ou móvel>. Exactly 1 piece in the frame.
 ```
 
 ---

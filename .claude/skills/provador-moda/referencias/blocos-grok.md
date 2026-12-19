@@ -7,8 +7,8 @@ Cada bloco é entregue assim: primeiro o texto REGRAS ABSOLUTAS (adaptado à pe�
 As imagens anexadas no A (imagens geradas 1 a 7):
 - **Imagem 1 (gancho):** só os antebraços e as mãos, entrando pela borda esquerda. A mão de cima segura as 3 peças abertas, uma atrás da outra; a metade de baixo delas ainda está dentro do saquinho transparente, que a mão de baixo puxa pela ponta.
 - **Imagem 2 (gancho):** as mesmas 3 peças na mão de cima, sem o saquinho. O polegar segura as 2 de trás e os outros dedos seguram a da frente. A mão de baixo segura a barra da peça da frente. O saquinho vazio fica na cama.
-- **Imagem 3 (gancho):** a peça da frente já caiu para fora do quadro; a mão de cima segura só a do meio e a de trás, com o polegar.
-- **Imagem 4 (gancho):** sobra só a peça de trás, na mão de cima.
+- **Imagem 3 (gancho):** a peça da frente já caiu para fora do quadro; a mão de cima segura a do meio e a de trás, com o polegar, e a mão de baixo segura a barra da do meio. Mesmo enquadramento da imagem 2.
+- **Imagem 4 (gancho):** sobra só a peça de trás, na mão de cima, com a mão de baixo na barra dela. Mesmo enquadramento da imagem 2.
 - **Imagens 5, 6 e 7 (demonstrações):** ela veste cada cor, em plano fechado, com o quadro cortando no queixo.
 
 **Ordem das cores no gancho:** a peça de trás é a última que sobra na mão e tem a mesma cor da primeira demonstração do A. As outras caem na ordem, da frente para trás. Se a peça tiver 2 ou 4 cores, ajuste o gancho para essa quantidade.
@@ -31,8 +31,8 @@ REGRAS ABSOLUTAS, VALEM MAIS QUE QUALQUER OUTRA INSTRUÇÃO:
   "referencias": {
     "primeiro_quadro": "Imagem 1 exata: só os antebraços e as mãos entrando pela borda esquerda; a mão de cima segura as <N> <PEÇAS> abertas, uma atrás da outra (<COR DA FRENTE> na frente, <COR DO MEIO> no meio e <COR DE TRÁS> atrás), com a metade de baixo ainda dentro do saquinho transparente, que a mão de baixo puxa pela ponta.",
     "pecas_abertas": "Imagem 2: a mão de cima segurando as <N> peças abertas de frente, uma atrás da outra, com as bordas das cores levemente desalinhadas: o polegar segura a <COR DO MEIO> e a <COR DE TRÁS>, e os outros dedos seguram a <COR DA FRENTE>. A mão de baixo segura a barra da <COR DA FRENTE>. O saquinho vazio está na cama.",
-    "duas_pecas": "Imagem 3: a peça <COR DA FRENTE> já caiu para fora do quadro; a mão de cima segura só a <COR DO MEIO> na frente e a <COR DE TRÁS> atrás, com o polegar. A mão de baixo está fora do quadro.",
-    "uma_peca": "Imagem 4: sobra só a peça <COR DE TRÁS>, aberta de frente na mão de cima.",
+    "duas_pecas": "Imagem 3: a peça <COR DA FRENTE> já caiu para fora do quadro; a mão de cima segura a <COR DO MEIO> na frente e a <COR DE TRÁS> atrás, com o polegar, e a mão de baixo segura a barra da <COR DO MEIO>, no mesmo lugar.",
+    "uma_peca": "Imagem 4: sobra só a peça <COR DE TRÁS>, aberta de frente na mão de cima, com a mão de baixo na barra dela.",
     "demonstracoes": "Imagem 5 = <COR 1>, imagem 6 = <COR 2> e imagem 7 = <COR 3>, o mesmo modelo de <PEÇA>. Em cada corte, use a imagem da cor correspondente e preserve o formato, o comprimento, os detalhes, o tom e o enquadramento dessa imagem."
   },
   "camera": "Câmera travada no tripé, no mesmo ponto e na mesma direção das imagens anexadas. Nunca gira, nunca faz pan, nunca anda e nunca abre além do quadro da imagem, nem mostra partes do quarto que não estão nela. Variação de plano somente por zoom de aproximação a partir desse ponto: plano aberto (o enquadramento da imagem), plano médio na cintura e close de detalhe na mão e no tecido. Exposição e cor travadas iguais às imagens, inclusive nos closes. Rosto sempre fora do quadro e fora do espelho.",
@@ -40,9 +40,9 @@ REGRAS ABSOLUTAS, VALEM MAIS QUE QUALQUER OUTRA INSTRUÇÃO:
   "sequencia": [
     {"tempo": "0,00–0,80 s", "acao": "GANCHO, SAQUINHO (imagem 1). A mão de baixo puxa de uma vez o saquinho transparente para baixo. O plástico estala e desliza para fora das peças."},
     {"tempo": "0,80–1,60 s", "acao": "GANCHO. A mão de baixo joga o saquinho vazio na cama, à direita do quadro, e volta segurando a barra da peça <COR DA FRENTE>, como na imagem 2."},
-    {"tempo": "1,60–2,60 s", "acao": "GANCHO. A mão de baixo solta a barra e sai do quadro pela esquerda. As <N> peças ficam penduradas abertas de frente na mão de cima, uma atrás da outra, como na imagem 2: <COR DA FRENTE> na frente, <COR DO MEIO> no meio e <COR DE TRÁS> atrás."},
-    {"tempo": "2,60–3,30 s", "acao": "GANCHO. Os dedos da mão de cima soltam a peça <COR DA FRENTE>, que cai reto para baixo, para fora do quadro, revelando a <COR DO MEIO> atrás, como na imagem 3. O polegar continua segurando as outras duas."},
-    {"tempo": "3,30–4,00 s", "acao": "GANCHO. Os dedos pegam a peça <COR DE TRÁS> e o polegar solta a <COR DO MEIO>, que cai reto para baixo, para fora do quadro, revelando a <COR DE TRÁS>, a última peça, como na imagem 4."},
+    {"tempo": "1,60–2,60 s", "acao": "GANCHO. A mão de baixo continua segurando a barra da peça <COR DA FRENTE>, no mesmo lugar. As <N> peças ficam abertas de frente na mão de cima, uma atrás da outra, como na imagem 2: <COR DA FRENTE> na frente, <COR DO MEIO> no meio e <COR DE TRÁS> atrás."},
+    {"tempo": "2,60–3,30 s", "acao": "GANCHO. Os dedos da mão de cima e a mão de baixo soltam juntos a peça <COR DA FRENTE>, que cai reto para baixo, para fora do quadro, revelando a <COR DO MEIO> atrás. A mão de baixo pega logo a barra da <COR DO MEIO>, no mesmo lugar, como na imagem 3. O polegar continua segurando as outras duas."},
+    {"tempo": "3,30–4,00 s", "acao": "GANCHO. Os dedos pegam a peça <COR DE TRÁS>, e o polegar e a mão de baixo soltam a <COR DO MEIO>, que cai reto para baixo, para fora do quadro, revelando a <COR DE TRÁS>, a última peça. A mão de baixo pega a barra dela, no mesmo lugar, como na imagem 4."},
     {"tempo": "4,00–4,80 s", "acao": "GANCHO. A mão leva a peça <COR DE TRÁS> um pouco para a frente, na direção da câmera, mostrando <DETALHES PRINCIPAIS DA PEÇA>. Zoom rápido na peça e corte seco."},
     {"tempo": "4,80–6,00 s", "acao": "PLANO ABERTO, <COR DE TRÁS> (imagem X). Ela dá 2 passos na direção da câmera. <O QUE A PEÇA FAZ AO ANDAR>. O corpo cresce no quadro e a cabeça sai por cima, nunca entra."},
     {"tempo": "6,00–7,20 s", "acao": "PLANO MÉDIO NA CINTURA, <COR> (imagem X). As duas mãos vão à cintura e descem pelo quadril, e ela balança o quadril de um lado para o outro. <TEXTURA> continua igual."},
