@@ -1,11 +1,12 @@
 # Prompts de animação para o Muse
 
 São sempre **2 blocos, 2 prompts de animação**, como no Grok:
-- **BLOCO A** (10 s): anexar as imagens 1 a 7, primeiro quadro = imagem 1. Gancho de uns 4 s e depois só cortes de demonstração.
+- **BLOCO A** (10 s): anexar as imagens 1 a 7, primeiro quadro = imagem 1. Gancho de até 5 s e depois só cortes de demonstração.
 - **BLOCO B** (10 s): anexar só as imagens 5, 6 e 7, primeiro quadro = a cor diferente da última do A. Só demonstrações.
 
 O Muse entende pouco, então:
-- Prompt **em inglês**, sem fala, tudo por extenso.
+- Prompt **em inglês**, tudo por extenso. **Sem copy e sem narração:** escreva "SILENT VIDEO: no narration, no voice, no talking, no music".
+- **Sem cabide:** as peças ficam só na mão ("no hanger" no gancho e no AVOID).
 - **Mãos sempre nomeadas:** "LEFT hand (the UPPER hand)" segura as peças; "RIGHT hand (the LOWER hand)" puxa o saquinho e tira as peças.
 - **Linha do tempo por segundo, uma ação por vez.** Cada corte diz "HARD CUT TO IMAGE X" e repete o que aparece nela. Depois de cada peça que sai, diga quantas sobram na mão e que a peça que saiu nunca volta.
 - **Câmera parada, sem zoom.** Cada plano usa o enquadramento exato da imagem daquele corte. Nas demonstrações: passos para a frente (o corpo cresce e a cabeça sai por cima do quadro, nunca entra), mãos passando pela peça e viradinha de lado. Nunca de costas se não houver foto da peça de costas.

@@ -114,7 +114,9 @@ Preserve o corpo da foto 1 (curvilíneo ou plus size, quando for o caso). Nunca 
 ### 4.5 Vídeo (Grok)
 - **Câmera travada no tripé:** nunca gira, nunca faz pan, nunca anda e nunca mostra partes do cenário fora da imagem. Só faz zoom de aproximação a partir do mesmo ponto.
 - **Gancho (combinado com a pessoa, vale para Grok e Muse):** a **mão esquerda (a de cima)** segura as peças o tempo todo. A **mão direita (a de baixo)** puxa o saquinho para baixo até ele sair por baixo do quadro (fica lá embaixo, não volta) e a esquerda dá **uma balançadinha leve** nas peças. **Corte.** A mão direita pega a peça da frente pela barra, puxa para baixo e tira do quadro; volta, pega a do meio e tira do quadro. A última que sobra, as duas mãos **arrastam um pouco para a frente**, na direção da câmera, e corta para as demonstrações. Nunca duas peças saem juntas.
-- **Gancho com uns 4 s no total**; o resto do bloco é só demonstração.
+- **Gancho de até 5 s** (com 4 s o Muse não completava as ações); o resto do bloco é só demonstração.
+- **Sem cabide:** as peças ficam só na mão. Escreva "no hanger" no gancho e no AVOID.
+- **Sem copy, sem narração, sem voz:** escreva no prompt "silent video: no narration, no voice, no talking, no music".
 - **Sem virar de costas quando não houver foto da peça de costas:** só viradinha de lado (perfil ou três quartos de frente) e volta. Passos para a frente podem: o corpo cresce e a cabeça sai por cima do quadro, nunca entra.
 - **Depois do gancho, só demonstrações dinâmicas:** corte seco a cada 1 a 1,5 s, sempre trocando a cor e o tipo de plano (aberto, médio na cintura, close de detalhe).
 - **Nenhum take parado.** Sempre tem um passo, uma mão ou um tecido em movimento.
@@ -210,6 +212,7 @@ Para economizar crédito: nada de explicar as regras, nada de repetir o que já 
 
 21. **No Muse, o gancho não saiu nada parecido com o combinado:** o Muse recebia o bloco do Grok, com várias imagens e cortes num prompt só. Agora há o formato do Muse (`referencias/blocos-muse.md`): sempre 2 blocos (A e B), ações por segundo, cortes nomeados por imagem e mãos nomeadas (esquerda segura, direita puxa o saquinho e tira as peças).
 
+23. **O Muse pôs cabide e não completou o gancho em 4 s:** agora o gancho vai até 5 s, o prompt proíbe cabide e diz que o vídeo é sem narração.
 22. **Gancho comprido e giro de costas sem foto de costas:** o gancho fica em uns 4 s, o saquinho sai por baixo do quadro e fica lá, e as demonstrações não viram de costas quando não há foto de costas (o gerador inventa as costas).
 
 ## 8. Exemplos aprovados
