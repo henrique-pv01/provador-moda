@@ -86,7 +86,7 @@ Use os modelos de `referencias/prompts-imagem.md`.
 ### Passo 5. Escrever os blocos do Grok
 Use os modelos de `referencias/blocos-grok.md`. Antes de cada JSON vem sempre o texto **REGRAS ABSOLUTAS**. Escreva tudo por extenso: nunca deixe `<...>` nem "(mesmo texto do BLOCO_A)" na entrega.
 
-**Se a pessoa for animar no Muse** (e não no Grok), use `referencias/blocos-muse.md`: 5 prompts em inglês, um por imagem inicial (gancho 1 da imagem 1, gancho 2 da imagem 2, e as demonstrações das imagens 5, 6 e 7), cada um completo e independente, mais o roteiro de montagem no editor. O Muse entende pouco: ações curtas, numeradas por segundo, uma por vez, com a mão ESQUERDA e a DIREITA sempre nomeadas e as peças contadas.
+**Se a pessoa for animar no Muse** (e não no Grok), use `referencias/blocos-muse.md`: sempre **2 blocos, 2 prompts de animação** em inglês (BLOCO A com as imagens 1 a 7: gancho + demonstrações; BLOCO B com as imagens 5, 6 e 7: só demonstrações). O Muse entende pouco: ações curtas, numeradas por segundo, uma por vez, com a mão ESQUERDA e a DIREITA sempre nomeadas e as peças contadas.
 
 ### Passo 6. Conferir (seção 6) e entregar (seção 5)
 
@@ -206,7 +206,7 @@ Para economizar crédito: nada de explicar as regras, nada de repetir o que já 
 
 20. **No refazer, faltaram as imagens da modelo:** só as imagens do gancho foram reenviadas. Agora todo refazer manda as 7 imagens inteiras.
 
-21. **No Muse, o gancho não saiu nada parecido com o combinado:** o Muse recebia o bloco do Grok, com várias imagens e cortes num prompt só. Agora há o formato do Muse (`referencias/blocos-muse.md`): um prompt por imagem inicial, ações por segundo e mãos nomeadas (esquerda segura, direita puxa o saquinho e tira as peças).
+21. **No Muse, o gancho não saiu nada parecido com o combinado:** o Muse recebia o bloco do Grok, com várias imagens e cortes num prompt só. Agora há o formato do Muse (`referencias/blocos-muse.md`): sempre 2 blocos (A e B), ações por segundo, cortes nomeados por imagem e mãos nomeadas (esquerda segura, direita puxa o saquinho e tira as peças).
 
 ## 8. Exemplos aprovados
 
