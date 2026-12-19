@@ -1,10 +1,10 @@
-# Modelos dos 5 prompts de imagem (Nano Banana / Flow)
+# Modelos dos 7 prompts de imagem (Nano Banana / Flow)
 
 Antes de escrever, olhe as imagens de `enquadramento/`: elas mostram o resultado esperado de cada prompt.
 
 Cada prompt é **um parágrafo só**, em inglês, montado com os blocos abaixo nesta ordem:
-- **Gancho (imagens 1 e 2):** REFS → CAMERA GANCHO → ROOM → HANDS → AÇÃO DO GANCHO → PIECE (uma vez, vale para as 3 cores) → FABRIC LOCK → COLOR LOCK das 3 cores → REALISM + LOCKS.
-- **Demonstrações (imagens 3, 4 e 5):** REFS → CAMERA DEMONSTRAÇÃO → REAL-WORLD SCALE → ROOM → WOMAN → (o que ela veste) → PIECE → FABRIC LOCK → COLOR LOCK → POSE → REALISM + LOCKS.
+- **Gancho (imagens 1 a 4):** REFS → CAMERA GANCHO → ROOM → HANDS → AÇÃO DO GANCHO → PIECE (uma vez, vale para as 3 cores) → FABRIC LOCK → COLOR LOCK das 3 cores → REALISM + LOCKS.
+- **Demonstrações (imagens 5, 6 e 7):** REFS → CAMERA DEMONSTRAÇÃO → REAL-WORLD SCALE → ROOM → WOMAN → (o que ela veste) → PIECE → FABRIC LOCK → COLOR LOCK → POSE → REALISM + LOCKS.
 
 Troque tudo o que está entre `<>`. Repita os blocos inteiros em todos os prompts, porque cada prompt precisa funcionar sozinho.
 
@@ -17,14 +17,14 @@ ATTACHED IMAGES: image 1 is the identity and body reference of the woman (skin t
 
 ---
 
-## CAMERA GANCHO (imagens 1 e 2)
+## CAMERA GANCHO (imagens 1 a 4, igual nas 4)
 ```
 CAMERA POSITION: FACELESS HANDS-ONLY HOOK SHOT: phone on a tripod at chest height, about 1.2 m in front of the garments, straight-on, 26mm smartphone main lens. The woman stands just outside the left edge of the frame: only her two forearms and hands enter the frame from the left edge; her face, head, shoulders and body are never in the frame. The garments hang in the center of the frame, filling about 70% of the frame width, from the upper third of the frame down to near the bottom. Behind them the room is seen at its real size and in sharp focus: <esquerda, ex.: the glossy wardrobe doors with long vertical bar handles on the left>, <centro, ex.: the window with sheer gray curtains in the center>, <direita, ex.: the white nightstand with white flowers and the side of the bed on the right>, <chão, ex.: the gray shaggy rug and glossy floor at the bottom>. Vertical 9:16 smartphone-realistic photo with natural perspective.
 ```
 
 ## HANDS (gancho)
 ```
-HANDS: the forearms and hands of the same woman from image 1: <tom de pele>, real skin with fine knuckle creases, natural short nude manicure; <acessórios, ex.: 1 thin gold chain bracelet on each wrist>. Exactly two hands, both entering from the left edge of the frame: the upper hand at chest height and the lower hand near the bottom of the frame.
+HANDS: the forearms and hands of the same woman from image 1: <tom de pele>, real skin with fine knuckle creases, natural short nude manicure; <acessórios, ex.: 1 thin gold chain bracelet on each wrist>. Only her forearms and hands enter the frame, from the left edge: the upper hand at chest height and, when described, the lower hand near the bottom of the frame.
 ```
 
 ## AÇÃO DO GANCHO: imagem 1 (peças saindo do saquinho)
@@ -37,9 +37,19 @@ The upper hand holds the top of 3 <pieces> stacked one behind the other, all ope
 The upper hand holds the top of 3 <pieces> stacked one behind the other, all open and flat, front facing the lens: the <COR DA FRENTE> <piece> in front, fully visible; the <COR DO MEIO> <piece> right behind it, shifted about 4 cm up and 4 cm to the right; the <COR DE TRÁS> <piece> at the back, shifted another 4 cm up and to the right, so the top edge and the right side of each color show, slightly misaligned. The thumb of the upper hand holds the <COR DO MEIO> and the <COR DE TRÁS> pieces together, and the other fingers hold the <COR DA FRENTE> piece. The lower hand holds the bottom hem corner of the <COR DA FRENTE> piece, keeping it open and flat. There is no bag around the pieces: 1 empty clear plastic bag lies crumpled on the bed on the right side of the frame. Exactly 3 pieces, one of each color.
 ```
 
+## AÇÃO DO GANCHO: imagem 3 (2 peças na mão)
+```
+The <COR DA FRENTE> <piece> has already dropped out of the frame and is not visible anywhere. The upper hand now holds only 2 <pieces> stacked one behind the other, open and flat, front facing the lens: the <COR DO MEIO> <piece> in front, fully visible, and the <COR DE TRÁS> <piece> right behind it, shifted about 4 cm up and 4 cm to the right, its top edge and right side showing, slightly misaligned. The thumb of the upper hand holds both pieces together at the top left corner; the other fingers rest open beside them. The lower hand is out of the frame. The empty clear plastic bag lies crumpled on <cama ou móvel>. Exactly 2 pieces in the frame.
+```
+
+## AÇÃO DO GANCHO: imagem 4 (1 peça na mão)
+```
+The <COR DA FRENTE> and <COR DO MEIO> <pieces> have already dropped out of the frame and are not visible anywhere. The upper hand now holds only 1 <COR DE TRÁS> <piece> by the top left corner, between the thumb and the fingers, open and flat, front facing the lens, fully visible: <detalhes principais da peça>. The lower hand is out of the frame. The empty clear plastic bag lies crumpled on <cama ou móvel>. Exactly 1 piece in the frame.
+```
+
 ---
 
-## CAMERA DEMONSTRAÇÃO (imagens 3, 4 e 5)
+## CAMERA DEMONSTRAÇÃO (imagens 5, 6 e 7)
 ```
 CAMERA POSITION: FACELESS CLOSE FULL-LENGTH SHOT: phone on a tripod at the woman's hip height, about 1.6 m in front of her, straight-on, 26mm smartphone main lens; the top edge of the frame cuts just at her chin, so her mouth, nose, eyes and the whole face are outside the frame, and the neckline and the top of her chest are visible; the bottom edge of the frame is just below her <shoes>, which are fully visible with a little floor around them. Her body fills about 80% of the frame width, her arms close to the side edges of the frame. At the sides only narrow slices of the room show: <esquerda, ex.: a slice of the glossy wardrobe with its vertical bar handles on the left>, <direita, ex.: the side of the bed with the white quilted bedspread on the right, and the nightstand behind it>. Vertical 9:16 smartphone-realistic photo with natural perspective, no wide-angle distortion.
 ```
@@ -71,6 +81,7 @@ Antes de escrever, amplie um trecho da peça na foto de produto (crop com PIL) e
 ```
 FABRIC LOCK: the fabric is exactly the one in images 2, 3 and 4: <tecido real, ex.: medium-weight stretch bengaline suiting fabric, smooth and dense, with a soft matte finish and only a very faint soft sheen on the lit areas; no visible weave, no visible ribs, no grain lines>; <estrutura, ex.: tailored and structured, it holds the shape of the piece>. On the body <como se comporta, ex.: it stretches smoothly over the hips and thighs, forming only a few soft, shallow horizontal tension creases at the hips and thighs, exactly as in images 2, 3 and 4>. <costuras, ex.: All seams are neat flat topstitching in thread of the same color>. The fabric must never look like <tecidos proibidos, ex.: denim or jeans, cotton twill with visible diagonal weave, corduroy, ribbed knit, T-shirt jersey, shiny spandex or legging fabric, scuba or neoprene, linen, satin, suede or leather>; never wrinkled, crumpled, fuzzy, pilled, glossy or plastic-looking.
 ```
+Para tecido de alfaiataria (bengaline, crepe, alfaiataria), use costuras "fine tone-on-tone stitching in thread exactly the same color as the fabric, almost invisible" (nunca "topstitched") e acrescente: `It reads as elegant tailored dress-pants fabric, never casual jeans: no contrast or thick stitching, no double jeans-style stitching, no rivets, no metal hardware, no coin pocket, no fading, no whiskering, no wash effects, no denim stiffness, never black or colored denim.`
 No gancho, acrescente: `Held in the hand, the fabric hangs flat and smooth with its own structured body, with only soft natural folds, never crumpled.`
 
 ## COLOR LOCK (logo depois do FABRIC LOCK; no gancho, um para cada uma das 3 cores)
@@ -90,5 +101,5 @@ BODY AND SKIN REALISM: real unretouched skin on the arms, hands and legs exactly
 ```
 Gancho:
 ```
-SKIN REALISM: real unretouched skin on the forearms and hands exactly as in image 1: natural uneven skin tone, fine creases at the knuckles, visible tendons and veins, no smoothing, no plastic skin, no glow. Photorealistic raw candid iPhone photo, vertical 9:16, slight lens grain, no AI glow. No text. No logos. HANDS: realistic anatomy, exactly two hands, each with five fingers and attached to its own forearm entering from the left edge of the frame. The hands hold only what this description names. FACE AND BODY OUT OF FRAME: no face, head, shoulders or torso in the frame and no reflection of her; any mirror reflects only the room.
+SKIN REALISM: real unretouched skin on the forearms and hands exactly as in image 1: natural uneven skin tone, fine creases at the knuckles, visible tendons and veins, no smoothing, no plastic skin, no glow. Photorealistic raw candid iPhone photo, vertical 9:16, slight lens grain, no AI glow. No text. No logos. HANDS: realistic anatomy, each visible hand with five fingers and attached to its own forearm entering from the left edge of the frame; never an extra hand. The hands hold only the garments and the bag described above, nothing else. FACE AND BODY OUT OF FRAME: no face, head, shoulders or torso in the frame and no reflection of her; any mirror reflects only the room.
 ```

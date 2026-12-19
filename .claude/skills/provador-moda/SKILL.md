@@ -1,6 +1,6 @@
 ---
 name: provador-moda
-description: Cria o pacote completo de um vídeo de provador de moda feminina para Reels/TikTok, a partir de 5 fotos (modelo, 3 cores da peça e cenário). Entrega 5 prompts de imagem para o Nano Banana (Google Flow), sem rosto e com a peça 100% fiel (2 de gancho só com as mãos segurando as 3 peças e 3 de demonstração bem enquadradas no cenário), e 2 blocos JSON de animação para o Grok (A com o gancho das 3 peças caindo uma a uma + demonstrações, B só demonstrações). Use quando a pessoa mandar fotos de roupa, de modelo e de cenário, ou pedir "prompts do provador", "vídeo da peça", "blocos do Grok", "faz esse produto".
+description: Cria o pacote completo de um vídeo de provador de moda feminina para Reels/TikTok, a partir de 5 fotos (modelo, 3 cores da peça e cenário). Entrega 7 prompts de imagem para o Nano Banana (Google Flow), sem rosto e com a peça 100% fiel (4 de gancho só com as mãos, mostrando as peças saindo do saquinho e caindo uma a uma, e 3 de demonstração bem enquadradas no cenário), e 2 blocos JSON de animação para o Grok (A com o gancho das 3 peças caindo uma a uma + demonstrações, B só demonstrações). Use quando a pessoa mandar fotos de roupa, de modelo e de cenário, ou pedir "prompts do provador", "vídeo da peça", "blocos do Grok", "faz esse produto".
 ---
 
 # Skill: provador-moda
@@ -8,17 +8,17 @@ description: Cria o pacote completo de um vídeo de provador de moda feminina pa
 ## 1. O que faz
 
 A pessoa manda 5 fotos e você devolve:
-1. **5 prompts de imagem** (em inglês) para o Flow, modelo 🍌 Nano Banana, 9:16:
-   - Imagens 1 e 2 são o **gancho**: só os antebraços e as mãos entram pela borda esquerda, segurando as 3 peças abertas, uma atrás da outra. Na 1 as peças ainda estão saindo do saquinho; na 2 o saquinho já foi tirado.
-   - Imagens 3, 4 e 5 são as **demonstrações**: ela veste cada cor, em pé, de frente, sem nada nas mãos, bem enquadrada no cenário.
+1. **7 prompts de imagem** (em inglês) para o Flow, modelo 🍌 Nano Banana, 9:16:
+   - Imagens 1 a 4 são o **gancho**, uma para cada momento do movimento: só os antebraços e as mãos entram pela borda esquerda. Na 1 as 3 peças ainda estão dentro do saquinho; na 2 o saquinho já foi tirado e as 3 estão na mão; na 3 a peça da frente já caiu para fora do quadro e sobram 2; na 4 sobra só a de trás.
+   - Imagens 5, 6 e 7 são as **demonstrações**: ela veste cada cor, em pé, de frente, sem nada nas mãos, bem enquadrada no cenário.
 2. **2 blocos JSON de animação** (em português) para o Grok, de 10 s cada.
 
 Você não gera imagem nem vídeo e não escreve narração, porque a pessoa grava a narração por fora. Converse em português simples.
 
 **Antes de escrever, olhe as 3 imagens de referência de enquadramento** em `referencias/enquadramento/` (com a ferramenta de leitura de imagem). Elas foram aprovadas e são o padrão para qualquer produto:
-- `demonstracao.webp`: o enquadramento das imagens 3, 4 e 5.
+- `demonstracao.webp`: o enquadramento das imagens 5, 6 e 7.
 - `gancho-imagem-1-saquinho.webp`: a imagem 1.
-- `gancho-imagem-2-pecas.webp`: a imagem 2.
+- `gancho-imagem-2-pecas.webp`: a imagem 2 (as imagens 3 e 4 seguem o mesmo enquadramento, com 2 peças e depois 1).
 
 ## 2. Entrada (ordem fixa das fotos)
 
@@ -47,19 +47,21 @@ Anote: tipo (vestido, calça, short, conjunto, blusa, macacão), tecido aparente
 - **Só parte de baixo:** use em cima uma camiseta branca justa de manga curta e decote quadrado, ou uma regata branca canelada justa, como na referência `demonstracao.webp`.
 - **Acessórios:** pulseira fina (dourada ou prateada) e, se quiser, relógio. Colar fino só se o decote pedir. Os mesmos acessórios aparecem nos pulsos das imagens do gancho.
 - **Calçado:** tênis branco para peça casual; sandália nude de tiras finas para peça social ou elegante.
-- **O look complementar é o mesmo nas imagens 3, 4 e 5.**
+- **O look complementar é o mesmo nas imagens 5, 6 e 7.**
 - Declare em uma linha: `Look: … | Calçado: … | Acessórios: …`
 
 ### Passo 3. Distribuir as cores
 - **No gancho, as 3 peças ficam uma atrás da outra:** na frente a mais escura ou neutra, no meio a intermediária e atrás a mais viva.
 - **A peça de trás é a última que sobra na mão.** Ela é da mesma cor da primeira demonstração do Bloco A, para a passagem ficar natural.
-- Imagens 3, 4 e 5: uma cor em cada, **na ordem das fotos de produto** (imagem 3 = cor da foto 2, imagem 4 = cor da foto 3, imagem 5 = cor da foto 4).
+- Imagens 5, 6 e 7: uma cor em cada, **na ordem das fotos de produto** (imagem 5 = cor da foto 2, imagem 6 = cor da foto 3, imagem 7 = cor da foto 4).
 
-### Passo 4. Escrever os 5 prompts de imagem
+### Passo 4. Escrever os 7 prompts de imagem
 Use os modelos de `referencias/prompts-imagem.md`.
 1. **Gancho, saquinho:** a mão de cima segura as 3 peças abertas pela parte de cima. **As 3 peças estão juntas dentro do saquinho transparente**, que cobre um pouco mais que a metade de baixo delas (a borda aberta cruza as 3 a cerca de 40% da altura, a partir de cima). Só a parte de cima das 3 cores fica para fora. A mão de baixo puxa o saquinho pela ponta de baixo.
 2. **Gancho, peças na mão:** igual à 1, sem o saquinho. A mão de baixo segura a barra da peça da frente. O saquinho vazio fica amassado na cama.
-3, 4 e 5. **Vestida em cada cor**, em pé, de frente, braços soltos ao lado do corpo, **nada nas mãos**, com o enquadramento da seção 4.2.
+3. **Gancho, 2 peças:** a peça da frente já caiu para fora do quadro (não aparece). A mão de cima segura só a do meio e a de trás, com o polegar; a mão de baixo já saiu do quadro.
+4. **Gancho, 1 peça:** sobra só a peça de trás, segura pelos dedos da mão de cima, aberta de frente.
+5, 6 e 7. **Vestida em cada cor**, em pé, de frente, braços soltos ao lado do corpo, **nada nas mãos**, com o enquadramento da seção 4.2.
 
 ### Passo 5. Escrever os blocos do Grok
 Use os modelos de `referencias/blocos-grok.md`. Antes de cada JSON vem sempre o texto **REGRAS ABSOLUTAS**. Escreva tudo por extenso: nunca deixe `<...>` nem "(mesmo texto do BLOCO_A)" na entrega.
@@ -70,14 +72,14 @@ Use os modelos de `referencias/blocos-grok.md`. Antes de cada JSON vem sempre o 
 
 ### 4.1 Rosto
 - **O rosto nunca aparece:** nem na imagem, nem no vídeo, nem em reflexo de espelho.
-- **Gancho (imagens 1 e 2):** a mulher fica fora do quadro, à esquerda. Só os antebraços e as mãos entram pela borda esquerda. Cabeça, ombros e corpo nunca aparecem.
-- **Demonstrações (imagens 3 a 5):** a borda de cima do quadro corta no queixo.
+- **Gancho (imagens 1 a 4):** a mulher fica fora do quadro, à esquerda. Só os antebraços e as mãos entram pela borda esquerda. Cabeça, ombros e corpo nunca aparecem.
+- **Demonstrações (imagens 5 a 7):** a borda de cima do quadro corta no queixo.
 - Nunca escreva nome de pessoa no prompt. Use sempre "the woman".
 
 ### 4.2 Câmera e enquadramento (padrão para qualquer produto)
 Veja as imagens de `referencias/enquadramento/`.
-- **Gancho (imagens 1 e 2):** tripé na altura do peito, a cerca de 1,2 m das peças, lente 26 mm, de frente. As 3 peças ocupam o centro do quadro, com cerca de 70% da largura. Atrás delas o quarto aparece no tamanho real: guarda-roupa à esquerda, janela com cortina no meio, criado-mudo e cama à direita, tapete embaixo.
-- **Demonstrações (imagens 3 a 5): plano fechado de corpo inteiro.** Tripé na altura do quadril, a cerca de 1,6 m dela, lente 26 mm, de frente. A borda de cima corta no queixo, mostrando o decote e o alto do peito; a borda de baixo fica logo abaixo do calçado, com um pouco de chão. **O corpo ocupa cerca de 80% da largura do quadro**, com os braços perto das bordas.
+- **Gancho (imagens 1 a 4):** tripé na altura do peito, no mesmo ponto nas 4, a cerca de 1,2 m das peças, lente 26 mm, de frente. As 3 peças ocupam o centro do quadro, com cerca de 70% da largura. Atrás delas o quarto aparece no tamanho real: guarda-roupa à esquerda, janela com cortina no meio, criado-mudo e cama à direita, tapete embaixo.
+- **Demonstrações (imagens 5 a 7): plano fechado de corpo inteiro.** Tripé na altura do quadril, a cerca de 1,6 m dela, lente 26 mm, de frente. A borda de cima corta no queixo, mostrando o decote e o alto do peito; a borda de baixo fica logo abaixo do calçado, com um pouco de chão. **O corpo ocupa cerca de 80% da largura do quadro**, com os braços perto das bordas.
 - **Os móveis ficam do tamanho real, ao lado dela e na mesma distância da câmera.** Ela fica em pé encostada na lateral da cama ou do móvel, perto o bastante para tocar. Nas laterais do quadro aparecem só fatias dos móveis: uma fatia do guarda-roupa com os puxadores de um lado e a lateral da cama do outro, com o topo do colchão na altura do quadril dela. Sempre inclua o bloco **REAL-WORLD SCALE** (veja `referencias/prompts-imagem.md`).
 - **Nunca** mostre o quarto inteiro encolhido atrás dela. Foi testado: com a câmera longe e o quarto todo no quadro, os móveis ficaram pequenos e ela pareceu gigante. Com a câmera longe demais (3,5 m), ela sumiu no cenário. O plano fechado com os móveis ao lado resolve os dois problemas.
 
@@ -105,20 +107,24 @@ No Flow: 🍌 Nano Banana · 9:16 · anexar sempre: 1 modelo, 2 cor A, 3 cor B, 
 
 ## IMAGEM 1: gancho (peças saindo do saquinho)
 [prompt]
-## IMAGEM 2: gancho (peças na mão)
+## IMAGEM 2: gancho (3 peças na mão)
 [prompt]
-## IMAGEM 3: [cor]
+## IMAGEM 3: gancho (2 peças na mão)
 [prompt]
-## IMAGEM 4: [cor]
+## IMAGEM 4: gancho (1 peça na mão)
 [prompt]
 ## IMAGEM 5: [cor]
 [prompt]
+## IMAGEM 6: [cor]
+[prompt]
+## IMAGEM 7: [cor]
+[prompt]
 
-## BLOCO A (Grok). Anexar: imagens geradas 1, 2, 3, 4, 5
+## BLOCO A (Grok). Anexar: imagens geradas 1 a 7
 [REGRAS ABSOLUTAS]
 [JSON]
 
-## BLOCO B (Grok). Anexar: só as imagens 3, 4, 5 (nunca o último quadro do A)
+## BLOCO B (Grok). Anexar: só as imagens 5, 6, 7 (nunca o último quadro do A)
 [REGRAS ABSOLUTAS]
 [JSON]
 ```
@@ -130,12 +136,12 @@ Para economizar crédito: nada de explicar as regras, nada de repetir o que já 
 ## 6. Autochecagem
 
 - [ ] As fotos foram lidas na ordem: 1 modelo, 2 a 4 cores, 5 cenário?
-- [ ] Nas imagens 1 e 2, só os antebraços e as mãos aparecem, entrando pela borda esquerda?
+- [ ] Nas imagens 1 a 4, só os antebraços e as mãos aparecem, entrando pela borda esquerda?
 - [ ] No gancho, as 3 peças estão uma atrás da outra, com as bordas levemente desalinhadas, e a de trás é a cor da primeira demonstração do A?
 - [ ] O polegar da mão de cima segura as 2 peças de trás e os outros dedos seguram a da frente?
-- [ ] Nas imagens 3 a 5, o plano é fechado (corpo com cerca de 80% da largura, queixo cortado em cima, calçado logo acima da borda de baixo), com nada nas mãos?
+- [ ] Nas imagens 5 a 7, o plano é fechado (corpo com cerca de 80% da largura, queixo cortado em cima, calçado logo acima da borda de baixo), com nada nas mãos?
 - [ ] Todo prompt de demonstração tem o bloco REAL-WORLD SCALE, com ela ao lado dos móveis e só fatias deles aparecendo?
-- [ ] O look complementar, o calçado e os acessórios são iguais nas imagens 3 a 5, e os acessórios dos pulsos são iguais no gancho?
+- [ ] O look complementar, o calçado e os acessórios são iguais nas imagens 5 a 7, e os acessórios dos pulsos são iguais no gancho?
 - [ ] Todo prompt tem FACE OUT OF FRAME?
 - [ ] Todo prompt tem COLOR LOCK com o hex medido de cada cor que aparece na imagem (as 3 no gancho)?
 - [ ] Todo prompt tem o bloco da peça completo, com a lista do que ela **não** tem?
@@ -162,6 +168,8 @@ Para economizar crédito: nada de explicar as regras, nada de repetir o que já 
 
 10. **O tecido saiu diferente do produto:** o prompt descrevia uma textura que a foto não mostra ("canelado fino" numa bengaline lisa), e não havia trava de tecido. Agora todo prompt tem o FABRIC LOCK, escrito depois de ampliar o tecido na foto de produto.
 11. **O saquinho ficou só atrás ou só na metade das peças:** agora o prompt diz que as 3 peças estão juntas dentro do saquinho, que cobre um pouco mais que a metade de baixo delas, com a borda a cerca de 40% da altura.
+12. **O tecido de alfaiataria saiu parecendo jeans:** pespontos marcados, braguilha em J e "topstitched" no prompt puxam para jeans. Em tecido de alfaiataria (bengaline, crepe, alfaiataria), as costuras são "fine tone-on-tone stitching, almost invisible", e o FABRIC LOCK diz que é tecido de calça social e proíbe jeans de qualquer cor, sarja, desbotado, rebite e pesponto grosso ou contrastante.
+13. **O Grok inventava a queda das peças:** com só 2 imagens de gancho, ele não sabia como ficava a mão depois de cada peça cair. Agora são 4 imagens de gancho, uma para cada momento (3, 2 e 1 peça).
 
 ## 8. Exemplos aprovados
 
