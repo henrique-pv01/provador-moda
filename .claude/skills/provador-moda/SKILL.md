@@ -86,6 +86,8 @@ Use os modelos de `referencias/prompts-imagem.md`.
 ### Passo 5. Escrever os blocos do Grok
 Use os modelos de `referencias/blocos-grok.md`. Antes de cada JSON vem sempre o texto **REGRAS ABSOLUTAS**. Escreva tudo por extenso: nunca deixe `<...>` nem "(mesmo texto do BLOCO_A)" na entrega.
 
+**Se a pessoa for animar no Muse** (e não no Grok), use `referencias/blocos-muse.md`: 5 prompts em inglês, um por imagem inicial (gancho 1 da imagem 1, gancho 2 da imagem 2, e as demonstrações das imagens 5, 6 e 7), cada um completo e independente, mais o roteiro de montagem no editor. O Muse entende pouco: ações curtas, numeradas por segundo, uma por vez, com a mão ESQUERDA e a DIREITA sempre nomeadas e as peças contadas.
+
 ### Passo 6. Conferir (seção 6) e entregar (seção 5)
 
 ## 4. Regras que não mudam (aprovadas em teste)
@@ -111,7 +113,7 @@ Preserve o corpo da foto 1 (curvilíneo ou plus size, quando for o caso). Nunca 
 
 ### 4.5 Vídeo (Grok)
 - **Câmera travada no tripé:** nunca gira, nunca faz pan, nunca anda e nunca mostra partes do cenário fora da imagem. Só faz zoom de aproximação a partir do mesmo ponto.
-- **Gancho até uns 4,8 s:** a mão de baixo tira o saquinho e joga na cama; as peças ficam penduradas abertas na mão de cima; os dedos soltam uma peça por vez, que cai reto para fora do quadro, até sobrar a de trás; zoom rápido nela e corte seco. **As peças nunca são sacudidas nem balançadas no gancho**: só seguras e soltas, uma de cada vez, nunca duas juntas.
+- **Gancho (combinado com a pessoa, vale para Grok e Muse):** a **mão esquerda (a de cima)** segura as peças o tempo todo. A **mão direita (a de baixo)** puxa o saquinho para baixo, joga na cama e a esquerda dá **uma balançadinha leve** nas peças. **Corte.** A mão direita pega a peça da frente pela barra, puxa para baixo e tira do quadro; volta, pega a do meio e tira do quadro. A última que sobra, as duas mãos **arrastam um pouco para a frente**, na direção da câmera, e corta para as demonstrações. Nunca duas peças saem juntas.
 - **Depois do gancho, só demonstrações dinâmicas:** corte seco a cada 1 a 1,5 s, sempre trocando a cor e o tipo de plano (aberto, médio na cintura, close de detalhe).
 - **Nenhum take parado.** Sempre tem um passo, uma mão ou um tecido em movimento.
 - Sem narração, música, texto ou preço.
@@ -203,6 +205,8 @@ Para economizar crédito: nada de explicar as regras, nada de repetir o que já 
 19. **Mesmo com o SIZE LOCK, as peças continuaram pequenininhas, com cara de roupa de criança:** a câmera a 0,9 m e a descrição do quarto inteiro faziam o Nano Banana afastar o quadro. Agora a câmera fica a 0,6 m, as peças enchem uns 95% da largura, o quarto aparece só em fatias, e o SIZE LOCK diz que é roupa ADULTA, larga como o tronco de uma mulher e mais larga que um travesseiro, com a medida em palmos. Vale para qualquer produto: roupa sempre de adulto, nunca de criança.
 
 20. **No refazer, faltaram as imagens da modelo:** só as imagens do gancho foram reenviadas. Agora todo refazer manda as 7 imagens inteiras.
+
+21. **No Muse, o gancho não saiu nada parecido com o combinado:** o Muse recebia o bloco do Grok, com várias imagens e cortes num prompt só. Agora há o formato do Muse (`referencias/blocos-muse.md`): um prompt por imagem inicial, ações por segundo e mãos nomeadas (esquerda segura, direita puxa o saquinho e tira as peças).
 
 ## 8. Exemplos aprovados
 
