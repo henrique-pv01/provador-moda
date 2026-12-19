@@ -43,9 +43,9 @@ She wears the <COR> <piece> (<nome preciso da cor>, exactly as in image <n>). TH
 Both hands hold the top edge of 1 clear transparent plastic bag in front of her waist, one hand at each top corner, the heat-sealed top edge still closed, the bag hanging flat and facing the lens. The bag is about 30 cm wide and 35 cm tall, with no label, sticker or print. Inside it there is exactly 1 <COR DO SAQUINHO> <piece> (<cor precisa>, as in image <n>), folded into a neat flat rectangle, its color and texture clearly visible through the plastic, nothing sticking out. The plastic has small natural creases and soft window reflections.
 ```
 
-**Imagem 2, peça aberta:**
+**Imagem 2, peça aberta** (com o PIECE SIZE LOCK, obrigatório: sem ele a peça aberta sai pequena demais para o corpo dela):
 ```
-With both hands raised to shoulder height, she holds 1 <COR> <piece> open in front of her body by <pontos de pegada: its two shoulder seams / both sides of the waistband>, one hand at each side; the piece hangs straight down by its own weight, front facing the lens, fully unfolded and flat: <liste todos os detalhes visíveis>; the <cor do gancho> <piece> she wears shows at the sides and below it. On <cama ou móvel> on the left side of the frame lies exactly 1 empty clear plastic bag, torn open at the top.
+With both hands raised to shoulder height, she holds 1 <COR> <piece> open in front of her body by <pontos de pegada: its two shoulder seams / both sides of the waistband>, one hand at each side; the piece hangs straight down by its own weight, front facing the lens, fully unfolded and flat: <liste todos os detalhes visíveis>. PIECE SIZE LOCK: the <piece> in her hands is the same size as the one she wears, a <plus-size / tamanho dela> garment made for her body: about as wide as her own torso (or hips), and as long as from her shoulders down to <onde a barra cai no corpo>; held at her shoulders, it covers her torso from the collarbone down to <barra>, and only a narrow strip of her body shows at each side. It must never look like a small, child-size, cropped or shrunken piece; the <cor do gancho> <piece> she wears shows at the sides and below it. On <cama ou móvel> on the left side of the frame lies exactly 1 empty clear plastic bag, torn open at the top.
 ```
 
 **Imagens 3, 4 e 5, poses de demonstração** (escolha pelo detalhe da peça):

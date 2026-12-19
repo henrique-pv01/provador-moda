@@ -25,7 +25,7 @@ Ritmo de vídeo de provador para Reels: corte seco a cada 1 a 1,5 segundo, sempr
 |---|---|
 | 0,00–0,80 | Gancho: rasga a selagem do saquinho com as duas mãos |
 | 0,80–1,80 | Gancho: uma mão tira a peça dobrada e a outra joga o saquinho vazio na cama ou no móvel ao lado |
-| 1,80–3,00 | Gancho: segura a peça pelos pontos de pegada, sacode, a peça abre de frente como na imagem 2, zoom rápido, corte seco |
+| 1,80–3,00 | Gancho: segura a peça pelos pontos de pegada, sacode, a peça abre de frente como na imagem 2, com o tamanho do corpo dela (nunca pequena), zoom rápido, corte seco |
 | 3,00–4,30 | PLANO ABERTO, cor 1: 2 passos na direção da câmera |
 | 4,30–5,50 | CLOSE, mesma cor: detalhe (tecido, cordão, fenda…) |
 | 5,50–6,80 | PLANO MÉDIO, cor 2: bolsos, cintura ou elástico |
