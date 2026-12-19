@@ -21,3 +21,7 @@ Plano contínuo da imagem 1, **sem corte e sem balançadinha** (no Muse a balan�
 4. A direita volta, pega a barra da do meio e tira do quadro, deixando só a última. (Aprovado no Muse: não mude.)
 5. A direita pega a barra da última, e as duas mãos arrastam a peça um pouco para a frente.
 6. Corte para as demonstrações, começando pela cor da última peça.
+
+## Regras que o Muse precisa ouvir sempre
+- Peça tirada no gancho: a mão direita puxa e **solta na hora**, a peça cai no chão, para fora do quadro, e nunca fica na mão.
+- Nas demonstrações, repita o **caimento da foto** em cada corte (ex.: regata solta: "loose, roomy and flowing, with extra fabric at the sides, never tight or clinging") e ponha "the garment becoming tight or clinging to the body" no AVOID.
