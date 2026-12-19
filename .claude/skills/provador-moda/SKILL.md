@@ -49,6 +49,8 @@ Anote: tipo (vestido, calça, short, conjunto, blusa, macacão), tecido aparente
 - `amostra-tecido-<cor>.png`: um recorte liso do tecido (uns 170 × 170 px, longe de sombra forte), ampliado para 1024 × 1024. É a referência mais forte de cor e de tecido para o Nano Banana.
 Mande os 6 arquivos para a pessoa (SendUserFile) e diga para anexar esses no Flow, no lugar dos prints da loja. Não faça commit deles.
 
+**Tamanho real da peça (obrigatório):** antes de escrever, analise o tamanho da peça. Veja o título e a grade do anúncio (plus size, G1–G3, tamanho único, infantil), a modelo da foto de produto e as medidas, se houver. Anote a largura da peça aberta e o comprimento, em cm, e quantos palmos isso dá (uma mão adulta tem uns 18 cm do punho à ponta do dedo do meio). Referências: uma blusa ou regata plus size tem uns 60–65 cm de largura no peito, aberta, e uns 70 cm de comprimento, mais de 3 vezes o comprimento da mão; um short plus size tem uns 55–60 cm de cintura aberta. Escreva o **SIZE LOCK** (`referencias/prompts-imagem.md`) em todas as imagens do gancho e use a medida para ajustar a câmera: as peças precisam ficar grandes no quadro e bem maiores que as mãos. Peça plus size nunca pode sair com cara de tamanho P ou infantil.
+
 **Cor no prompt:** descreva a cor de forma positiva e curta (nome, hex e "exactly as the fabric swatch"). Não faça listas longas de cores proibidas: o Nano Banana às vezes puxa justamente as cores citadas.
 
 **Cor ainda diferente depois de gerar:** use o prompt de correção (`referencias/prompts-imagem.md`, CORREÇÃO DE COR), que edita a imagem gerada com a amostra de tecido anexada. Se mesmo assim não bater, peça as imagens geradas e corrija o tom da peça com Python, ajustando só os pixels da peça até a mediana bater com o hex medido.
@@ -69,7 +71,7 @@ Mande os 6 arquivos para a pessoa (SendUserFile) e diga para anexar esses no Flo
 
 ### Passo 4. Escrever os 7 prompts de imagem
 Use os modelos de `referencias/prompts-imagem.md`.
-1. **Gancho, saquinho:** a mão de cima segura as 3 peças abertas pela parte de cima. **As 3 peças estão juntas dentro do saquinho transparente**, que cobre um pouco mais que a metade de baixo delas (a borda aberta cruza as 3 a cerca de 40% da altura, a partir de cima). Só a parte de cima das 3 cores fica para fora. A mão de baixo puxa o saquinho pela ponta de baixo.
+1. **Gancho, saquinho:** a mão de cima segura as 3 peças abertas pela parte de cima. **As 3 peças estão juntas dentro do saquinho transparente**, que sobe **até a ponta de cima das peças**, logo abaixo dos dedos da mão de cima: as 3 peças ficam inteiras dentro do saquinho, vistas através do plástico, e só a pontinha presa nos dedos fica para fora. Nunca deixe a borda do saquinho no meio das peças. A mão de baixo puxa o saquinho pela ponta de baixo.
 2. **Gancho, peças na mão:** igual à 1, sem o saquinho. A mão de baixo segura a barra da peça da frente. O saquinho vazio fica amassado na cama.
 3. **Gancho, 2 peças:** a peça da frente já caiu para fora do quadro (não aparece). A mão de cima segura a do meio e a de trás, com o polegar, e **a mão de baixo continua embaixo, no mesmo lugar**, segurando a barra da peça que agora está na frente.
 4. **Gancho, 1 peça:** sobra só a peça de trás, na mão de cima, e a mão de baixo continua no mesmo lugar, segurando a barra dela.
@@ -96,7 +98,7 @@ Use os modelos de `referencias/blocos-grok.md`. Antes de cada JSON vem sempre o 
 
 ### 4.2 Câmera e enquadramento (padrão para qualquer produto)
 Veja as imagens de `referencias/enquadramento/`.
-- **Gancho (imagens 1 a 4):** tripé na altura do peito, no mesmo ponto nas 4, a cerca de 1,2 m das peças, lente 26 mm, de frente. As 3 peças ocupam o centro do quadro, com cerca de 70% da largura. Atrás delas o quarto aparece no tamanho real: guarda-roupa à esquerda, janela com cortina no meio, criado-mudo e cama à direita, tapete embaixo.
+- **Gancho (imagens 1 a 4):** tripé na altura do peito, no mesmo ponto nas 4, a cerca de 0,9 m das peças (ajuste pela medida da peça do Passo 1), lente 26 mm, de frente. As 3 peças ocupam o centro do quadro, com cerca de 85–90% da largura, grandes e bem maiores que as mãos (SIZE LOCK). Atrás delas o quarto aparece no tamanho real: guarda-roupa à esquerda, janela com cortina no meio, criado-mudo e cama à direita, tapete embaixo.
 - **Demonstrações (imagens 5 a 7): plano fechado de corpo inteiro.** Tripé na altura do quadril, a cerca de 1,6 m dela, lente 26 mm, de frente. A borda de cima corta no queixo, mostrando o decote e o alto do peito; a borda de baixo fica logo abaixo do calçado, com um pouco de chão. **O corpo ocupa cerca de 80% da largura do quadro**, com os braços perto das bordas.
 - **Os móveis ficam do tamanho real, ao lado dela e na mesma distância da câmera.** Ela fica em pé encostada na lateral da cama ou do móvel, perto o bastante para tocar. Nas laterais do quadro aparecem só fatias dos móveis: uma fatia do guarda-roupa com os puxadores de um lado e a lateral da cama do outro, com o topo do colchão na altura do quadril dela. Sempre inclua o bloco **REAL-WORLD SCALE** (veja `referencias/prompts-imagem.md`).
 - **Nunca** mostre o quarto inteiro encolhido atrás dela. Foi testado: com a câmera longe e o quarto todo no quadro, os móveis ficaram pequenos e ela pareceu gigante. Com a câmera longe demais (3,5 m), ela sumiu no cenário. O plano fechado com os móveis ao lado resolve os dois problemas.
@@ -166,7 +168,8 @@ Para economizar crédito: nada de explicar as regras, nada de repetir o que já 
 - [ ] Todo prompt tem COLOR LOCK com o hex medido de cada cor que aparece na imagem (as 3 no gancho)?
 - [ ] Todo prompt tem o bloco da peça completo, com a lista do que ela **não** tem?
 - [ ] Todo prompt tem FABRIC LOCK, descrito a partir do tecido ampliado na foto de produto, sem textura inventada?
-- [ ] Na imagem 1, as 3 peças estão dentro do saquinho, coberto um pouco mais que a metade de baixo?
+- [ ] Na imagem 1, as 3 peças estão inteiras dentro do saquinho, com a borda dele na ponta de cima das peças?
+- [ ] O tamanho da peça foi analisado (Passo 1) e o SIZE LOCK está nas imagens do gancho, com as peças grandes no quadro?
 - [ ] No vídeo, as peças nunca são sacudidas e caem uma por vez?
 - [ ] A câmera do vídeo está travada, só com zoom, e não há nenhum take parado?
 - [ ] As REGRAS ABSOLUTAS estão antes de cada JSON, com os 3 itens (rosto, produto e cor)?
@@ -187,13 +190,16 @@ Para economizar crédito: nada de explicar as regras, nada de repetir o que já 
 9. **O Nano Banana copiou a roupa que a modelo da foto 1 vestia:** quando a foto 1 tem uma peça parecida (ex.: vestido de tela aberta), o prompt diz que ela é outra peça e manda nunca copiá-la. No bloco da peça, diga onde o tecido é fechado e onde é vazado.
 
 10. **O tecido saiu diferente do produto:** o prompt descrevia uma textura que a foto não mostra ("canelado fino" numa bengaline lisa), e não havia trava de tecido. Agora todo prompt tem o FABRIC LOCK, escrito depois de ampliar o tecido na foto de produto.
-11. **O saquinho ficou só atrás ou só na metade das peças:** agora o prompt diz que as 3 peças estão juntas dentro do saquinho, que cobre um pouco mais que a metade de baixo delas, com a borda a cerca de 40% da altura.
+11. **O saquinho ficou só atrás ou só na metade das peças:** agora o prompt diz que as 3 peças estão juntas e inteiras dentro do saquinho, que sobe até a ponta de cima delas (lição 18).
 12. **O tecido de alfaiataria saiu parecendo jeans:** pespontos marcados, braguilha em J e "topstitched" no prompt puxam para jeans. Em tecido de alfaiataria (bengaline, crepe, alfaiataria), as costuras são "fine tone-on-tone stitching, almost invisible", e o FABRIC LOCK diz que é tecido de calça social e proíbe jeans de qualquer cor, sarja, desbotado, rebite e pesponto grosso ou contrastante.
 13. **O Grok inventava a queda das peças:** com só 2 imagens de gancho, ele não sabia como ficava a mão depois de cada peça cair. Agora são 4 imagens de gancho, uma para cada momento (3, 2 e 1 peça).
 14. **De uma imagem para a outra, a cor e o tamanho das peças mudavam e a mão de baixo sumia:** cada imagem nascia do zero. Agora só as imagens 1 e 5 nascem do zero; as outras editam a imagem anterior (EDIT THE FIRST ATTACHED IMAGE), e a mão de baixo fica no mesmo lugar, segurando a barra da peça da frente.
 15. **A cor saiu com outro tom (ex.: verde amarelado em vez de verde sálvia):** o hex sozinho não basta. No COLOR LOCK, descreva também o matiz em palavras (ex.: "cool blue-green undertone, never yellow-green or olive"), a saturação ("low saturation, muted") e a claridade ("medium lightness"), medidos com `colorsys` no Passo 1.
 
 16. **A cor não batia mesmo com hex e COLOR LOCK:** os prints da loja traziam a faixa rosa de preço e o fundo cinza, e o prompt tinha listas longas de cores proibidas. Agora a skill gera a foto de produto recortada e a amostra de tecido de cada cor, e a cor é descrita de forma positiva, com a amostra como referência principal.
+
+17. **A regata plus size saiu pequena na imagem 1:** o prompt não dizia o tamanho e a câmera estava longe (peças em 70% da largura). Agora o Passo 1 analisa o tamanho da peça, todas as imagens do gancho têm o SIZE LOCK (medida em cm e em comprimentos de mão) e as peças ocupam 85–90% da largura do quadro.
+18. **O saquinho ficava no meio das peças:** a pessoa quer o saquinho subindo até a ponta de cima das peças, com elas inteiras dentro, e só a pontinha presa nos dedos para fora.
 
 ## 8. Exemplos aprovados
 

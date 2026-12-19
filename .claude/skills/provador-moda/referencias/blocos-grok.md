@@ -5,7 +5,7 @@ Cada bloco é entregue assim: primeiro o texto REGRAS ABSOLUTAS (adaptado à pe�
 **Escreva tudo por extenso:** nunca deixe `<...>` nem "(mesmo texto do BLOCO_A)" na entrega. Cada bloco precisa estar completo para colar direto no Grok.
 
 As imagens anexadas no A (imagens geradas 1 a 7):
-- **Imagem 1 (gancho):** só os antebraços e as mãos, entrando pela borda esquerda. A mão de cima segura as 3 peças abertas, uma atrás da outra; a metade de baixo delas ainda está dentro do saquinho transparente, que a mão de baixo puxa pela ponta.
+- **Imagem 1 (gancho):** só os antebraços e as mãos, entrando pela borda esquerda. A mão de cima segura as 3 peças abertas, uma atrás da outra; elas estão inteiras dentro do saquinho transparente, que sobe até a ponta de cima delas, e a mão de baixo puxa o saquinho pela ponta de baixo.
 - **Imagem 2 (gancho):** as mesmas 3 peças na mão de cima, sem o saquinho. O polegar segura as 2 de trás e os outros dedos seguram a da frente. A mão de baixo segura a barra da peça da frente. O saquinho vazio fica na cama.
 - **Imagem 3 (gancho):** a peça da frente já caiu para fora do quadro; a mão de cima segura a do meio e a de trás, com o polegar, e a mão de baixo segura a barra da do meio. Mesmo enquadramento da imagem 2.
 - **Imagem 4 (gancho):** sobra só a peça de trás, na mão de cima, com a mão de baixo na barra dela. Mesmo enquadramento da imagem 2.
@@ -29,7 +29,7 @@ REGRAS ABSOLUTAS, VALEM MAIS QUE QUALQUER OUTRA INSTRUÇÃO:
   "duracao_segundos": 10,
   "formato": "9:16",
   "referencias": {
-    "primeiro_quadro": "Imagem 1 exata: só os antebraços e as mãos entrando pela borda esquerda; a mão de cima segura as <N> <PEÇAS> abertas, uma atrás da outra (<COR DA FRENTE> na frente, <COR DO MEIO> no meio e <COR DE TRÁS> atrás), com a metade de baixo ainda dentro do saquinho transparente, que a mão de baixo puxa pela ponta.",
+    "primeiro_quadro": "Imagem 1 exata: só os antebraços e as mãos entrando pela borda esquerda; a mão de cima segura as <N> <PEÇAS> abertas, uma atrás da outra (<COR DA FRENTE> na frente, <COR DO MEIO> no meio e <COR DE TRÁS> atrás), inteiras dentro do saquinho transparente, que sobe até a ponta de cima delas, e a mão de baixo puxa o saquinho pela ponta de baixo.",
     "pecas_abertas": "Imagem 2: a mão de cima segurando as <N> peças abertas de frente, uma atrás da outra, com as bordas das cores levemente desalinhadas: o polegar segura a <COR DO MEIO> e a <COR DE TRÁS>, e os outros dedos seguram a <COR DA FRENTE>. A mão de baixo segura a barra da <COR DA FRENTE>. O saquinho vazio está na cama.",
     "duas_pecas": "Imagem 3: a peça <COR DA FRENTE> já caiu para fora do quadro; a mão de cima segura a <COR DO MEIO> na frente e a <COR DE TRÁS> atrás, com o polegar, e a mão de baixo segura a barra da <COR DO MEIO>, no mesmo lugar.",
     "uma_peca": "Imagem 4: sobra só a peça <COR DE TRÁS>, aberta de frente na mão de cima, com a mão de baixo na barra dela.",
