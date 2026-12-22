@@ -72,6 +72,7 @@ Use os modelos de `referencias/blocos-grok.md`. Antes de cada JSON vem sempre o 
 ### 4.2 Câmera das imagens
 - **Gancho (imagens 1 e 2):** tripé na altura do peito, a cerca de 1,8 m, lente 26 mm. Quadro do queixo até o meio da canela, com um pouco de cenário de cada lado.
 - **Demonstrações (imagens 3 a 5):** tripé na altura da cintura, a cerca de 2,3 m. Quadro do queixo até os pés, com uma faixa de chão embaixo.
+- **Nunca entregue foto do cenário editada, cortada ou pronta.** A pessoa anexa a foto original dela, e o prompt descreve em palavras como a modelo fica no cenário: onde pisa, a altura dos pés no quadro, o espaço dos lados, o tamanho dela em relação aos móveis e o que fica fora do quadro (teto, topo do guarda-roupa).
 - **Não use plano aberto demais** (3,5 m, modelo ocupando 65% do quadro). Foi testado e ficou ruim: a modelo some no cenário.
 
 ### 4.3 Produto 100% fiel
