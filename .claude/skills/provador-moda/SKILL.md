@@ -17,7 +17,7 @@ Você não gera imagem nem vídeo e não escreve narração, porque a pessoa gra
 
 | Foto | O que é | Uso |
 |---|---|---|
-| 1 | Modelo de referência | corpo, pele, cabelo e mãos (o rosto nunca aparece) |
+| 1 | Modelo de referência | só corpo, pele, cabelo e mãos (o rosto nunca aparece; roupa, calçado e acessórios são trocados) |
 | 2 | Peça na cor A | produto |
 | 3 | Peça na cor B | produto |
 | 4 | Peça na cor C | produto |
@@ -33,13 +33,20 @@ Anote: tipo (vestido, calça, conjunto, blusa, short, macacão), tecido aparente
 
 **Tom exato da cor (obrigatório):** meça a cor de cada peça direto na foto de produto, com Python/PIL, tirando a mediana de um trecho liso do tecido, longe de sombra e de brilho. Anote o hex de cada cor (ex.: vermelho `#9b0415`). Se a mesma cor aparece em duas fotos com tons diferentes (ex.: a modelo da foto 1 vestindo a peça sob outra luz), vale **só a foto de produto daquela cor**, e o prompt manda ignorar a cor da roupa da foto 1.
 
-### Passo 2. Completar o look
-- **Conjunto ou peça inteira** (vestido, macacão): não acrescente roupa.
-- **Só parte de cima:** escolha uma parte de baixo neutra que combine com as 3 cores (por exemplo, calça pantalona preta ou legging preta).
-- **Só parte de baixo:** use em cima um body ou uma regata branca canelada justa, como nos vídeos de referência.
-- **Acessórios:** relógio dourado e pulseira dourada fina. Acrescente colar fino dourado só se o decote pedir.
-- **Calçado:** tênis branco para peça casual; sandália nude de tiras finas para peça social ou elegante.
-- **O look complementar é o mesmo nas 5 imagens.**
+### Passo 2. Trocar o look da referência (obrigatório)
+**A foto 1 serve só para o corpo, a pele, o cabelo e as mãos.** Nunca repita nas imagens a roupa, o calçado ou os acessórios que a modelo usa nela. Olhe o que ela veste na foto 1 e escolha itens visivelmente diferentes (outro modelo e, de preferência, outra cor):
+
+| Produto | Roupa | Calçado | Acessórios |
+|---|---|---|---|
+| Parte de cima (camisa, blusa, regata) | troca a **parte de baixo** | troca | troca |
+| Parte de baixo (calça, short, saia) | troca a **parte de cima** | troca | troca |
+| Conjunto ou peça inteira (vestido, macacão) | **mantém** o produto completo, sem acrescentar roupa | troca | troca |
+
+- **Só parte de cima:** parte de baixo neutra que combine com as 3 cores (ex.: calça pantalona preta ou legging preta).
+- **Só parte de baixo:** em cima, body ou regata branca canelada justa. Se a da foto 1 já for assim, use outra cor e outro decote.
+- **Calçado:** tênis branco para peça casual; sandália nude de tiras finas para peça social ou elegante. Se a da foto 1 já for assim, use outro modelo e outra cor.
+- **Acessórios:** relógio dourado e pulseira dourada fina; colar fino dourado só se o decote pedir. Se ela já usa isso na foto 1, troque por outros (ex.: relógio prateado, bracelete liso, argolas finas no pulso).
+- **O look novo é o mesmo nas 5 imagens**, e todo prompt leva o bloco OUTFIT CHANGE de `referencias/prompts-imagem.md`.
 - Declare em uma linha: `Look: … | Calçado: … | Acessórios: …`
 
 ### Passo 3. Distribuir as cores
@@ -128,6 +135,7 @@ Para economizar crédito: nada de explicar as regras, nada de repetir o que já 
 
 - [ ] As fotos foram lidas na ordem: 1 modelo, 2 a 4 cores, 5 cenário?
 - [ ] O look complementar, o calçado e os acessórios são iguais nas 5 imagens?
+- [ ] O calçado, os acessórios e a parte de cima ou de baixo que não é o produto são **diferentes** dos da foto 1 (conjunto e peça inteira: só calçado e acessórios), e todo prompt tem o OUTFIT CHANGE?
 - [ ] O saquinho tem **1 peça só**?
 - [ ] Todo prompt tem FACE OUT OF FRAME e a borda do quadro cortando no queixo?
 - [ ] Todo prompt tem COLOR LOCK com o hex medido de cada cor que aparece na imagem?

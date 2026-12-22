@@ -1,7 +1,7 @@
 # Modelos dos 5 prompts de imagem (Nano Banana / Flow)
 
 Cada prompt é **um parágrafo só**, em inglês, montado com os blocos abaixo nesta ordem:
-REFS → CAMERA → ROOM → WOMAN → (o que ela veste) → PIECE → AÇÃO DAS MÃOS → BODY REALISM → ANCHOR → LOCKS.
+REFS → CAMERA → ROOM → WOMAN → OUTFIT CHANGE → (o que ela veste) → PIECE → AÇÃO DAS MÃOS → BODY REALISM → ANCHOR → LOCKS.
 Troque tudo o que está entre `<>`. Repita os blocos inteiros em todos os prompts, porque cada prompt precisa funcionar sozinho.
 
 ---
@@ -25,6 +25,12 @@ She stands in the <room> from image 5, <onde ela está, ex.: in the open floor s
 ## WOMAN (descreva a foto 1, sem rosto)
 ```
 The same woman from image 1: <tipo de corpo, ex.: curvy plus-size body with full bust, soft belly, wide hips and full thighs>, <tom de pele>, <cabelo: cor, comprimento, liso ou ondulado, caindo sobre os ombros>; <acessórios, ex.: 1 gold link watch on her left wrist, 1 thin gold chain bracelet on her right wrist>; <calçado, ex.: clean white low-top leather sneakers with white laces>.<Se a peça não for inteira: She also wears <peça complementar descrita peça por peça>.>
+```
+
+## OUTFIT CHANGE (logo depois do WOMAN, nas 5 imagens)
+Os acessórios e o calçado do bloco WOMAN são os **novos**, nunca os da foto 1 (SKILL.md, Passo 2). Em conjunto ou peça inteira, tire o trecho da peça complementar.
+```
+OUTFIT CHANGE: image 1 is a reference only for her body, skin, hair and hands. Do not copy the clothes, shoes or accessories she wears in image 1: no <calçado da foto 1>, no <acessórios da foto 1>, no <parte de cima ou de baixo da foto 1>. She wears only the new items described here: <calçado novo>, <acessórios novos> and <peça complementar nova>, together with the <piece>.
 ```
 
 ## PIECE (o bloco que garante a fidelidade)
@@ -59,5 +65,5 @@ COLOR LOCK: the <COR> fabric must match the exact color of image <n>: <nome prec
 
 ## BODY REALISM + ANCHOR + LOCKS (sempre no fim, texto fixo)
 ```
-BODY AND SKIN REALISM: real unretouched skin on the arms, hands and calves exactly as in image 1: natural uneven skin tone, fine creases at the knuckles and elbows, a few tiny moles. Her body keeps the same proportions as image 1, never slimmed or reshaped. No smoothing, no plastic skin, no glow. The woman is the same woman from image 1. Preserve her exact body shape and proportions, skin tone, hair color, hair length and accessories. Photorealistic raw candid iPhone photo, vertical 9:16, slight lens grain, no AI glow. No text. No logos. BODY AND HANDS: realistic human anatomy, the person has exactly two arms and two hands, each hand clearly attached to its own arm and shoulder, natural proportions and finger count. The hands hold <only what this description names / nothing>. FACE OUT OF FRAME: the face never appears, not in the frame and not as a reflection; the mirror reflects only the room.
+BODY AND SKIN REALISM: real unretouched skin on the arms, hands and calves exactly as in image 1: natural uneven skin tone, fine creases at the knuckles and elbows, a few tiny moles. Her body keeps the same proportions as image 1, never slimmed or reshaped. No smoothing, no plastic skin, no glow. The woman is the same woman from image 1. Preserve her exact body shape and proportions, skin tone, hair color and hair length; her shoes, accessories and complementary clothing are the new ones described above, not those of image 1. Photorealistic raw candid iPhone photo, vertical 9:16, slight lens grain, no AI glow. No text. No logos. BODY AND HANDS: realistic human anatomy, the person has exactly two arms and two hands, each hand clearly attached to its own arm and shoulder, natural proportions and finger count. The hands hold <only what this description names / nothing>. FACE OUT OF FRAME: the face never appears, not in the frame and not as a reflection; the mirror reflects only the room.
 ```
