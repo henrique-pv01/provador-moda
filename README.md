@@ -17,7 +17,7 @@ Skill que gera o pacote de um vídeo de provador de moda feminina para Reels e T
 
 - `.claude/skills/provador-moda/SKILL.md`: regras e passo a passo
 - `.claude/skills/provador-moda/referencias/prompts-imagem.md`: modelos dos 5 prompts de imagem
-- `.claude/skills/provador-moda/referencias/blocos-flow.md`: formato principal dos blocos A e B, com o exemplo aprovado atual (vestido tubinho: movimento contínuo e COLOR LOCK no vídeo) e o da regata
+- `.claude/skills/provador-moda/referencias/blocos-flow.md`: formato principal dos blocos A e B, com os padrões atuais aprovados (A no short estampado, B no short esportivo) e os exemplos antigos
 - `.claude/skills/provador-moda/referencias/blocos-muse.md`: blocos para o Muse
 - `.claude/skills/provador-moda/referencias/blocos-grok.md`: estrutura dos blocos A e B e a lista de demonstrações
 - `.claude/skills/provador-moda/referencias/exemplo-vestido-tubinho-linho.md`: exemplo aprovado mais recente (vestido tubinho de linho)

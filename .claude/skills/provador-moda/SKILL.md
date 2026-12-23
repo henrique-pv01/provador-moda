@@ -61,7 +61,7 @@ Use os modelos de `referencias/prompts-imagem.md`.
 3, 4 e 5. **Vestida em cada cor**, de corpo inteiro, cada uma com uma pose que mostra um detalhe (bolso, fenda, cordão, manga…).
 
 ### Passo 5. Escrever os blocos de animação
-**Padrão: Flow.** Use `referencias/blocos-flow.md`: use para o **Bloco A** o "Modelo do BLOCO A — PADRÃO ATUAL" (imagens 1, 2, 4 e 5, texto curto, takes antes e linha Product no final) e para o **Bloco B** o B do exemplo do vestido tubinho (com a abertura de movimento contínuo e o COLOR LOCK da cor mais difícil), e adapte só a peça, as cores, os hex e os detalhes das demonstrações.
+**Padrão: Flow.** Use `referencias/blocos-flow.md`: use para o **Bloco A** o "Modelo do BLOCO A — PADRÃO ATUAL" (imagens 1, 2, 4 e 5, texto curto, takes antes e linha Product no final) e para o **Bloco B** o "Modelo do BLOCO B — PADRÃO ATUAL" (imagens 3, 4 e 5, 1 movimento simples por take, zoom por corte seco entre plano aberto e close, linha Product no final), e adapte só a peça, as cores, os hex e os detalhes das demonstrações.
 
 **Se a pessoa pedir Grok:**
 Use os modelos de `referencias/blocos-grok.md`. Antes de cada JSON vem sempre o texto **REGRAS ABSOLUTAS**.
@@ -142,12 +142,13 @@ Para economizar crédito: nada de explicar as regras, nada de repetir o que já 
 - [ ] Todo prompt tem o bloco da peça completo, com a lista do que ela **não** tem?
 - [ ] As 5 imagens usam o bloco CAMERA + POSIÇÃO (2,6 m, teto fora do quadro, pés a 85%, tamanho comparado com os móveis) e nenhuma foto de cenário foi editada?
 - [ ] No vídeo, o gancho cabe em 3 s e os cortes são de 1 a 1,5 s, alternando cor e plano?
-- [ ] A câmera do vídeo está travada, só com zoom, e não há nenhum take parado?
+- [ ] A câmera do vídeo está travada e não há nenhum take parado? No Bloco B do Flow, o zoom é corte seco entre plano aberto e close, com 1 movimento simples por take?
+- [ ] Os 5 prompts terminam com o IMAGE QUALITY?
 - [ ] As REGRAS ABSOLUTAS estão antes de cada JSON, com os 3 itens (rosto, produto e cor)?
 - [ ] Se a blusa cobre o cós, nenhuma pose ou take mexe na barra dela (bolso, cintura, pinçada)?
 - [ ] O B começa de uma imagem limpa, sem o último quadro do A, e todo take cita o número da imagem da sua cor?
 - [ ] O Bloco A anexa 1, 2, 4 e 5, é curto e tem a linha Product no final?
-- [ ] Os blocos do Flow abrem com "continuous real-time motion, not a slideshow", têm ações contínuas e o COLOR LOCK da cor que costuma desviar?
+- [ ] Os blocos do Flow abrem com "continuous real-time motion, not a slideshow", têm ações contínuas e trazem na linha Product o hex e os desvios proibidos da cor que costuma desviar?
 - [ ] As demonstrações usam os detalhes reais desta peça (veja a biblioteca em `referencias/blocos-grok.md`)?
 
 ## 7. Lições dos testes (não repetir)
@@ -168,10 +169,13 @@ Para economizar crédito: nada de explicar as regras, nada de repetir o que já 
 
 14. **Modelo saiu gigante, da altura do guarda-roupa (camisola plus size):** a câmera estava a 1,8 m e o teto aparecia no quadro. Resolvido só pelo prompt, com o bloco CAMERA + POSIÇÃO (seção 4.2), que substitui as câmeras antigas de 1,8 m e 2,3 m, inclusive as que aparecem nos exemplos.
 
+15. **Bloco B parado, depois exagerado (short esportivo):** com balanços no lugar ficou parado; com passos rápidos, giro e zoom rápido ficou artificial. Aprovado com os movimentos dos vídeos de referência da pessoa: 1 movimento simples por take, ritmo normal, e o zoom feito por corte seco entre plano aberto (peito até o calçado) e close (cintura até o meio da coxa). Está em `referencias/blocos-flow.md`.
+16. **Uma cor com detalhe próprio (laço só no verde) no Flow:** pode entrar no B, com "the only one with a front bow" na linha Product e "no drawstring" nas outras. A regra de deixar a cor fora do B (lição 6) vale para o Grok ou quando o modelo da peça é outro.
+
 ## 8. Exemplo aprovado
 
 `referencias/exemplo-vestido-camiseta.md`: vestido camiseta midi em preto, marrom e vermelho, com o pacote completo que foi aprovado.
 
-`referencias/exemplo-vestido-tubinho-linho.md`: **exemplo mais recente e o modelo atual dos blocos do Flow.** Vestido tubinho de linho em preto, bege e terracota, com as imagens 1 e 2 completas e os blocos A e B finais (em `blocos-flow.md`).
+`referencias/exemplo-vestido-tubinho-linho.md`: vestido tubinho de linho em preto, bege e terracota, com as imagens 1 e 2 completas. Os blocos de vídeo dele são antigos: use os PADRÕES ATUAIS de `blocos-flow.md`.
 
 `referencias/exemplo-conjunto-pantalona.md`: conjunto de blusa e calça pantalona com laço, em azul-marinho, preto e vermelho, em que uma das cores tem outro modelo. Tem o Bloco B final aprovado, com as REGRAS de 3 itens (rosto, produto e cor). **Use este B como modelo** sempre que a peça tiver laço, blusa por fora ou uma cor de modelo diferente.
