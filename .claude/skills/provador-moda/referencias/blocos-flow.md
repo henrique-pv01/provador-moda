@@ -13,6 +13,7 @@ Regras do formato (aprovado em teste, não mude a estrutura):
 - **Todo take começa por um movimento** ("her hands move up…", "she twists…", "she walks…"). Nunca comece um take com pose parada: o Flow congela. Testado: um B que começava com "mãos no quadril" e "começa igual à imagem 5" saiu sem movimento nenhum.
 - Todo take cita entre parênteses a imagem, a COR em maiúsculas e o plano (full body / wide, waist shot, close-up).
 - Frases fixas: câmera no tripé só com zoom; o queixo na borda de cima; mesma mulher, corpo, quarto e luz; a peça sem mudar; hex de cada cor; "No text, no music, no voice."
+- **Colar chamativo:** os dois blocos levam a frase "She wears the same long silver medallion necklace in every shot, over the <piece>." No A, ela vai no FINAL, depois da linha Product; no B, logo depois da frase "Same <piece> model in all 3 colors". Não descreva mais que isso: as imagens já mostram o colar. Os exemplos abaixo são anteriores a essa regra.
 - **Para adaptar a outra peça:** troque só o nome da peça, a regra de caimento (ex.: "always outside the shorts, never tucked in, nobody touches the hem" quando a blusa cobre o cós), as cores e os hex, e os detalhes das demonstrações (alça, cava, decote → bolso, fenda, cordão, gola, manga…), usando a biblioteca de demonstrações de `blocos-grok.md`. Mantenha o número de takes, os tempos, a alternância de cor e de plano e as frases fixas.
 
 ## Modelo do BLOCO A (anexar imagens 1, 2, 4 e 5) — PADRÃO ATUAL, aprovado no short estampado
@@ -31,6 +32,7 @@ Vertical 9:16 try-on video for Reels with continuous real-time motion, not a sli
 5.5–6.8s (<COR DO SAQUINHO>, wide: she now wears the <piece> from image 2): side step and three-quarter turn, showing the hip and the back.
 6.8–8s (image 4, <COR>, close-up): her hand keeps <movimento contínuo num detalhe: slipping into the pocket and out again / gliding along the neckline>.
 Product: <peça em 1 frase, ex.: high-waisted printed shorts with a wide belt and round buckle, white tank top always tucked in>, same model in every color. Each color exactly as its image, never invented, mixed or swapped: <cor do saquinho> = image 2 (<descrição curta>, <hex da cor difícil>); <cor> = image 4 (<descrição curta>); <cor> = image 5 (<descrição curta>).
+She wears the same long silver medallion necklace in every shot, over the <piece>.
 No text, no music, no voice.
 ```
 
@@ -63,7 +65,7 @@ No text, no music, no voice.
 
 ## Modelo do BLOCO B (anexar só as imagens 3, 4 e 5)
 ```
-Fast-paced vertical 9:16 try-on video for Reels with continuous real-time motion, not a slideshow of still photos. She is moving in every shot, from the first frame to the last. Tripod camera that never moves or pans; closer shots are only zoom-ins from the same spot. The frame always cuts at her chin: her face never appears, not even in reflections<, ex.: on the glossy wardrobe>. Same <plus-size> woman, same body, same bedroom and same light as the images. Same <piece> model in all 3 colors, <regra de caimento e detalhes>. Each color exactly as its image: <cor> #xxxxxx, <cor> #xxxxxx, <cor> #xxxxxx. <COR> COLOR LOCK: the <cor> is <descrição precisa>, exactly as in image <n>, hex #xxxxxx; it must never turn <desvios proibidos>; same exposure and light as image <n> in every shot, including close-ups. Hard cut between shots:
+Fast-paced vertical 9:16 try-on video for Reels with continuous real-time motion, not a slideshow of still photos. She is moving in every shot, from the first frame to the last. Tripod camera that never moves or pans; closer shots are only zoom-ins from the same spot. The frame always cuts at her chin: her face never appears, not even in reflections<, ex.: on the glossy wardrobe>. Same <plus-size> woman, same body, same bedroom and same light as the images. Same <piece> model in all 3 colors, <regra de caimento e detalhes>. She wears the same long silver medallion necklace in every shot, over the <piece>. Each color exactly as its image: <cor> #xxxxxx, <cor> #xxxxxx, <cor> #xxxxxx. <COR> COLOR LOCK: the <cor> is <descrição precisa>, exactly as in image <n>, hex #xxxxxx; it must never turn <desvios proibidos>; same exposure and light as image <n> in every shot, including close-ups. Hard cut between shots:
 0–1s (image <n>, <COR>, full body): her hands move up to her hips over the fabric and she sways her hips side to side in place.
 1–2s (image <n>, <COR>, waist shot): she twists her torso from side to side, <a barra ou a saia acompanhando o quadril>.
 2–3s (image <n>, <COR>, close-up): her palm keeps sliding down <detalhe>, showing the fabric texture.
