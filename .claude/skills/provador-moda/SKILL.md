@@ -34,7 +34,7 @@ Anote: tipo (vestido, calça, conjunto, blusa, short, macacão), tecido aparente
 **Tom exato da cor (obrigatório):** meça a cor de cada peça direto na foto de produto, com Python/PIL, tirando a mediana de um trecho liso do tecido, longe de sombra e de brilho. Anote o hex de cada cor (ex.: vermelho `#9b0415`). Se a mesma cor aparece em duas fotos com tons diferentes (ex.: a modelo da foto 1 vestindo a peça sob outra luz), vale **só a foto de produto daquela cor**, e o prompt manda ignorar a cor da roupa da foto 1.
 
 ### Passo 2. Trocar o look da referência (obrigatório)
-**A foto 1 serve só para o corpo, a pele, o cabelo e as mãos.** Nunca repita nas imagens a roupa, o calçado ou os acessórios que a modelo usa nela. Olhe o que ela veste na foto 1 e escolha itens visivelmente diferentes (outro modelo e, de preferência, outra cor):
+**A foto 1 serve só para o corpo, a pele, o cabelo e as mãos.** Nunca repita nas imagens a roupa, o calçado ou os acessórios que a modelo usa nela (exceção: o colar chamativo, veja abaixo). Olhe o que ela veste na foto 1 e escolha itens visivelmente diferentes (outro modelo e, de preferência, outra cor):
 
 | Produto | Roupa | Calçado | Acessórios |
 |---|---|---|---|
@@ -45,7 +45,8 @@ Anote: tipo (vestido, calça, conjunto, blusa, short, macacão), tecido aparente
 - **Só parte de cima:** parte de baixo neutra que combine com as 3 cores (ex.: calça pantalona preta ou legging preta).
 - **Só parte de baixo:** em cima, body ou regata branca canelada justa. Se a da foto 1 já for assim, use outra cor e outro decote.
 - **Calçado:** tênis branco para peça casual; sandália nude de tiras finas para peça social ou elegante. Se a da foto 1 já for assim, use outro modelo e outra cor.
-- **Acessórios:** relógio dourado e pulseira dourada fina; colar fino dourado só se o decote pedir. Se ela já usa isso na foto 1, troque por outros (ex.: relógio prateado, bracelete liso, argolas finas no pulso).
+- **Colar chamativo (obrigatório, todos os pacotes):** ela usa sempre um colar grande que chama atenção, para prender o olhar no vídeo. O padrão é o colar longo prateado de medalhões do bloco NECKLACE de `referencias/prompts-imagem.md`. Se a foto da modelo já mostra um colar chamativo, copie esse colar: é a única exceção à regra de trocar os acessórios. A **Imagem 1** descreve o colar completo; as **Imagens 2 a 5** só pedem para manter o mesmo colar. Ele nunca cobre nem se mistura com os detalhes da peça (cordão, ilhós, botões, laço).
+- **Outros acessórios:** relógio e pulseira fina no mesmo metal do colar (prateado no padrão), discretos, para o colar ser o destaque. Se ela já usa isso na foto 1, troque por outro modelo.
 - **O look novo é o mesmo nas 5 imagens**, e todo prompt leva o bloco OUTFIT CHANGE de `referencias/prompts-imagem.md`.
 - Declare em uma linha: `Look: … | Calçado: … | Acessórios: …`
 
@@ -135,7 +136,8 @@ Para economizar crédito: nada de explicar as regras, nada de repetir o que já 
 
 - [ ] As fotos foram lidas na ordem: 1 modelo, 2 a 4 cores, 5 cenário?
 - [ ] O look complementar, o calçado e os acessórios são iguais nas 5 imagens?
-- [ ] O calçado, os acessórios e a parte de cima ou de baixo que não é o produto são **diferentes** dos da foto 1 (conjunto e peça inteira: só calçado e acessórios), e todo prompt tem o OUTFIT CHANGE?
+- [ ] O calçado, os acessórios e a parte de cima ou de baixo que não é o produto são **diferentes** dos da foto 1 (conjunto e peça inteira: só calçado e acessórios; o colar chamativo da foto 1 pode ficar), e todo prompt tem o OUTFIT CHANGE?
+- [ ] A Imagem 1 descreve o colar chamativo completo, as Imagens 2 a 5 pedem para manter o mesmo, e os blocos A e B citam o colar?
 - [ ] O saquinho tem **1 peça só**?
 - [ ] Todo prompt tem FACE OUT OF FRAME e a borda do quadro cortando no queixo?
 - [ ] Todo prompt tem COLOR LOCK com o hex medido de cada cor que aparece na imagem?

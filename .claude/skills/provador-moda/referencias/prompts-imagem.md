@@ -1,7 +1,7 @@
 # Modelos dos 5 prompts de imagem (Nano Banana / Flow)
 
 Cada prompt é **um parágrafo só**, em inglês, montado com os blocos abaixo nesta ordem:
-REFS → CAMERA → ROOM → WOMAN → OUTFIT CHANGE → (o que ela veste) → PIECE → AÇÃO DAS MÃOS → BODY REALISM → ANCHOR → LOCKS.
+REFS → CAMERA → ROOM → WOMAN → OUTFIT CHANGE → NECKLACE → (o que ela veste) → PIECE → AÇÃO DAS MÃOS → BODY REALISM → ANCHOR → LOCKS.
 Troque tudo o que está entre `<>`. Repita os blocos inteiros em todos os prompts, porque cada prompt precisa funcionar sozinho.
 
 ---
@@ -28,10 +28,24 @@ The same woman from image 1: <tipo de corpo, ex.: curvy plus-size body with full
 ```
 
 ## OUTFIT CHANGE (logo depois do WOMAN, nas 5 imagens)
-Os acessórios e o calçado do bloco WOMAN são os **novos**, nunca os da foto 1 (SKILL.md, Passo 2). Em conjunto ou peça inteira, tire o trecho da peça complementar.
+Os acessórios e o calçado do bloco WOMAN são os **novos**, nunca os da foto 1 (SKILL.md, Passo 2). Única exceção: o colar chamativo, quando a foto 1 já mostra um; nesse caso acrescente no fim "The only item kept from image 1 is the necklace described below." Em conjunto ou peça inteira, tire o trecho da peça complementar.
 ```
 OUTFIT CHANGE: image 1 is a reference only for her body, skin, hair and hands. Do not copy the clothes, shoes or accessories she wears in image 1: no <calçado da foto 1>, no <acessórios da foto 1>, no <parte de cima ou de baixo da foto 1>. She wears only the new items described here: <calçado novo>, <acessórios novos> and <peça complementar nova>, together with the <piece>.
 ```
+
+## NECKLACE (colar chamativo, obrigatório nas 5 imagens)
+Se o colar está na foto da modelo, comece com "copied exactly from image 1". Se não está, tire esse trecho: a descrição basta. Troque a última frase conforme a peça (cordão, ilhós, botões, laço).
+
+**Imagem 1 (descrição completa):**
+```
+STATEMENT NECKLACE: she wears one long, eye-catching silver necklace<, copied exactly from image 1>: two thin silver chain strands falling from her neck in a long narrow loop that ends at the top of her hips, with flat round brushed-silver discs of different sizes spaced along the strands: tiny discs near the collarbones, one medium disc on each strand at the upper chest, one large domed medallion about 5 cm wide at the center of the chest as the focal point, and smaller discs below it. It lies over the <piece>, clearly visible and in sharp focus, with natural weight and small contact shadows. <It hangs in the center and never covers, touches or merges with the <detalhes da peça>.>
+```
+
+**Imagens 2 a 5 (só manter):**
+```
+KEEP THE NECKLACE: she wears the same long silver disc necklace< from image 1>, with the large domed medallion at the center of her chest: same design, size, length and position, worn over the <piece>, clearly visible. Do not remove, shorten or change it.
+```
+Na Imagem 1, o saquinho fica na altura da cintura e cobre só a ponta de baixo do colar; o medalhão grande aparece acima dele. Na Imagem 2, a peça aberta passa na frente do colar: acrescente "the open <piece> hangs in front of it, so only its upper part shows near her neck".
 
 ## PIECE (o bloco que garante a fidelidade)
 ```
