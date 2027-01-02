@@ -1,7 +1,7 @@
 # Modelos dos 5 prompts de imagem (Nano Banana / Flow)
 
 Cada prompt é **um parágrafo só**, em inglês, montado com os blocos abaixo nesta ordem:
-REFS → CAMERA → ROOM → WOMAN → OUTFIT CHANGE → (o que ela veste) → PIECE → AÇÃO DAS MÃOS → BODY REALISM → ANCHOR → LOCKS → IMAGE QUALITY.
+REFS → CAMERA → ROOM → WOMAN → OUTFIT CHANGE → NECKLACE → (o que ela veste) → PIECE → AÇÃO DAS MÃOS → BODY REALISM → ANCHOR → LOCKS → IMAGE QUALITY.
 Troque tudo o que está entre `<>`. Termine sempre com o IMAGE QUALITY. Repita os blocos inteiros em todos os prompts, porque cada prompt precisa funcionar sozinho.
 
 ---
@@ -33,14 +33,30 @@ She stands in the <room> from image 5, <onde ela está, ex.: in the open floor s
 
 ## WOMAN (descreva a foto 1, sem rosto)
 ```
-The same woman from image 1: <tipo de corpo, ex.: curvy plus-size body with full bust, soft belly, wide hips and full thighs>, <tom de pele>, <cabelo: cor, comprimento, liso ou ondulado, caindo sobre os ombros>; <acessórios, ex.: 1 gold link watch on her left wrist, 1 thin gold chain bracelet on her right wrist>; <calçado, ex.: clean white low-top leather sneakers with white laces>.<Se a peça não for inteira: She also wears <peça complementar descrita peça por peça>.>
+The same woman from image 1: <tipo de corpo, ex.: curvy plus-size body with full bust, soft belly, wide hips and full thighs>, <tom de pele>, <cabelo: cor, comprimento, liso ou ondulado, caindo sobre os ombros>; <acessórios, ex.: 1 slim silver watch on her left wrist, 1 thin silver chain bracelet on her right wrist>; <calçado, ex.: clean white low-top leather sneakers with white laces>.<Se a peça não for inteira: She also wears <peça complementar descrita peça por peça>.>
 ```
 
 ## OUTFIT CHANGE (logo depois do WOMAN, nas 5 imagens)
 Os acessórios e o calçado do bloco WOMAN são os **novos**, nunca os da foto 1 (SKILL.md, Passo 2). Em conjunto ou peça inteira, tire o trecho da peça complementar.
 ```
-OUTFIT CHANGE: image 1 is a reference only for her body, skin, hair and hands. Do not copy the clothes, shoes or accessories she wears in image 1: no <calçado da foto 1>, no <acessórios da foto 1>, no <parte de cima ou de baixo da foto 1>. She wears only the new items described here: <calçado novo>, <acessórios novos> and <peça complementar nova>, together with the <piece>.
+OUTFIT CHANGE: image 1 is a reference only for her body, skin, hair and hands. Do not copy the clothes, shoes or accessories she wears in image 1: no <calçado da foto 1>, no <acessórios da foto 1>, no <parte de cima ou de baixo da foto 1>. She wears only the new items described here: <calçado novo>, <acessórios novos>, the statement necklace described below and <peça complementar nova>, together with the <piece>.
 ```
+
+## NECKLACE (logo depois do OUTFIT CHANGE, nas 5 imagens)
+Colar padrão: longo, prateado, de medalhões. Se a foto 1 já mostra o colar, escreva "exactly the one she wears in image 1" e não o liste entre os itens proibidos do OUTFIT CHANGE. Se a pessoa mandar a foto do colar separada, anexe-a como image 6 e troque a referência. Sem foto, tire o trecho "exactly the one…" e fique só com a descrição.
+
+**Imagem 1 (completo):**
+```
+STATEMENT NECKLACE: around her neck she wears 1 bold, eye-catching long necklace, exactly the one she wears in image 1: a thin silver chain falling in two strands from the sides of her neck down to her hips, with flat round brushed-silver medallions of different sizes along it: two small ones near the collarbones, two medium ones on the upper chest, 1 large domed medallion at the center of the chest where the strands meet, and smaller ones spaced below it. It hangs over the outside of the <piece>, on top of the fabric, clearly visible and catching the window light. Only 1 necklace, no other pendant.
+```
+
+**Imagens 2 a 5 (manter):**
+```
+KEEP THE NECKLACE: she is still wearing the same long silver medallion necklace from image 1: same thin chain, same round brushed-silver medallions, same large domed medallion at the center of the chest, same length down to her hips, over the outside of the <piece>. Do not remove, shorten, change or duplicate it.
+```
+- **Colar e detalhes da peça:** nas 5 imagens, acrescente no fim do bloco: `The necklace never covers, touches or merges with the <cordão, botões, laço, cós ou decote da peça>.` Se a peça tem cordão, laço ou cós para mostrar, troque "down to her hips" por "down to her waist" em todos os prompts.
+- **Imagem 1:** o saquinho fica na cintura e cobre só a ponta de baixo: `The large medallion stays fully visible above the bag; the lower end of the necklace passes behind the bag.`
+- **Imagem 2:** a peça aberta cobre quase todo o colar: `The necklace stays around her neck: the chain is visible at her neck and the rest is hidden behind the <piece> in her hands; it is not attached to that <piece>.`
 
 ## PIECE (o bloco que garante a fidelidade)
 ```

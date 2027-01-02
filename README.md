@@ -10,7 +10,7 @@ Skill que gera o pacote de um vídeo de provador de moda feminina para Reels e T
 5. Cenário
 
 **Você recebe:**
-- 5 prompts de imagem para o Google Flow (Nano Banana, 9:16), em alta nitidez, com a modelo próxima da câmera, sem rosto e com a peça 100% fiel
+- 5 prompts de imagem para o Google Flow (Nano Banana, 9:16), em alta nitidez, com a modelo próxima da câmera, sem rosto e com a peça 100% fiel. A modelo usa um colar chamativo desde a Imagem 1, e as outras mantêm o mesmo
 - 2 blocos de animação para o Flow, em texto simples (formato principal): o A tem o gancho do saquinho em 3 s e depois as demonstrações alternando as cores; o B só tem demonstrações, 8 takes alternando cor e plano. Grok (JSON) ou Muse só se você pedir
 
 ## Onde ficam os arquivos
@@ -24,6 +24,7 @@ Skill que gera o pacote de um vídeo de provador de moda feminina para Reels e T
 - `.claude/skills/provador-moda/referencias/exemplo-vestido-camiseta.md`: exemplo aprovado (vestido)
 - `.claude/skills/provador-moda/referencias/exemplo-conjunto-pantalona.md`: exemplo aprovado (conjunto com laço e uma cor de modelo diferente), com o Bloco B final
 - Seção 7 do `SKILL.md`: lições dos testes, ou seja, os erros que já aconteceram no Flow e no Grok e como evitar
+- `prompt-chat-novo.md`: as mesmas regras em um texto só, para colar em um chat sem a skill
 - `provador-moda.zip`: a skill compactada, pronta para enviar no claude.ai
 
 ## Como usar

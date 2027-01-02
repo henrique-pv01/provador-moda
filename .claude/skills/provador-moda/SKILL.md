@@ -17,7 +17,7 @@ Você não gera imagem nem vídeo e não escreve narração, porque a pessoa gra
 
 | Foto | O que é | Uso |
 |---|---|---|
-| 1 | Modelo de referência | só corpo, pele, cabelo e mãos (o rosto nunca aparece; roupa, calçado e acessórios são trocados) |
+| 1 | Modelo de referência | só corpo, pele, cabelo e mãos (o rosto nunca aparece; roupa, calçado e acessórios são trocados; se ela usar o colar chamativo, ele é mantido) |
 | 2 | Peça na cor A | produto |
 | 3 | Peça na cor B | produto |
 | 4 | Peça na cor C | produto |
@@ -45,9 +45,10 @@ Anote: tipo (vestido, calça, conjunto, blusa, short, macacão), tecido aparente
 - **Só parte de cima:** parte de baixo neutra que combine com as 3 cores (ex.: calça pantalona preta ou legging preta).
 - **Só parte de baixo:** em cima, body ou regata branca canelada justa. Se a da foto 1 já for assim, use outra cor e outro decote.
 - **Calçado:** tênis branco para peça casual; sandália nude de tiras finas para peça social ou elegante. Se a da foto 1 já for assim, use outro modelo e outra cor.
-- **Acessórios:** relógio dourado e pulseira dourada fina; colar fino dourado só se o decote pedir. Se ela já usa isso na foto 1, troque por outros (ex.: relógio prateado, bracelete liso, argolas finas no pulso).
-- **O look novo é o mesmo nas 5 imagens**, e todo prompt leva o bloco OUTFIT CHANGE de `referencias/prompts-imagem.md`.
-- Declare em uma linha: `Look: … | Calçado: … | Acessórios: …`
+- **Colar chamativo (obrigatório em todo pacote, pedido da pessoa para prender a atenção):** a modelo já aparece com ele na Imagem 1, a do saquinho, e as Imagens 2 a 5 só mandam manter o mesmo colar. O padrão é o colar longo prateado de medalhões descrito em `referencias/prompts-imagem.md` (bloco NECKLACE). É a única exceção à troca de acessórios: se a foto 1 já mostra esse colar, ele fica. Se a pessoa mandar outro colar de referência, descreva esse outro. Nos blocos de vídeo (Flow, Grok ou Muse), entra uma frase curta dizendo que ela usa o mesmo colar em todos os takes.
+- **Outros acessórios:** relógio fino e pulseira fina, prateados para combinar com o colar. Se ela já usa isso na foto 1, troque por outros (ex.: bracelete liso, argolas finas no pulso).
+- **O look novo, com o colar, é o mesmo nas 5 imagens**, e todo prompt leva o bloco OUTFIT CHANGE de `referencias/prompts-imagem.md`.
+- Declare em uma linha: `Look: … | Calçado: … | Colar: … | Acessórios: …`
 
 ### Passo 3. Distribuir as cores
 - **Cor que ela veste no gancho:** a mais neutra ou escura (geralmente preto).
@@ -106,7 +107,7 @@ Preserve o corpo da foto 1 (curvilíneo ou plus size, quando for o caso). Nunca 
 
 ```
 Peça: [tipo, detalhes] | Cores: A, B, C
-Look: … | Calçado: … | Acessórios: …
+Look: … | Calçado: … | Colar: … | Acessórios: …
 Gancho: veste [cor] · saquinho com [cor]
 
 No Flow: 🍌 Nano Banana · 9:16 · anexar sempre: 1 modelo, 2 cor A, 3 cor B, 4 cor C, 5 cenário (fotos originais, sem print de conversa). Gere 1 resultado por prompt, na melhor versão do Nano Banana disponível, e baixe na maior resolução (2K ou mais, se aparecer) antes de usar no vídeo.
@@ -138,6 +139,7 @@ Para economizar crédito: nada de explicar as regras, nada de repetir o que já 
 - [ ] As fotos foram lidas na ordem: 1 modelo, 2 a 4 cores, 5 cenário?
 - [ ] O look complementar, o calçado e os acessórios são iguais nas 5 imagens?
 - [ ] O calçado, os acessórios e a parte de cima ou de baixo que não é o produto são **diferentes** dos da foto 1 (conjunto e peça inteira: só calçado e acessórios), e todo prompt tem o OUTFIT CHANGE?
+- [ ] A Imagem 1 tem o NECKLACE completo, as Imagens 2 a 5 têm o NECKLACE de manter, e os blocos de vídeo citam o colar?
 - [ ] O saquinho tem **1 peça só**?
 - [ ] Todo prompt tem FACE OUT OF FRAME e a borda do quadro cortando no queixo?
 - [ ] Todo prompt tem COLOR LOCK com o hex medido de cada cor que aparece na imagem?
@@ -172,11 +174,12 @@ Para economizar crédito: nada de explicar as regras, nada de repetir o que já 
 
 14. **Modelo saiu gigante, da altura do guarda-roupa (camisola plus size):** a câmera estava a 1,8 m e o teto aparecia no quadro. Resolvido só pelo prompt, com o bloco CAMERA + POSIÇÃO (seção 4.2), que substitui as câmeras antigas, inclusive as que aparecem nos exemplos.
 15. **Modelo longe e imagem com pouca qualidade:** a câmera foi de 2,6 m para 2,1 m (1,8 m no gancho) e o "slight lens grain" saiu, no lugar entrou o IMAGE QUALITY. O teto fora do quadro e a comparação com os móveis continuam obrigatórios, para ela não voltar a parecer gigante. Se voltar, afaste só para 2,3 m. Esses valores ainda precisam ser confirmados em teste. Os exemplos da seção 8 têm a câmera e o final antigos: use sempre os blocos de `referencias/prompts-imagem.md`.
-
-15. **Bloco B parado, depois exagerado (short esportivo):** com balanços no lugar ficou parado; com passos rápidos, giro e zoom rápido ficou artificial. Aprovado com os movimentos dos vídeos de referência da pessoa: 1 movimento simples por take, ritmo normal, e o zoom feito por corte seco entre plano aberto (peito até o calçado) e close (cintura até o meio da coxa). Está em `referencias/blocos-flow.md`.
-16. **Uma cor com detalhe próprio (laço só no verde) no Flow:** pode entrar no B, com "the only one with a front bow" na linha Product e "no drawstring" nas outras. A regra de deixar a cor fora do B (lição 6) vale para o Grok ou quando o modelo da peça é outro.
+16. **Bloco B parado, depois exagerado (short esportivo):** com balanços no lugar ficou parado; com passos rápidos, giro e zoom rápido ficou artificial. Aprovado com os movimentos dos vídeos de referência da pessoa: 1 movimento simples por take, ritmo normal, e o zoom feito por corte seco entre plano aberto (peito até o calçado) e close (cintura até o meio da coxa). Está em `referencias/blocos-flow.md`.
+17. **Uma cor com detalhe próprio (laço só no verde) no Flow:** pode entrar no B, com "the only one with a front bow" na linha Product e "no drawstring" nas outras. A regra de deixar a cor fora do B (lição 6) vale para o Grok ou quando o modelo da peça é outro.
 
 ## 8. Exemplo aprovado
+
+Os exemplos são anteriores à regra do colar chamativo: use a estrutura deles e acrescente sempre o colar.
 
 `referencias/exemplo-vestido-camiseta.md`: vestido camiseta midi em preto, marrom e vermelho, com o pacote completo que foi aprovado.
 
