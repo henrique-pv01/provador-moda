@@ -6,16 +6,16 @@ Regras do formato (aprovado em teste, não mude a estrutura):
 - **Um parágrafo curto de regras + takes numerados por segundo.** Nada de JSON, nada de REGRAS ABSOLUTAS separadas, nada de blocos com título. O Flow entende melhor texto simples.
 - Prompt em inglês. Os dois blocos são entregues prontos para colar, cada um num bloco de código.
 - **Bloco A:** anexar as imagens 1, 2, 4 e 5 (veja o PADRÃO ATUAL abaixo: texto curto, takes antes, linha Product no final). Gancho em 3 takes (rasga, tira e joga o saquinho, abre a peça do tamanho do corpo dela) e depois 4 takes de demonstração alternando cor e plano.
-- **Bloco B:** anexar só as imagens 3, 4 e 5. 8 takes de 1 s, sempre trocando a cor e o plano, sem a mesma cor em dois takes seguidos (veja o PADRÃO ATUAL do Bloco B abaixo).
+- **Bloco B:** anexar só as imagens 3, 4 e 5. 3 cores com 2 takes cada (plano aberto e zoom na mesma cor), com movimentos próprios de cada tipo de peça (`movimentos-bloco-b.md`).
 - **Abertura fixa dos dois blocos:** "with continuous real-time motion, not a slideshow of still photos. She is moving in every shot, from the first frame to the last." Sem ela, o Flow congelou o gancho (ela só segurava o saquinho) e as poses de mão na cintura e dedo no decote.
 - **Ações contínuas:** use "keeps sliding", "keeps gliding", "shifts her weight… as the skirt swings and settles". No gancho, "from the very first frame her hands are already pulling… the plastic visibly rips open". Nunca termine um take numa pose ("she stops…").
 - **COLOR LOCK no vídeo:** para a cor que o Flow tende a desviar (vermelhos, terracota, laranja, tons escuros), entra uma frase `<COR> COLOR LOCK` depois dos hex, com a descrição precisa do tom, os desvios proibidos e "same exposure and light as image <n> in every shot, including close-ups". Testado: sem ela, o terracota #c94b36 saiu vermelho #a03731.
 - **Todo take começa por um movimento** ("her hands move up…", "she twists…", "she walks…"). Nunca comece um take com pose parada: o Flow congela. Testado: um B que começava com "mãos no quadril" e "começa igual à imagem 5" saiu sem movimento nenhum.
-- **Zoom no Bloco B:** é corte seco entre plano aberto e close, não movimento de câmera.
+- **Zoom no Bloco B:** é corte seco para um plano mais perto da mesma cor, com o movimento continuando. A câmera não se mexe.
 - Todo take cita entre parênteses a imagem, a COR em maiúsculas e o plano (full body / wide, waist shot, close-up).
 - Frases fixas: câmera no tripé; rosto sempre fora do quadro; mesma mulher, corpo, quarto e luz; a peça sem mudar; hex de cada cor; "No text, no music, no voice."
-- **Cabelo novo e colar chamativo:** os dois blocos levam a frase "She has the same <cabelo novo, ex.: dark brown wavy> hair and wears the same long silver medallion necklace in every shot, over the <piece>." No A, ela vai no FINAL, depois da linha Product; no B, também no FINAL, depois da linha Product. Não descreva mais que isso: as imagens já mostram o cabelo e o colar. Os exemplos abaixo são anteriores a essa regra.
-- **Para adaptar a outra peça:** troque só o nome da peça, a regra de caimento (ex.: "always outside the shorts, never tucked in, nobody touches the hem" quando a blusa cobre o cós), as cores e os hex, e os detalhes das demonstrações (alça, cava, decote → bolso, fenda, cordão, gola, manga…), usando a biblioteca de demonstrações de `blocos-grok.md`. Mantenha o número de takes, os tempos, a alternância de cor e de plano e as frases fixas.
+- **Cabelo novo e colar chamativo:** os dois blocos levam a frase "She has the same <cabelo novo, ex.: dark brown wavy> hair and wears the same long silver medallion necklace in every shot, over the <piece>." No A, ela vai no FINAL, depois da linha Product; no B, também no FINAL, depois do PRODUCT LOCK. Não descreva mais que isso: as imagens já mostram o cabelo e o colar. Os exemplos abaixo são anteriores a essa regra.
+- **Para adaptar a outra peça:** troque só o nome da peça, a regra de caimento (ex.: "always outside the shorts, never tucked in, nobody touches the hem" quando a blusa cobre o cós), as cores e os hex, e os detalhes das demonstrações (alça, cava, decote → bolso, fenda, cordão, gola, manga…), usando a biblioteca de `blocos-grok.md` no A e a de `movimentos-bloco-b.md` no B. Mantenha o número de takes, os tempos, a alternância de cor e de plano e as frases fixas.
 
 ## Modelo do BLOCO A (anexar imagens 1, 2, 4 e 5) — PADRÃO ATUAL, aprovado no short estampado
 Regras deste bloco (testado, não mude):
@@ -64,7 +64,43 @@ Vertical 9:16 try-on video for Reels with continuous real-time motion, not a sli
 No text, no music, no voice.
 ```
 
-## Modelo do BLOCO B (anexar só as imagens 3, 4 e 5) — PADRÃO ATUAL, aprovado no short esportivo
+## Modelo do BLOCO B (anexar só as imagens 3, 4 e 5) — PADRÃO ATUAL, base aprovada no vestido estampado
+Regras deste bloco:
+- **3 cores, 2 takes por cor:** um plano aberto e, no meio, um zoom por corte seco **na mesma cor**, com o movimento continuando. Só depois troca de cor. Trocar de cor a cada 1 s deixou o vídeo parado, porque nenhum movimento tinha tempo de acontecer.
+- **Os movimentos mudam com o tipo de peça:** copie os 6 takes do tipo certo em `movimentos-bloco-b.md`. Nunca use movimento de calça em vestido, nem o contrário.
+- **Movimentos emendados, sem pose:** dentro da cor, um gesto entra no outro. Ritmo vivo e natural, sem correr, pular ou dançar.
+- **PRODUCT LOCK no FINAL**, com corte, comprimento, o que a peça não tem, a estampa presa ao tecido e o hex de cada cor.
+- **Giro só até onde existe imagem** (lateral ou costas). A cor sem imagem de lado leva "always facing the camera".
+- **Com 2 estampas em vez de 3:** uma delas aparece nas imagens 3 e 4 (frente e lateral) e a outra fica no meio, na 5.
+- Gere 2 ou 3 vezes e escolha a melhor; com estampa detalhada, descarte a que mudar o desenho.
+
+Modelo:
+```
+Vertical 9:16 try-on video for Reels with continuous real-time motion, not a slideshow of still photos. Fixed tripod camera that never moves or pans; the zoom comes from hard cuts to a tighter framing of the same outfit. The frame always cuts at her chin: her face never appears. Same <plus-size / curvy> woman, bedroom and light as the images. The <piece> is the product and stays identical to the images in every frame. 3 outfits, 2 shots each; inside each outfit her movements flow into each other across the cut without stopping, at a lively natural pace:
+0–1.4s (image 3, <COR>, wide): <take 1 do tipo de peça>
+1.4–2.7s (image 3, same <COR>, hard cut zoom-in, <enquadramento>): <take 2>
+2.7–4.1s (image 5, <COR>, wide): <take 3>
+4.1–5.4s (image 5, same <COR>, hard cut zoom-in, <enquadramento>): <take 4>
+5.4–6.8s (image 4, <COR>, wide): <take 5>
+6.8–8s (image 4, same <COR>, hard cut zoom-in, <enquadramento>): <take 6>, still moving in the last frame.
+PRODUCT LOCK: <peça em 1 frase, com os detalhes>. Same cut, width and length from start to end: never shorter, longer, tighter or fuller; no <o que a peça não tem> added. <Se for estampada: The print is fixed to the fabric: it only bends with the folds and never slides, redraws, changes size or disappears.> <COR> = image 3: <descrição curta, hex>, never <desvios>. <COR> = image 5: <descrição curta, hex>, never <desvios>. <COR> = image 4: <descrição curta, hex>, never <desvios>. Each shot shows only its own color; the <piece> never changes color or print inside a shot.
+She has the same <cabelo novo> hair and wears the same long silver medallion necklace in every shot, over the <piece>. No text, no music, no voice.
+```
+
+Exemplo (vestido estampado soltinho, 2 estampas; imagens 3 e 4 branca de mandala, imagem 5 preta com cobre):
+```
+Vertical 9:16 try-on video for Reels with continuous real-time motion, not a slideshow of still photos. Fixed tripod camera that never moves or pans; the zoom comes from hard cuts to a tighter framing of the same outfit. The frame always cuts at her chin: her face never appears. Same plus-size woman, bedroom and light as the images. The dress is the product and stays identical to the images in every frame. 3 outfits, 2 shots each; inside each outfit her movements flow into each other across the cut without stopping, at a lively natural pace:
+0–1.4s (image 3, WHITE MANDALA, wide): she is already walking toward the camera, 2 steps, hips swaying, the skirt bouncing with each step.
+1.4–2.7s (image 3, same WHITE MANDALA, hard cut zoom-in, waist to knees): both hands take the sides of the skirt, open it gently to both sides, let it fall and swing it left and right.
+2.7–4.1s (image 5, BLACK-COPPER, wide, always facing the camera): she sways her hips and steps from foot to foot, the skirt swinging from side to side.
+4.1–5.4s (image 5, same BLACK-COPPER, hard cut zoom-in, chest to hips): her palm sweeps across her belly to her waist, then slides down over her hip, the soft fabric following her hand.
+5.4–6.8s (image 4, WHITE MANDALA, wide): from the side she turns to the front, as in image 3, the skirt moving with the turn.
+6.8–8s (image 4, same WHITE MANDALA, hard cut zoom-in, hips to hem): her hands slide down her hips, take the skirt, open it gently and release it, the hem still swinging in the last frame.
+PRODUCT LOCK: loose sleeveless knee-length jersey dress, round neckline, wide straps, side pockets, side slits, curved hem. Same cut, width and length from start to end: never shorter, longer, tighter or fuller; no belt, waist seam, ruffles, sleeves or buttons added. The print is fixed to the fabric: it only bends with the folds and never slides, redraws, changes size or disappears. White mandala = images 3 and 4: off-white #f6efef, dark line-drawn mandalas #453c3a, one printed band across the hips, never yellow or beige. Black-copper = image 5: black #12111b, copper-brown panels #a36759, one honeycomb leaf branch on the center panel, never pink, orange or red. Each shot shows only its own print; the dress never changes print inside a shot.
+She has the same dark brown wavy hair and wears the same long silver medallion necklace in every shot, over the dress. No text, no music, no voice.
+```
+
+## BLOCO B de 8 takes (short esportivo) — substituído pelo PADRÃO ATUAL acima; fica só como histórico
 Regras deste bloco (tiradas de 2 vídeos de referência da pessoa, não mude):
 - **O zoom é corte seco** entre plano aberto e plano fechado, não aproximação da câmera. Alterne aberto e close, com uma cor diferente a cada take.
 - **1 movimento simples por take**, em ritmo de caminhada normal. Reprovado em teste: passos rápidos, giro completo e zoom rápido dentro do take (ficou exagerado); e só balançar no lugar (ficou parado).

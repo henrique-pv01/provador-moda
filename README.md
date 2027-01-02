@@ -11,13 +11,14 @@ Skill que gera o pacote de um vídeo de provador de moda feminina para Reels e T
 
 **Você recebe:**
 - 5 prompts de imagem para o Google Flow (Nano Banana, 9:16), em alta nitidez, com a modelo próxima da câmera, sem rosto e com a peça 100% fiel. O cabelo da modelo muda de cor e de formato, e ela usa um colar chamativo desde a Imagem 1, e as outras mantêm o mesmo
-- 2 blocos de animação para o Flow, em texto simples (formato principal): o A tem o gancho do saquinho em 3 s e depois as demonstrações alternando as cores; o B só tem demonstrações, 8 takes alternando cor e plano. Grok (JSON) ou Muse só se você pedir
+- 2 blocos de animação para o Flow, em texto simples (formato principal): o A tem o gancho do saquinho em 3 s e depois as demonstrações alternando as cores; o B só tem demonstrações, com 2 takes por cor (plano aberto e zoom) e movimentos próprios de cada tipo de peça. Grok (JSON) ou Muse só se você pedir
 
 ## Onde ficam os arquivos
 
 - `.claude/skills/provador-moda/SKILL.md`: regras e passo a passo
 - `.claude/skills/provador-moda/referencias/prompts-imagem.md`: modelos dos 5 prompts de imagem
-- `.claude/skills/provador-moda/referencias/blocos-flow.md`: formato principal dos blocos A e B, com os padrões atuais aprovados (A no short estampado, B no short esportivo) e os exemplos antigos
+- `.claude/skills/provador-moda/referencias/blocos-flow.md`: formato principal dos blocos A e B, com os padrões atuais aprovados (A no short estampado, B no vestido estampado) e os exemplos antigos
+- `.claude/skills/provador-moda/referencias/movimentos-bloco-b.md`: movimentos do Bloco B para cada tipo de peça (vestido, calça, short, saia, blusa, conjunto, macacão)
 - `.claude/skills/provador-moda/referencias/blocos-muse.md`: blocos para o Muse
 - `.claude/skills/provador-moda/referencias/blocos-grok.md`: estrutura dos blocos A e B e a lista de demonstrações
 - `.claude/skills/provador-moda/referencias/exemplo-vestido-tubinho-linho.md`: exemplo aprovado mais recente (vestido tubinho de linho)

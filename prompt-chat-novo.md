@@ -167,7 +167,7 @@ Regras dos dois blocos:
 - Texto simples: um parágrafo curto de regras e takes numerados por segundo. Nada de JSON nem de títulos em blocos.
 - Mantenha a abertura "with continuous real-time motion, not a slideshow of still photos. She is moving in every shot, from the first frame to the last."
 - Todo take começa por um movimento e usa ação contínua ("keeps sliding", "keeps gliding"). Nenhum começa ou termina em pose parada, senão o Flow congela.
-- Câmera travada no tripé. No A, os planos fechados são zoom; no B, o zoom é corte seco entre plano aberto e close. A cor e o plano mudam a cada take, sem a mesma cor em dois takes seguidos.
+- Câmera travada no tripé. No A, os planos fechados são zoom; a cor e o plano mudam a cada take. No B, o zoom é corte seco na mesma cor, e a cor só troca a cada 2 takes.
 - Cada take cita a imagem, a COR em maiúsculas e o plano.
 - Mantenha o número de takes, os tempos e o tamanho do texto. Troque só a peça, as cores, os hex e os detalhes das demonstrações.
 - Os dois blocos terminam com "She has the same <cabelo novo, ex.: dark brown wavy> hair and wears the same long silver medallion necklace in every shot, over the <piece>.", depois da linha Product. Os exemplos são anteriores a essa regra.
@@ -208,29 +208,134 @@ No text, no music, no voice.
 
 ## BLOCO B (anexar só as imagens geradas 3, 4 e 5)
 Começa limpo, nunca do último quadro do A. A emenda é um corte seco no editor.
-Regras deste bloco (tiradas de 2 vídeos de referência da pessoa, não mude):
-- **O zoom é corte seco** entre plano aberto e plano fechado, não aproximação da câmera. Alterne aberto e close, com uma cor diferente a cada take.
-- **1 movimento simples por take**, em ritmo de caminhada normal. Reprovado em teste: passos rápidos, giro completo e zoom rápido dentro do take (ficou exagerado); e só balançar no lugar (ficou parado).
-- **Plano aberto do peito até o calçado; close da cintura até o meio da coxa.** Isso também esconde o rosto no agachamento. Em parte de cima, o close vai do pescoço à cintura.
-- **Ordem do texto:** movimento e câmera → takes → Look → Product no FINAL, com o hex de cada cor e o detalhe que só uma delas tem.
-- **Movimentos que funcionam:** andar 2 passos, puxar e soltar o cós, passo de lado com a perna esticada, pinçar a barra ou a lateral e soltar, virar de costas, agachamento curto de braços soltos, palma deslizando no tecido, virar de lado e levantar o calcanhar para trás, mãos entrando nos bolsos (se houver). Em saia ou vestido justo, troque o agachamento e a perna esticada por passo de lado e balanço da barra. Se a blusa cobre o cós, nada de mexer no cós.
-- **Troque pela peça da vez:** corpo, cômodo, calçado, espelho, cores, hex, detalhes e a linha Product. Mantenha 8 takes de 1 s.
+Regras deste bloco:
+- **3 cores, 2 takes por cor:** um plano aberto e, no meio, um zoom por corte seco **na mesma cor**, com o movimento continuando. Só depois troca de cor. Trocar de cor a cada 1 s deixou o vídeo parado, porque nenhum movimento tinha tempo de acontecer.
+- **Os movimentos mudam com o tipo de peça:** copie os 6 takes do tipo certo na lista "Movimentos por tipo de peça", logo abaixo. Nunca use movimento de calça em vestido, nem o contrário.
+- **Movimentos emendados, sem pose:** dentro da cor, um gesto entra no outro. Ritmo vivo e natural, sem correr, pular ou dançar.
+- **PRODUCT LOCK no FINAL**, com corte, comprimento, o que a peça não tem, a estampa presa ao tecido e o hex de cada cor.
+- **Giro só até onde existe imagem** (lateral ou costas). A cor sem imagem de lado leva "always facing the camera".
+- **Com 2 estampas em vez de 3:** uma delas aparece nas imagens 3 e 4 (frente e lateral) e a outra fica no meio, na 5.
+- Gere 2 ou 3 vezes e escolha a melhor; com estampa detalhada, descarte a que mudar o desenho.
 
-Exemplo aprovado (short esportivo; imagem 3 pink, imagem 4 verde-limão, imagem 5 preto):
+Modelo:
 ```
-Vertical 9:16 try-on video for Reels with continuous real-time motion, not a slideshow of still photos. She is moving in every shot, from the first frame to the last, one simple natural movement per shot at normal walking pace; she never runs, jumps or dances. Tripod camera that never moves or pans; the zoom effect comes from hard cuts between wide shots and tight close-ups. Wide shots are framed from her upper chest to her sneakers, close-ups from her waist to mid-thigh: her face never appears, not even in the mirror. Same curvy woman, same body, bedroom and light as the images. Hard cut every second:
-0–1s (image 3, HOT PINK, wide): she walks 2 relaxed steps toward the camera, arms swinging naturally, the loose hem moving.
-1–2s (image 5, BLACK, close-up): her fingers hold the elastic waistband at both sides, pull it slightly up and outward and release it, the gathers moving.
-2–3s (image 4, LIME GREEN, wide): she steps to the side, stretches one leg out, taps the foot on the rug and brings it back, hips following.
-3–4s (image 3, HOT PINK, close-up, three-quarter side): her fingers pinch the curved hem next to the side slit, pull it lightly outward and let it fall back.
-4–5s (image 5, BLACK, wide): she turns in place from the front to the back, showing the plain back, her arms moving with the turn.
-5–6s (image 3, HOT PINK, wide): arms relaxed at her sides, she bends her knees into a short, gentle half squat and rises right back up; the shorts stay in place and covering.
-6–7s (image 4, LIME GREEN, close-up): her palm keeps sliding from the waistband down over the hip, showing the soft loose fabric.
-7–8s (image 5, BLACK, wide): she turns to her side and lifts one heel back behind her, then lowers it, the shorts swinging softly.
-Look: ultra-realistic real smartphone footage, sharp focus, crisp fabric texture, natural skin.
-Product: loose high-waisted sports shorts with a gathered elastic waistband, curved hem, small side slits and a small FF logo near the hem on her left leg, white ribbed tank top always tucked in. Each color exactly as its image, never invented, mixed or swapped: hot pink = image 3 (satin sheen, no drawstring, #ec366a, never red or coral); lime green = image 4 (matte, the only one with a front bow, #b3f25b); black = image 5 (satin sheen, no drawstring, #1d1a1d).
-No text, no music, no voice.
+Vertical 9:16 try-on video for Reels with continuous real-time motion, not a slideshow of still photos. Fixed tripod camera that never moves or pans; the zoom comes from hard cuts to a tighter framing of the same outfit. The frame always cuts at her chin: her face never appears. Same <plus-size / curvy> woman, bedroom and light as the images. The <piece> is the product and stays identical to the images in every frame. 3 outfits, 2 shots each; inside each outfit her movements flow into each other across the cut without stopping, at a lively natural pace:
+0–1.4s (image 3, <COR>, wide): <take 1 do tipo de peça>
+1.4–2.7s (image 3, same <COR>, hard cut zoom-in, <enquadramento>): <take 2>
+2.7–4.1s (image 5, <COR>, wide): <take 3>
+4.1–5.4s (image 5, same <COR>, hard cut zoom-in, <enquadramento>): <take 4>
+5.4–6.8s (image 4, <COR>, wide): <take 5>
+6.8–8s (image 4, same <COR>, hard cut zoom-in, <enquadramento>): <take 6>, still moving in the last frame.
+PRODUCT LOCK: <peça em 1 frase, com os detalhes>. Same cut, width and length from start to end: never shorter, longer, tighter or fuller; no <o que a peça não tem> added. <Se for estampada: The print is fixed to the fabric: it only bends with the folds and never slides, redraws, changes size or disappears.> <COR> = image 3: <descrição curta, hex>, never <desvios>. <COR> = image 5: <descrição curta, hex>, never <desvios>. <COR> = image 4: <descrição curta, hex>, never <desvios>. Each shot shows only its own color; the <piece> never changes color or print inside a shot.
+She has the same <cabelo novo> hair and wears the same long silver medallion necklace in every shot, over the <piece>. No text, no music, no voice.
 ```
+
+Exemplo (vestido estampado soltinho, 2 estampas; imagens 3 e 4 branca de mandala, imagem 5 preta com cobre):
+```
+Vertical 9:16 try-on video for Reels with continuous real-time motion, not a slideshow of still photos. Fixed tripod camera that never moves or pans; the zoom comes from hard cuts to a tighter framing of the same outfit. The frame always cuts at her chin: her face never appears. Same plus-size woman, bedroom and light as the images. The dress is the product and stays identical to the images in every frame. 3 outfits, 2 shots each; inside each outfit her movements flow into each other across the cut without stopping, at a lively natural pace:
+0–1.4s (image 3, WHITE MANDALA, wide): she is already walking toward the camera, 2 steps, hips swaying, the skirt bouncing with each step.
+1.4–2.7s (image 3, same WHITE MANDALA, hard cut zoom-in, waist to knees): both hands take the sides of the skirt, open it gently to both sides, let it fall and swing it left and right.
+2.7–4.1s (image 5, BLACK-COPPER, wide, always facing the camera): she sways her hips and steps from foot to foot, the skirt swinging from side to side.
+4.1–5.4s (image 5, same BLACK-COPPER, hard cut zoom-in, chest to hips): her palm sweeps across her belly to her waist, then slides down over her hip, the soft fabric following her hand.
+5.4–6.8s (image 4, WHITE MANDALA, wide): from the side she turns to the front, as in image 3, the skirt moving with the turn.
+6.8–8s (image 4, same WHITE MANDALA, hard cut zoom-in, hips to hem): her hands slide down her hips, take the skirt, open it gently and release it, the hem still swinging in the last frame.
+PRODUCT LOCK: loose sleeveless knee-length jersey dress, round neckline, wide straps, side pockets, side slits, curved hem. Same cut, width and length from start to end: never shorter, longer, tighter or fuller; no belt, waist seam, ruffles, sleeves or buttons added. The print is fixed to the fabric: it only bends with the folds and never slides, redraws, changes size or disappears. White mandala = images 3 and 4: off-white #f6efef, dark line-drawn mandalas #453c3a, one printed band across the hips, never yellow or beige. Black-copper = image 5: black #12111b, copper-brown panels #a36759, one honeycomb leaf branch on the center panel, never pink, orange or red. Each shot shows only its own print; the dress never changes print inside a shot.
+She has the same dark brown wavy hair and wears the same long silver medallion necklace in every shot, over the dress. No text, no music, no voice.
+```
+
+## Movimentos por tipo de peça (só para o BLOCO B)
+Tirados quadro a quadro dos vídeos mais vistos da conta que a pessoa indicou como referência (@vittacharm). Cada tipo de peça tem a sua coreografia: **nunca use os movimentos de um tipo em outro.** Escolha o tipo, copie os 6 takes e troque o que está entre `<>`.
+
+Como ela faz, em qualquer peça:
+- Fica 2 a 4 segundos na mesma cor, com 2 ou 3 movimentos emendados, e só então troca de cor.
+- O zoom é corte seco **dentro da mesma cor**: plano aberto, corte, plano perto, com o movimento continuando.
+- O plano já abre em movimento: andando, virando ou com a mão passando pela peça.
+- A mão sempre termina um gesto entrando no próximo (sai da cintura, desce pelo quadril, pega a lateral).
+
+**Tipo: Vestido solto, evasê ou com saia rodada (quem se mexe é a saia)**
+1. wide: she is already walking toward the camera, 2 steps, hips swaying, the skirt bouncing with each step.
+2. zoom-in, waist to knees: both hands take the sides of the skirt, open it gently to both sides, let it fall and swing it left and right.
+3. wide: she sways her hips and steps from foot to foot, the skirt swinging from side to side.
+4. zoom-in, chest to hips: her palm sweeps across her belly to her waist, then slides down over her hip.
+5. wide: from the side she turns to the front, the skirt moving with the turn.
+6. zoom-in, hips to hem: her hands slide down her hips, take the skirt, open it gently and release it, the hem swinging until the last frame.
+- Outros: abrir a fenda no passo; mão no decote; dedos no elástico da cintura.
+
+**Tipo: Vestido justo, tubinho ou canelado (quem se mexe é o corpo; a saia não abre)**
+1. wide: she walks 2 steps toward the camera, hips swaying, the skirt following her legs.
+2. zoom-in, chest to hips: her palm slides from her chest down over her belly to her waist.
+3. wide: she turns to her side and lifts one heel back behind her, then lowers it.
+4. zoom-in, side of the waist: her fingers pinch the fabric at the side, pull it lightly outward and let it snap back.
+5. wide: both hands take the sides of the skirt at the hips, pull the fabric lightly outward and release it while she steps from foot to foot.
+6. zoom-in, neckline: her fingertips glide along <o decote ou a alça>, framed below the chin, her torso swaying.
+- Com faixa ou laço: no máximo 1 take em que ela pega a ponta da faixa e solta.
+
+**Tipo: Calça jeans ou justa**
+1. wide: she walks 2 steps toward the camera, one hand sliding into the front pocket.
+2. zoom-in, waist to knees: both hands hold the waistband at the sides, pull it up and wiggle it, hips moving.
+3. wide: she turns to her side and lifts one heel back behind her, then lowers it.
+4. zoom-in, hip and thigh: her palm slides from the hip down the thigh, pinches the fabric and releases it.
+5. wide: she shifts her weight from one leg to the other, knees bending softly, hands passing over her hips.
+6. zoom-in, waist to knees: her hands slide along the waistband from the button to the sides and into the pockets.
+- Com foto de costas: 1 take andando de costas ou virando.
+
+**Tipo: Calça alfaiataria, pantalona ou wide leg (quem se mexe é a perna da calça)**
+1. wide: she walks 2 steps toward the camera, the wide legs swinging with each step.
+2. zoom-in, waist to knees: both hands take the fabric at the sides of the thighs, pull it outward to show the looseness and release it.
+3. wide: she lifts one knee and puts the foot down, then the other, the trouser legs moving.
+4. zoom-in, waistband: both hands hold the waistband at the sides and tug it up, then one palm slides down the hip.
+5. wide: she turns to her side, lifts one heel back behind her and turns to the front again.
+6. zoom-in, waist to knees: one hand slips into the side pocket and comes out, sliding down the thigh.
+
+**Tipo: Short ou bermuda**
+1. wide: she is already stepping in place, lifting one knee and then the other, arms swinging.
+2. zoom-in, waist to thighs: both hands hold the waistband at the sides, pull it up and wiggle it.
+3. wide: she turns from the front to the side, one hand on her waist, and turns back.
+4. zoom-in, hips to hem: both hands take the sides of the shorts, pull them outward to show the looseness and release them.
+5. wide: she steps to the side, stretches the leg and brings it back, hips following.
+6. zoom-in, hip and thigh: her palm slides from the waistband down to the hem, pinches it and lets it fall back.
+
+**Tipo: Saia ou short-saia**
+1. wide: she walks 2 steps toward the camera, both palms sliding down her hips.
+2. zoom-in, waist to hem: her palm sweeps from the belt or waistband across the front down to the hem.
+3. wide: she turns to her side and back, the hem following.
+4. zoom-in, waist: both hands hold the waistband at the sides and tug it up, hips moving.
+5. wide: she takes the sides of the skirt, opens it gently and releases it while she steps from foot to foot.
+6. zoom-in, hips to hem: her hand <abre a fenda / levanta de leve a ponta do sobreposto> and lets it fall back.
+- Levantar a frente para mostrar o short de baixo só se for short-saia **e** se houver foto do short. Saia comum nunca é levantada.
+
+**Tipo: Blusa, camisa ou regata (planos do queixo ao quadril; a mão trabalha na manga, no decote e na barra)**
+1. wide, chin to thighs: she walks 2 steps toward the camera, arms swinging, shoulders moving.
+2. zoom-in, chin to waist: her palm sweeps across her belly from one side to the other.
+3. wide, chin to thighs: her torso turns to three-quarter while her hand slides down the opposite sleeve.
+4. zoom-in, sleeve: her hand keeps sliding down the sleeve to the cuff, pinches it and lets it go.
+5. wide, chin to thighs: she sways her torso from side to side, both hands passing from her chest to her waist.
+6. zoom-in, neckline: her fingertips glide along the neckline, framed below the chin, her shoulders moving.
+- Sem manga: troque a manga por alça, cava ou ombro. Blusa que cobre o cós: ninguém puxa nem dobra a barra.
+
+**Tipo: Conjunto (metade dos takes em cima, metade embaixo)**
+1. wide: she walks 2 steps toward the camera, both hands passing over her waist.
+2. zoom-in, chin to hips: her palm slides down the front of the <blusa ou colete>, over the buttons, to her waist.
+3. wide: she turns to her side, lifts one heel back behind her and turns to the front again.
+4. zoom-in, waist to knees: her hands slide from her waist down over her hips, the trouser fabric moving.
+5. wide: she shifts her weight from one leg to the other, one hand slipping into the pocket, the trouser legs swinging.
+6. zoom-in, chin to hips: both hands glide from her belly to the sides of her waist and down, her torso swaying.
+
+**Tipo: Macacão ou macaquinho**
+1. wide: she sways from side to side, stepping from foot to foot, the legs of the jumpsuit swinging.
+2. zoom-in, waist: both hands hold the elastic waist at the sides, pull it outward and release it.
+3. wide: she turns to her side with one hand on her waist and turns back to the front.
+4. zoom-in, hip: her hand slips into the side pocket and comes out again.
+5. wide: she walks 2 steps toward the camera and takes the fabric at the sides of her thighs, opens it and releases it.
+6. zoom-in, chest to hips: her palms slide from her chest down to her waist, her torso swaying.
+- Macaquinho com saia sobreposta: use os takes 2 e 6 do vestido solto.
+
+**Cuidados para o produto não mudar**
+- **Giro:** só até onde existe imagem. Lateral só se uma imagem gerada mostra a lateral; costas só se houver foto de costas. Sem isso, ela fica "always facing the camera" e troca o giro por passo de lado.
+- **Puxar o tecido:** sempre "gently" e soltando em seguida. Ninguém alarga, estica ou levanta a peça além do que ela é.
+- **Agachamento:** ela faz nos vídeos, mas com o rosto aparecendo. Aqui só meio agachamento curto e em plano da cintura para baixo.
+- **Só detalhes reais:** tire bolso, cinto, elástico, fenda ou manga que a peça não tem.
+- **Pose inicial:** se na imagem ela está com a mão no bolso ou na cintura, o take começa tirando a mão dali.
 
 # 7. FORMATO DA ENTREGA
 Cada prompt vai completo dentro do seu próprio bloco de código, pronto para copiar. Sem explicação longa. Se não couber em uma resposta, pare no fim de um prompt e continue quando eu disser "continua"; nunca encurte.
@@ -260,7 +365,7 @@ Termine só com esta linha: "Gere a Imagem 1 primeiro e me avise se o enquadrame
 - COLOR LOCK com hex para cada cor que aparece na imagem?
 - Imagem 3 na cor do saquinho, 4 na terceira cor e 5 na cor do gancho?
 - Números de imagem e cores certos em cada take?
-- Demonstrações só com detalhes que a peça tem?
+- Demonstrações só com detalhes que a peça tem, e Bloco B com os movimentos do tipo certo de peça?
 
 # 9. QUANDO EU PEDIR CORREÇÃO
 Ajuste só o trecho que falhou, mantenha todo o resto igual e me devolva o prompt inteiro corrigido, pronto para colar. Se só um de dois vídeos saiu parado, é variação do Flow: sugira gerar de novo antes de mexer no texto. Se a cor saiu errada no vídeo, veja primeiro se a imagem gerada já não estava errada.

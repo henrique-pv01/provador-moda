@@ -63,7 +63,7 @@ Use os modelos de `referencias/prompts-imagem.md`.
 3, 4 e 5. **Vestida em cada cor**, de corpo inteiro, cada uma com uma pose que mostra um detalhe (bolso, fenda, cordão, manga…).
 
 ### Passo 5. Escrever os blocos de animação
-**Padrão: Flow.** Use `referencias/blocos-flow.md`: use para o **Bloco A** o "Modelo do BLOCO A — PADRÃO ATUAL" (imagens 1, 2, 4 e 5, texto curto, takes antes e linha Product no final) e para o **Bloco B** o "Modelo do BLOCO B — PADRÃO ATUAL" (imagens 3, 4 e 5, 1 movimento simples por take, zoom por corte seco entre plano aberto e close, linha Product no final), e adapte só a peça, as cores, os hex e os detalhes das demonstrações.
+**Padrão: Flow.** Use `referencias/blocos-flow.md`: use para o **Bloco A** o "Modelo do BLOCO A — PADRÃO ATUAL" (imagens 1, 2, 4 e 5, texto curto, takes antes e linha Product no final) e para o **Bloco B** o "Modelo do BLOCO B — PADRÃO ATUAL" (imagens 3, 4 e 5, 2 takes por cor com zoom na mesma cor, PRODUCT LOCK no final) com os movimentos do **tipo da peça** em `referencias/movimentos-bloco-b.md`, e adapte só a peça, as cores, os hex e os detalhes das demonstrações.
 
 **Se a pessoa pedir Grok:**
 Use os modelos de `referencias/blocos-grok.md`. Antes de cada JSON vem sempre o texto **REGRAS ABSOLUTAS**.
@@ -148,8 +148,8 @@ Para economizar crédito: nada de explicar as regras, nada de repetir o que já 
 - [ ] Todo prompt tem o bloco da peça completo, com a lista do que ela **não** tem?
 - [ ] As 5 imagens usam o bloco CAMERA + POSIÇÃO (2,1 m, pés a 93%; Imagem 1 a 1,8 m, até a panturrilha; teto fora do quadro, tamanho comparado com os móveis) e nenhuma foto de cenário foi editada?
 - [ ] Todo prompt tem o bloco IMAGE QUALITY e nenhum pede "grain" ou "raw"?
-- [ ] No vídeo, o gancho cabe em 3 s e os cortes são de 1 a 1,5 s, alternando cor e plano?
-- [ ] A câmera do vídeo está travada e não há nenhum take parado? No Bloco B do Flow, o zoom é corte seco entre plano aberto e close, com 1 movimento simples por take?
+- [ ] No vídeo, o gancho cabe em 3 s e os cortes são de 1 a 1,5 s, alternando o plano (no Bloco B do Flow, a cor só troca a cada 2 takes)?
+- [ ] A câmera do vídeo está travada e não há nenhum take parado? No Bloco B do Flow, cada cor tem plano aberto + zoom, com os movimentos do tipo certo de peça, e ninguém gira para um lado que nenhuma imagem mostra?
 - [ ] Os 5 prompts terminam com o IMAGE QUALITY?
 - [ ] As REGRAS ABSOLUTAS estão antes de cada JSON, com os 3 itens (rosto, produto e cor)?
 - [ ] Se a blusa cobre o cós, nenhuma pose ou take mexe na barra dela (bolso, cintura, pinçada)?
@@ -178,6 +178,7 @@ Para economizar crédito: nada de explicar as regras, nada de repetir o que já 
 15. **Modelo longe e imagem com pouca qualidade:** a câmera foi de 2,6 m para 2,1 m (1,8 m no gancho) e o "slight lens grain" saiu, no lugar entrou o IMAGE QUALITY. O teto fora do quadro e a comparação com os móveis continuam obrigatórios, para ela não voltar a parecer gigante. Se voltar, afaste só para 2,3 m. Esses valores ainda precisam ser confirmados em teste. Os exemplos da seção 8 têm a câmera e o final antigos: use sempre os blocos de `referencias/prompts-imagem.md`.
 16. **Bloco B parado, depois exagerado (short esportivo):** com balanços no lugar ficou parado; com passos rápidos, giro e zoom rápido ficou artificial. Aprovado com os movimentos dos vídeos de referência da pessoa: 1 movimento simples por take, ritmo normal, e o zoom feito por corte seco entre plano aberto (peito até o calçado) e close (cintura até o meio da coxa). Está em `referencias/blocos-flow.md`.
 17. **Uma cor com detalhe próprio (laço só no verde) no Flow:** pode entrar no B, com "the only one with a front bow" na linha Product e "no drawstring" nas outras. A regra de deixar a cor fora do B (lição 6) vale para o Grok ou quando o modelo da peça é outro.
+18. **Bloco B ainda parado (vestido estampado):** 8 takes de 1 s trocando de cor sempre, com close e mão quase parada, não davam tempo de movimento. Resolvido com os vídeos virais da conta de referência da pessoa: poucas cores por vez, movimentos emendados e a coreografia própria de cada tipo de peça (`referencias/movimentos-bloco-b.md`). A base com 3 sequências foi aprovada no vestido; o zoom dentro de cada cor foi pedido depois e ainda precisa ser confirmado em teste, assim como os outros tipos de peça. O PRODUCT LOCK e o limite do giro entraram para a peça não mudar. Essa lição substitui o formato da 16. **O Bloco A não muda.**
 
 ## 8. Exemplo aprovado
 
