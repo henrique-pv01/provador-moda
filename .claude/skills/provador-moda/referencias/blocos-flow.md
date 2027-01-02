@@ -6,13 +6,14 @@ Regras do formato (aprovado em teste, não mude a estrutura):
 - **Um parágrafo curto de regras + takes numerados por segundo.** Nada de JSON, nada de REGRAS ABSOLUTAS separadas, nada de blocos com título. O Flow entende melhor texto simples.
 - Prompt em inglês. Os dois blocos são entregues prontos para colar, cada um num bloco de código.
 - **Bloco A:** anexar as imagens 1, 2, 4 e 5 (veja o PADRÃO ATUAL abaixo: texto curto, takes antes, linha Product no final). Gancho em 3 takes (rasga, tira e joga o saquinho, abre a peça do tamanho do corpo dela) e depois 4 takes de demonstração alternando cor e plano.
-- **Bloco B:** anexar só as imagens 3, 4 e 5. 8 takes de 1 s, sempre trocando a cor e o plano, sem a mesma cor em dois takes seguidos.
+- **Bloco B:** anexar só as imagens 3, 4 e 5. 8 takes de 1 s, sempre trocando a cor e o plano, sem a mesma cor em dois takes seguidos (veja o PADRÃO ATUAL do Bloco B abaixo).
 - **Abertura fixa dos dois blocos:** "with continuous real-time motion, not a slideshow of still photos. She is moving in every shot, from the first frame to the last." Sem ela, o Flow congelou o gancho (ela só segurava o saquinho) e as poses de mão na cintura e dedo no decote.
 - **Ações contínuas:** use "keeps sliding", "keeps gliding", "shifts her weight… as the skirt swings and settles". No gancho, "from the very first frame her hands are already pulling… the plastic visibly rips open". Nunca termine um take numa pose ("she stops…").
 - **COLOR LOCK no vídeo:** para a cor que o Flow tende a desviar (vermelhos, terracota, laranja, tons escuros), entra uma frase `<COR> COLOR LOCK` depois dos hex, com a descrição precisa do tom, os desvios proibidos e "same exposure and light as image <n> in every shot, including close-ups". Testado: sem ela, o terracota #c94b36 saiu vermelho #a03731.
 - **Todo take começa por um movimento** ("her hands move up…", "she twists…", "she walks…"). Nunca comece um take com pose parada: o Flow congela. Testado: um B que começava com "mãos no quadril" e "começa igual à imagem 5" saiu sem movimento nenhum.
+- **Zoom no Bloco B:** é corte seco entre plano aberto e close, não movimento de câmera.
 - Todo take cita entre parênteses a imagem, a COR em maiúsculas e o plano (full body / wide, waist shot, close-up).
-- Frases fixas: câmera no tripé só com zoom; o queixo na borda de cima; mesma mulher, corpo, quarto e luz; a peça sem mudar; hex de cada cor; "No text, no music, no voice."
+- Frases fixas: câmera no tripé; rosto sempre fora do quadro; mesma mulher, corpo, quarto e luz; a peça sem mudar; hex de cada cor; "No text, no music, no voice."
 - **Para adaptar a outra peça:** troque só o nome da peça, a regra de caimento (ex.: "always outside the shorts, never tucked in, nobody touches the hem" quando a blusa cobre o cós), as cores e os hex, e os detalhes das demonstrações (alça, cava, decote → bolso, fenda, cordão, gola, manga…), usando a biblioteca de demonstrações de `blocos-grok.md`. Mantenha o número de takes, os tempos, a alternância de cor e de plano e as frases fixas.
 
 ## Modelo do BLOCO A (anexar imagens 1, 2, 4 e 5) — PADRÃO ATUAL, aprovado no short estampado
@@ -61,7 +62,32 @@ Vertical 9:16 try-on video for Reels with continuous real-time motion, not a sli
 No text, no music, no voice.
 ```
 
-## Modelo do BLOCO B (anexar só as imagens 3, 4 e 5)
+## Modelo do BLOCO B (anexar só as imagens 3, 4 e 5) — PADRÃO ATUAL, aprovado no short esportivo
+Regras deste bloco (tiradas de 2 vídeos de referência da pessoa, não mude):
+- **O zoom é corte seco** entre plano aberto e plano fechado, não aproximação da câmera. Alterne aberto e close, com uma cor diferente a cada take.
+- **1 movimento simples por take**, em ritmo de caminhada normal. Reprovado em teste: passos rápidos, giro completo e zoom rápido dentro do take (ficou exagerado); e só balançar no lugar (ficou parado).
+- **Plano aberto do peito até o calçado; close da cintura até o meio da coxa.** Isso também esconde o rosto no agachamento. Em parte de cima, o close vai do pescoço à cintura.
+- **Ordem do texto:** movimento e câmera → takes → Look → Product no FINAL, com o hex de cada cor e o detalhe que só uma delas tem.
+- **Movimentos que funcionam:** andar 2 passos, puxar e soltar o cós, passo de lado com a perna esticada, pinçar a barra ou a lateral e soltar, virar de costas, agachamento curto de braços soltos, palma deslizando no tecido, virar de lado e levantar o calcanhar para trás, mãos entrando nos bolsos (se houver). Em saia ou vestido justo, troque o agachamento e a perna esticada por passo de lado e balanço da barra. Se a blusa cobre o cós, nada de mexer no cós.
+- **Troque pela peça da vez:** corpo, cômodo, calçado, espelho, cores, hex, detalhes e a linha Product. Mantenha 8 takes de 1 s.
+
+Exemplo aprovado (short esportivo; imagem 3 pink, imagem 4 verde-limão, imagem 5 preto):
+```
+Vertical 9:16 try-on video for Reels with continuous real-time motion, not a slideshow of still photos. She is moving in every shot, from the first frame to the last, one simple natural movement per shot at normal walking pace; she never runs, jumps or dances. Tripod camera that never moves or pans; the zoom effect comes from hard cuts between wide shots and tight close-ups. Wide shots are framed from her upper chest to her sneakers, close-ups from her waist to mid-thigh: her face never appears, not even in the mirror. Same curvy woman, same body, bedroom and light as the images. Hard cut every second:
+0–1s (image 3, HOT PINK, wide): she walks 2 relaxed steps toward the camera, arms swinging naturally, the loose hem moving.
+1–2s (image 5, BLACK, close-up): her fingers hold the elastic waistband at both sides, pull it slightly up and outward and release it, the gathers moving.
+2–3s (image 4, LIME GREEN, wide): she steps to the side, stretches one leg out, taps the foot on the rug and brings it back, hips following.
+3–4s (image 3, HOT PINK, close-up, three-quarter side): her fingers pinch the curved hem next to the side slit, pull it lightly outward and let it fall back.
+4–5s (image 5, BLACK, wide): she turns in place from the front to the back, showing the plain back, her arms moving with the turn.
+5–6s (image 3, HOT PINK, wide): arms relaxed at her sides, she bends her knees into a short, gentle half squat and rises right back up; the shorts stay in place and covering.
+6–7s (image 4, LIME GREEN, close-up): her palm keeps sliding from the waistband down over the hip, showing the soft loose fabric.
+7–8s (image 5, BLACK, wide): she turns to her side and lifts one heel back behind her, then lowers it, the shorts swinging softly.
+Look: ultra-realistic real smartphone footage, sharp focus, crisp fabric texture, natural skin.
+Product: loose high-waisted sports shorts with a gathered elastic waistband, curved hem, small side slits and a small FF logo near the hem on her left leg, white ribbed tank top always tucked in. Each color exactly as its image, never invented, mixed or swapped: hot pink = image 3 (satin sheen, no drawstring, #ec366a, never red or coral); lime green = image 4 (matte, the only one with a front bow, #b3f25b); black = image 5 (satin sheen, no drawstring, #1d1a1d).
+No text, no music, no voice.
+```
+
+## Modelo antigo do BLOCO B — não use mais; fica só como histórico
 ```
 Fast-paced vertical 9:16 try-on video for Reels with continuous real-time motion, not a slideshow of still photos. She is moving in every shot, from the first frame to the last. Tripod camera that never moves or pans; closer shots are only zoom-ins from the same spot. The frame always cuts at her chin: her face never appears, not even in reflections<, ex.: on the glossy wardrobe>. Same <plus-size> woman, same body, same bedroom and same light as the images. Same <piece> model in all 3 colors, <regra de caimento e detalhes>. Each color exactly as its image: <cor> #xxxxxx, <cor> #xxxxxx, <cor> #xxxxxx. <COR> COLOR LOCK: the <cor> is <descrição precisa>, exactly as in image <n>, hex #xxxxxx; it must never turn <desvios proibidos>; same exposure and light as image <n> in every shot, including close-ups. Hard cut between shots:
 0–1s (image <n>, <COR>, full body): her hands move up to her hips over the fabric and she sways her hips side to side in place.
@@ -75,7 +101,7 @@ Fast-paced vertical 9:16 try-on video for Reels with continuous real-time motion
 No text, no music, no voice.
 ```
 
-## Exemplo aprovado: vestido tubinho de linho (preto, bege, terracota). O BLOCO B dele é o modelo do B; o A é antigo, use o PADRÃO ATUAL
+## Exemplo aprovado: vestido tubinho de linho (preto, bege, terracota). Os dois blocos são antigos; use o PADRÃO ATUAL do A e do B
 Imagem 3 = terracota, imagem 4 = bege, imagem 5 = preto. Gancho de preto, saquinho com terracota. Aprovado no Flow (Veo, Ingredientes para vídeo): com movimento do começo ao fim e o terracota no tom certo depois do COLOR LOCK.
 
 BLOCO A (antigo, anexava 1, 3, 4 e 5; não use):

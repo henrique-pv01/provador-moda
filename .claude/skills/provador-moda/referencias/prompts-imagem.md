@@ -1,8 +1,8 @@
 # Modelos dos 5 prompts de imagem (Nano Banana / Flow)
 
 Cada prompt é **um parágrafo só**, em inglês, montado com os blocos abaixo nesta ordem:
-REFS → CAMERA → ROOM → WOMAN → OUTFIT CHANGE → (o que ela veste) → PIECE → AÇÃO DAS MÃOS → BODY REALISM → ANCHOR → IMAGE QUALITY → LOCKS.
-Troque tudo o que está entre `<>`. Repita os blocos inteiros em todos os prompts, porque cada prompt precisa funcionar sozinho.
+REFS → CAMERA → ROOM → WOMAN → OUTFIT CHANGE → (o que ela veste) → PIECE → AÇÃO DAS MÃOS → BODY REALISM → ANCHOR → LOCKS → IMAGE QUALITY.
+Troque tudo o que está entre `<>`. Termine sempre com o IMAGE QUALITY. Repita os blocos inteiros em todos os prompts, porque cada prompt precisa funcionar sozinho.
 
 ---
 
@@ -74,5 +74,10 @@ COLOR LOCK: the <COR> fabric must match the exact color of image <n>: <nome prec
 
 ## BODY REALISM + ANCHOR + LOCKS (sempre no fim, texto fixo)
 ```
-BODY AND SKIN REALISM: real unretouched skin on the arms, hands and calves exactly as in image 1: natural uneven skin tone, fine creases at the knuckles and elbows, a few tiny moles. Her body keeps the same proportions as image 1, never slimmed or reshaped. No smoothing, no plastic skin, no glow. The woman is the same woman from image 1. Preserve her exact body shape and proportions, skin tone, hair color and hair length; her shoes, accessories and complementary clothing are the new ones described above, not those of image 1. Photorealistic candid photo taken with the main rear camera of a recent flagship smartphone, vertical 9:16, no AI glow. No text. No logos. IMAGE QUALITY: highest resolution and fine detail, tack-sharp focus on the woman and the <piece>, crisp edges, clearly visible fabric weave, seams and folds, fine natural skin texture and individual hair strands. Soft, even, bright daylight on the front of her body, correct exposure, clean shadows with detail, low noise. The room behind her stays recognizable and naturally in focus. No blur, no motion blur, no haze, no grain, no compression artifacts, no oversharpening halos, no beauty filter. BODY AND HANDS: realistic human anatomy, the person has exactly two arms and two hands, each hand clearly attached to its own arm and shoulder, natural proportions and finger count. The hands hold <only what this description names / nothing>. FACE OUT OF FRAME: the face never appears, not in the frame and not as a reflection; the mirror reflects only the room.
+BODY AND SKIN REALISM: real unretouched skin on the arms, hands and calves exactly as in image 1: natural uneven skin tone, fine creases at the knuckles and elbows, a few tiny moles. Her body keeps the same proportions as image 1, never slimmed or reshaped. No smoothing, no plastic skin, no glow. The woman is the same woman from image 1. Preserve her exact body shape and proportions, skin tone, hair color and hair length; her shoes, accessories and complementary clothing are the new ones described above, not those of image 1. Photorealistic candid photo taken with the main rear camera of a recent flagship smartphone, vertical 9:16, no AI glow. No text. No logos. BODY AND HANDS: realistic human anatomy, the person has exactly two arms and two hands, each hand clearly attached to its own arm and shoulder, natural proportions and finger count. The hands hold <only what this description names / nothing>. FACE OUT OF FRAME: the face never appears, not in the frame and not as a reflection; the mirror reflects only the room.
+```
+
+## IMAGE QUALITY (última parte dos 5 prompts; troque a peça, o tecido e o piso)
+```
+IMAGE QUALITY: ultra-realistic, high-resolution photograph from a flagship smartphone main camera, indistinguishable from a real photo. Tack-sharp focus on the woman and the <piece> from chin to <shoes / mid-calves na Imagem 1>, with crisp fine detail: visible weave and tiny folds of the fabric, clean stitching, <detalhes: clean sharp logo edges, individual rug fibers, ribbed texture of the tank top>. Real skin texture with visible pores and subtle natural shine. Accurate exposure, soft natural contrast, realistic light and shadows on her body matching the room light. Clean image with minimal noise. No blur, no motion blur, no grain, no haze, no low resolution, no compression artifacts, no oversharpening, no HDR look, no CGI or 3D render, no airbrushing, no cut-out edges around her body.
 ```
