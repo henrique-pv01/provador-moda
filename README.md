@@ -10,7 +10,7 @@ Skill que gera o pacote de um vídeo de provador de moda feminina para Reels e T
 5. Cenário
 
 **Você recebe:**
-- 5 prompts de imagem para o Google Flow (Nano Banana, 9:16), sem rosto e com a peça 100% fiel
+- 5 prompts de imagem para o Google Flow (Nano Banana, 9:16), em alta nitidez, com a modelo próxima da câmera, sem rosto e com a peça 100% fiel
 - 2 blocos de animação para o Flow, em texto simples (formato principal): o A tem o gancho do saquinho em 3 s e depois as demonstrações alternando as cores; o B só tem demonstrações, 8 takes alternando cor e plano. Grok (JSON) ou Muse só se você pedir
 
 ## Onde ficam os arquivos

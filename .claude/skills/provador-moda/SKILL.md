@@ -76,13 +76,15 @@ Use os modelos de `referencias/blocos-grok.md`. Antes de cada JSON vem sempre o 
 - **O rosto nunca aparece:** nem na imagem, nem no vídeo, nem em reflexo de espelho. A borda de cima do quadro corta no queixo.
 - Nunca escreva nome de pessoa no prompt. Use sempre "the woman".
 
-### 4.2 Câmera e posição da modelo no cenário (aprovado, vale para qualquer cenário e para as 5 imagens)
+### 4.2 Câmera e posição da modelo no cenário (vale para qualquer cenário e para as 5 imagens)
 - **Nunca entregue foto do cenário editada, cortada ou pronta.** A pessoa anexa a foto original dela, e o prompt descreve em palavras como a modelo fica no cenário. Use o bloco CAMERA + POSIÇÃO de `referencias/prompts-imagem.md` e troque só os móveis e o piso.
-- **Câmera:** tripé na altura dos olhos, levemente inclinada para baixo, a cerca de 2,6 m. Quadro do queixo até os pés, com o chão ocupando quase a metade de baixo.
+- **Câmera:** tripé na altura dos olhos, levemente inclinada para baixo, a cerca de 2,1 m. Quadro do queixo até os pés, com o chão só no terço de baixo. **Imagem 1 (gancho):** ainda mais perto, a cerca de 1,8 m, do queixo ao meio da panturrilha (se a barra da peça for mais longa, usa o plano de corpo inteiro).
 - **Teto, sanca, luzes do teto e topo do guarda-roupa sempre fora do quadro.** Com o teto aparecendo, a modelo parece gigante, porque o queixo dela fica na borda de cima.
-- **Modelo:** centralizada, pés a cerca de 85% da altura do quadro, na parte da frente do tapete ou do piso livre, com uma faixa de chão embaixo e cenário visível dos dois lados.
+- **Modelo:** centralizada, ocupando cerca de dois terços da largura, pés a cerca de 93% da altura do quadro (menos na Imagem 1), na parte da frente do tapete ou do piso livre, com uma faixa estreita de chão embaixo e um pouco de cenário dos dois lados. Cotovelos, mãos e a peça aberta sempre dentro do quadro.
 - **Tamanho comparado com os móveis:** diga no prompt a altura real dos móveis em relação ao corpo dela (guarda-roupa bem mais alto, colchão no meio da coxa, cômoda na cintura…).
 - **Não use plano aberto demais** (3,5 m, modelo ocupando 65% do quadro). Foi testado e ficou ruim: a modelo some no cenário.
+
+**Qualidade da imagem:** todo prompt leva o bloco IMAGE QUALITY de `referencias/prompts-imagem.md` (foco nítido, trama do tecido visível, luz limpa, sem grão). Nunca escreva "raw", "grain" ou "low quality" para dar realismo: isso piora a imagem. O realismo vem da pele sem retoque.
 
 ### 4.3 Produto 100% fiel
 Em todo prompt entra o bloco **THE DRESS / THE PIECE**, com a peça descrita item por item: tecido, gola, manga, silhueta, bolsos, fendas, barra e a lista do que **não** existe nela (estampa, cinto, botões, zíper…). Em cada imagem, diga qual foto de referência tem a cor exata e inclua o bloco **COLOR LOCK** (veja `referencias/prompts-imagem.md`), com o nome da cor, o hex medido e o que a cor **não** pode virar (mais clara, mais viva, alaranjada, rosada, esverdeada…). O COLOR LOCK vale para a peça vestida e também para a peça dentro do saquinho ou aberta na mão.
@@ -107,7 +109,7 @@ Peça: [tipo, detalhes] | Cores: A, B, C
 Look: … | Calçado: … | Acessórios: …
 Gancho: veste [cor] · saquinho com [cor]
 
-No Flow: 🍌 Nano Banana · 9:16 · anexar sempre: 1 modelo, 2 cor A, 3 cor B, 4 cor C, 5 cenário. Gere 1 resultado por prompt.
+No Flow: 🍌 Nano Banana · 9:16 · anexar sempre: 1 modelo, 2 cor A, 3 cor B, 4 cor C, 5 cenário (fotos originais, sem print de conversa). Gere 1 resultado por prompt, na melhor versão do Nano Banana disponível, e baixe na maior resolução (2K ou mais, se aparecer) antes de usar no vídeo.
 
 ## IMAGEM 1: gancho (saquinho)
 [prompt]
@@ -140,7 +142,8 @@ Para economizar crédito: nada de explicar as regras, nada de repetir o que já 
 - [ ] Todo prompt tem FACE OUT OF FRAME e a borda do quadro cortando no queixo?
 - [ ] Todo prompt tem COLOR LOCK com o hex medido de cada cor que aparece na imagem?
 - [ ] Todo prompt tem o bloco da peça completo, com a lista do que ela **não** tem?
-- [ ] As 5 imagens usam o bloco CAMERA + POSIÇÃO (2,6 m, teto fora do quadro, pés a 85%, tamanho comparado com os móveis) e nenhuma foto de cenário foi editada?
+- [ ] As 5 imagens usam o bloco CAMERA + POSIÇÃO (2,1 m, pés a 93%; Imagem 1 a 1,8 m, até a panturrilha; teto fora do quadro, tamanho comparado com os móveis) e nenhuma foto de cenário foi editada?
+- [ ] Todo prompt tem o bloco IMAGE QUALITY e nenhum pede "grain" ou "raw"?
 - [ ] No vídeo, o gancho cabe em 3 s e os cortes são de 1 a 1,5 s, alternando cor e plano?
 - [ ] A câmera do vídeo está travada, só com zoom, e não há nenhum take parado?
 - [ ] As REGRAS ABSOLUTAS estão antes de cada JSON, com os 3 itens (rosto, produto e cor)?
@@ -166,7 +169,8 @@ Para economizar crédito: nada de explicar as regras, nada de repetir o que já 
 13. **Bloco A ficou parado com texto longo (short estampado):** com 3 estampas e 10 hex antes dos takes, o Flow não animou, nem com 4 imagens. Sem descrição da peça, animou mas mudou a estampa. Resolvido: o A anexa 1, 2, 4 e 5 (a Imagem 2 representa a cor do saquinho), o texto é curto, os takes vêm logo depois da câmera e a descrição da peça vai numa linha "Product:" no FINAL. Esse é o padrão do Bloco A.
 12. **Não mudar o formato aprovado por conta própria.** Se algo falhar, ajuste só o trecho que falhou e mantenha estrutura, número de takes, tempos e tamanho do prompt.
 
-14. **Modelo saiu gigante, da altura do guarda-roupa (camisola plus size):** a câmera estava a 1,8 m e o teto aparecia no quadro. Resolvido só pelo prompt, com o bloco CAMERA + POSIÇÃO (seção 4.2), que substitui as câmeras antigas de 1,8 m e 2,3 m, inclusive as que aparecem nos exemplos.
+14. **Modelo saiu gigante, da altura do guarda-roupa (camisola plus size):** a câmera estava a 1,8 m e o teto aparecia no quadro. Resolvido só pelo prompt, com o bloco CAMERA + POSIÇÃO (seção 4.2), que substitui as câmeras antigas, inclusive as que aparecem nos exemplos.
+15. **Modelo longe e imagem com pouca qualidade:** a câmera foi de 2,6 m para 2,1 m (1,8 m no gancho) e o "slight lens grain" saiu, no lugar entrou o IMAGE QUALITY. O teto fora do quadro e a comparação com os móveis continuam obrigatórios, para ela não voltar a parecer gigante. Se voltar, afaste só para 2,3 m. Esses valores ainda precisam ser confirmados em teste. Os exemplos da seção 8 têm a câmera e o final antigos: use sempre os blocos de `referencias/prompts-imagem.md`.
 
 ## 8. Exemplo aprovado
 
