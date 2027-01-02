@@ -1,7 +1,7 @@
 # Modelos dos 5 prompts de imagem (Nano Banana / Flow)
 
 Cada prompt é **um parágrafo só**, em inglês, montado com os blocos abaixo nesta ordem:
-REFS → CAMERA → ROOM → WOMAN → OUTFIT CHANGE → NECKLACE → (o que ela veste) → PIECE → AÇÃO DAS MÃOS → BODY REALISM → ANCHOR → LOCKS → IMAGE QUALITY.
+REFS → CAMERA → ROOM → WOMAN → OUTFIT CHANGE → HAIR CHANGE → NECKLACE → (o que ela veste) → PIECE → AÇÃO DAS MÃOS → BODY REALISM → ANCHOR → LOCKS → IMAGE QUALITY.
 Troque tudo o que está entre `<>`. Termine sempre com o IMAGE QUALITY. Repita os blocos inteiros em todos os prompts, porque cada prompt precisa funcionar sozinho.
 
 ---
@@ -33,16 +33,21 @@ She stands in the <room> from image 5, <onde ela está, ex.: in the open floor s
 
 ## WOMAN (descreva a foto 1, sem rosto)
 ```
-The same woman from image 1: <tipo de corpo, ex.: curvy plus-size body with full bust, soft belly, wide hips and full thighs>, <tom de pele>, <cabelo: cor, comprimento, liso ou ondulado, caindo sobre os ombros>; <acessórios, ex.: 1 slim silver watch on her left wrist, 1 thin silver chain bracelet on her right wrist>; <calçado, ex.: clean white low-top leather sneakers with white laces>.<Se a peça não for inteira: She also wears <peça complementar descrita peça por peça>.>
+The same woman from image 1: <tipo de corpo, ex.: curvy plus-size body with full bust, soft belly, wide hips and full thighs>, <tom de pele>, <cabelo NOVO: cor, comprimento e formato, diferentes da foto 1>; <acessórios, ex.: 1 slim silver watch on her left wrist, 1 thin silver chain bracelet on her right wrist>; <calçado, ex.: clean white low-top leather sneakers with white laces>.<Se a peça não for inteira: She also wears <peça complementar descrita peça por peça>.>
 ```
 
 ## OUTFIT CHANGE (logo depois do WOMAN, nas 5 imagens)
 Os acessórios e o calçado do bloco WOMAN são os **novos**, nunca os da foto 1 (SKILL.md, Passo 2). Em conjunto ou peça inteira, tire o trecho da peça complementar.
 ```
-OUTFIT CHANGE: image 1 is a reference only for her body, skin, hair and hands. Do not copy the clothes, shoes or accessories she wears in image 1: no <calçado da foto 1>, no <acessórios da foto 1>, no <parte de cima ou de baixo da foto 1>. She wears only the new items described here: <calçado novo>, <acessórios novos>, the statement necklace described below and <peça complementar nova>, together with the <piece>.
+OUTFIT CHANGE: image 1 is a reference only for her body, skin and hands. Do not copy the clothes, shoes or accessories she wears in image 1: no <calçado da foto 1>, no <acessórios da foto 1>, no <parte de cima ou de baixo da foto 1>. She wears only the new items described here: <calçado novo>, <acessórios novos>, the statement necklace described below and <peça complementar nova>, together with the <piece>.
 ```
 
-## NECKLACE (logo depois do OUTFIT CHANGE, nas 5 imagens)
+## HAIR CHANGE (logo depois do OUTFIT CHANGE, nas 5 imagens)
+```
+HAIR CHANGE: do not copy the hair of image 1: no <cor e formato do cabelo da foto 1>. Her hair is now <cor nova, ex.: dark chocolate brown>, <formato novo, ex.: with soft loose waves>, <comprimento, ex.: falling just below her shoulders>, natural and realistic, with individual strands and natural shine, one even color from the top edge of the frame to the tips, no leftover <cor antiga> strands. It rests behind and at the sides of her shoulders and never covers the neckline, the necklace or the front of the <piece>. Only the hair changes: her body, proportions and skin tone stay exactly as in image 1.
+```
+
+## NECKLACE (logo depois do HAIR CHANGE, nas 5 imagens)
 Colar padrão: longo, prateado, de medalhões. Se a foto 1 já mostra o colar, escreva "exactly the one she wears in image 1" e não o liste entre os itens proibidos do OUTFIT CHANGE. Se a pessoa mandar a foto do colar separada, anexe-a como image 6 e troque a referência. Sem foto, tire o trecho "exactly the one…" e fique só com a descrição.
 
 **Imagem 1 (completo):**
@@ -52,7 +57,7 @@ STATEMENT NECKLACE: around her neck she wears 1 bold, eye-catching long necklace
 
 **Imagens 2 a 5 (manter):**
 ```
-KEEP THE NECKLACE: she is still wearing the same long silver medallion necklace from image 1: same thin chain, same round brushed-silver medallions, same large domed medallion at the center of the chest, same length down to her hips, over the outside of the <piece>. Do not remove, shorten, change or duplicate it.
+KEEP THE NECKLACE: she is still wearing the same long silver medallion necklace: same thin chain, same round brushed-silver medallions, same large domed medallion at the center of the chest, same length down to her hips, over the outside of the <piece>. Do not remove, shorten, change or duplicate it.
 ```
 - **Colar e detalhes da peça:** nas 5 imagens, acrescente no fim do bloco: `The necklace never covers, touches or merges with the <cordão, botões, laço, cós ou decote da peça>.` Se a peça tem cordão, laço ou cós para mostrar, troque "down to her hips" por "down to her waist" em todos os prompts.
 - **Imagem 1:** o saquinho fica na cintura e cobre só a ponta de baixo: `The large medallion stays fully visible above the bag; the lower end of the necklace passes behind the bag.`
@@ -90,7 +95,7 @@ COLOR LOCK: the <COR> fabric must match the exact color of image <n>: <nome prec
 
 ## BODY REALISM + ANCHOR + LOCKS (sempre no fim, texto fixo)
 ```
-BODY AND SKIN REALISM: real unretouched skin on the arms, hands and calves exactly as in image 1: natural uneven skin tone, fine creases at the knuckles and elbows, a few tiny moles. Her body keeps the same proportions as image 1, never slimmed or reshaped. No smoothing, no plastic skin, no glow. The woman is the same woman from image 1. Preserve her exact body shape and proportions, skin tone, hair color and hair length; her shoes, accessories and complementary clothing are the new ones described above, not those of image 1. Photorealistic candid photo taken with the main rear camera of a recent flagship smartphone, vertical 9:16, no AI glow. No text. No logos. BODY AND HANDS: realistic human anatomy, the person has exactly two arms and two hands, each hand clearly attached to its own arm and shoulder, natural proportions and finger count. The hands hold <only what this description names / nothing>. FACE OUT OF FRAME: the face never appears, not in the frame and not as a reflection; the mirror reflects only the room.
+BODY AND SKIN REALISM: real unretouched skin on the arms, hands and calves exactly as in image 1: natural uneven skin tone, fine creases at the knuckles and elbows, a few tiny moles. Her body keeps the same proportions as image 1, never slimmed or reshaped. No smoothing, no plastic skin, no glow. The woman is the same woman from image 1. Preserve her exact body shape and proportions, and skin tone; her hair, shoes, accessories and complementary clothing are the new ones described above, not those of image 1. Photorealistic candid photo taken with the main rear camera of a recent flagship smartphone, vertical 9:16, no AI glow. No text. No logos. BODY AND HANDS: realistic human anatomy, the person has exactly two arms and two hands, each hand clearly attached to its own arm and shoulder, natural proportions and finger count. The hands hold <only what this description names / nothing>. FACE OUT OF FRAME: the face never appears, not in the frame and not as a reflection; the mirror reflects only the room.
 ```
 
 ## IMAGE QUALITY (última parte dos 5 prompts; troque a peça, o tecido e o piso)

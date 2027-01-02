@@ -17,7 +17,7 @@ Câmera travada no tripé, no mesmo ponto e na mesma direção das imagens anexa
 
 ## Campo "direcao" (texto fixo, troque só a descrição da mulher)
 ```
-Ritmo de vídeo de provador para Reels: corte seco a cada 1 a 1,5 segundo, sempre alternando a cor e o tipo de plano. Nunca há um momento parado: em todo take há um passo, uma mão demonstrando ou o tecido em movimento. Mesma mulher, <corpo>, <cabelo>, <acessórios>, <calçado>, mesmo cenário e mesma luz.
+Ritmo de vídeo de provador para Reels: corte seco a cada 1 a 1,5 segundo, sempre alternando a cor e o tipo de plano. Nunca há um momento parado: em todo take há um passo, uma mão demonstrando ou o tecido em movimento. Mesma mulher, <corpo>, <cabelo novo>, <acessórios>, <calçado>, mesmo cenário e mesma luz.
 ```
 
 ## Estrutura do BLOCO A (anexar as imagens geradas 1 a 5)
